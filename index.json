@@ -1,8 +1,8 @@
 {
  "topics": [
   {
-   "t": "Celta Vigo",
-   "q": "celta vigo",
+   "t": "Sinetron Terikat Janji",
+   "q": "sinetron terikat janji",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
@@ -11,14 +11,35 @@
    ],
    "src": [
     "Google Trends",
-    "Goal.com",
-    "bsinews.id",
-    "شبكة تواصل الإخبارية"
+    "SINDOnews Lifestyle",
+    "iNews.ID",
+    "JournalArta"
    ],
    "d": "2026-11-30",
-   "url": "https://www.goal.com/id/berita/saksikan-celta-vigo-vs-villarreal-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-live-streaming/blt35a7873e764d4fe7",
-   "n": "Saksikan Celta Vigo vs Villarreal hari ini: Siapa yang menyiarkan laga ini di TV dan live streaming?",
+   "url": "https://lifestyle.sindonews.com/read/1777543/158/sinopsis-sinetron-terikat-janji-eps-230-sena-bersama-polisi-setempat-selidiki-kematian-pak-bimo-1795929077",
+   "n": "Sinopsis Sinetron 'Terikat Janji' Eps 230: Sena Bersama Polisi Setempat Selidiki Kematian Pak Bimo",
    "vol": 200,
+   "vu": "pencarian"
+  },
+  {
+   "t": "30 November",
+   "q": "30 november",
+   "cat": "Film & Series",
+   "reg": "ID",
+   "ch": [
+    "Google Trends",
+    "Portal Berita"
+   ],
+   "src": [
+    "Google Trends",
+    "detikcom",
+    "Databoks",
+    "JournalArta"
+   ],
+   "d": "2026-11-30",
+   "url": "https://www.detik.com/jabar/cirebon-raya/d-8774865/prakiraan-cuaca-cirebon-hari-ini-senin-30-november-2026",
+   "n": "Prakiraan Cuaca Cirebon Hari Ini, Senin 30 November 2026",
+   "vol": 100,
    "vu": "pencarian"
   },
   {
@@ -41,6 +62,54 @@
  "posts": [
   {
    "k": "news",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
+   "av": "",
+   "followers": 0,
+   "cap": "3 Shio yang Tak Lagi Merasa Kesepian Mulai 30 November hingga 6 Desember 2026",
+   "snip": "3 Shio yang Tak Lagi Merasa Kesepian Mulai 30 November hingga 6 Desember 2026 Kompas.com Lihat judul & perspektif lainnya di Google Berita",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeDhPcE5JLXh3NkJhbXc3QmVpaHBMSktGYUtRX0VQSDFtUjNwWVpGMXhDLXZITFQ0aDdfaEpPTGZkRmVSZXZ3RVNNOXZBY0dBZmtjdnNCSlpvQ05vQUVkRURVRmFQRkFrRGZ0TTdGR2VscjNlejY3eUIxUUotVXFnUGJfN2ZmV0IxZjQ2M2VwRmlCU2c4R1g0c0d3Qzk4NVR3Y21LMzJuaTY1dmF2STdoTjRQNTBKdVM3c2ExSm96dGJfcHFfbkJMQXFTeWxFcXJEM1E?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Kompas.com"
+   ],
+   "hot": [
+    "30 November"
+   ],
+   "sc": 65,
+   "ts": "2026-11-29T09:03:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Saksikan Sinetron Kisah Nyata Siang, Minggu 29 November Pukul 13.30 WIB di Indosiar",
+   "snip": "Saksikan sinetron Kisah Nyata Siang, Minggu 29 November pukul 13.30 WIB di Indosiar.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8340484/saksikan-sinetron-kisah-nyata-siang-minggu-29-november-pukul-1330-wib-di-indosiar",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [
+    "30 November"
+   ],
+   "sc": 65,
+   "ts": "2026-11-29T06:00:00Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -59,30 +128,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 68,
+   "sc": 58,
    "ts": "2026-11-29T16:55:52Z"
   },
   {
    "k": "news",
-   "u": "Antara",
-   "name": "Antara",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Prabowo sentil influencer korbankan rakyat demi kepentingan pribadi",
-   "snip": "Presiden Prabowo Subianto menyentil sejumlah pemengaruh (influencer) yang dinilai mengorbankan masa depan masyarakat ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/11/29/presiden-prabowo-hadiri-hut-golkar-291126-arf-4.jpg",
+   "cap": "Rahasia Dapur GDH, Riset Naskah Film Sentuh Hati hingga 3 Tahun",
+   "snip": "GDH ngaku perlu riset hingga tiga tahun demi buat naskah menyentuh hati ala How to Make Millions Before Grandma Dies.",
+   "img": "https://akcdn.detik.net.id/visual/2024/05/28/film-how-to-make-millions-before-grandma-dies-2024-1_169.jpeg?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5887051/prabowo-sentil-influencer-korbankan-rakyat-demi-kepentingan-pribadi",
+   "url": "https://www.cnnindonesia.com/hiburan/20261129115248-220-1432861/produser-gdh-ungkap-naskah-ala-grandma-bisa-butuh-riset-tahunan",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Antara"
+    "CNN Indonesia"
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2026-11-29T17:33:37Z"
+   "ts": "2026-11-30T01:00:43Z"
   },
   {
    "k": "news",
@@ -90,12 +159,12 @@
    "name": "Antara",
    "av": "",
    "followers": 0,
-   "cap": "Float meriahkan Joyland Sessions 2026 bawakan lagu di EP baru",
-   "snip": "Grup musik Float memeriahkan gelaran festival musik Joyland Sessions 2026 membawakan sejumlah lagu andalan, ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/11/30/835f13bf-3850-46f8-a343-25af6d10c07b.jpeg",
+   "cap": "Unik! Claresta Taufan dilamar kekasih saat menyelam di Lombok",
+   "snip": "Kabar bahagia datang dari aktris Claresta Taufan. Ia resmi bertunangan dengan kekasihnya, Florian Jacques, setelah ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/11/30/claresa-taufan.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5887035/float-meriahkan-joyland-sessions-2026-bawakan-lagu-di-ep-baru",
+   "url": "https://ramadhan.antaranews.com/berita/5887251/unik-claresta-taufan-dilamar-kekasih-saat-menyelam-di-lombok",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -104,7 +173,205 @@
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2026-11-29T17:11:23Z"
+   "ts": "2026-11-30T00:42:20Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "Prabowo Warns Influencers Against Sacrificing Public Interest for Personal Gain",
+   "snip": "President Prabowo criticizes influencers for putting personal interests ahead of Indonesia's future and warns against threats to national stability.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2124672/prabowo-warns-influencers-against-sacrificing-public-interest-for-personal-gain",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-11-30T00:29:01Z"
+  },
+  {
+   "k": "news",
+   "u": "Antara",
+   "name": "Antara",
+   "av": "",
+   "followers": 0,
+   "cap": "Tren Stop the Wedding! viral, benarkah anak muda takut menikah?",
+   "snip": "Tren \"Stop the Wedding!\" belakangan ramai diperbincangkan di media sosial, terutama TikTok. Tren ini ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/10/24/pameran-jasa-pernikahan-di-semarang-2892219.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.antaranews.com/berita/5887235/tren-stop-the-wedding-viral-benarkah-anak-muda-takut-menikah",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Antara"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-11-30T00:20:42Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6",
+   "name": "Liputan6",
+   "av": "",
+   "followers": 0,
+   "cap": "Stop The Wedding: Saat Realitas Finansial Mengalahkan Ekspektasi Pernikahan",
+   "snip": "Stop The Wedding muncul saat biaya pernikahan dan kesiapan finansial membuat anak muda berpikir ulang.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/keTXhlc6SetP80nySRYwaS5QWnw=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9407640/original/061024000_1795785216-WhatsApp_Image_2026-11-27_at_20.11.18.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/news/read/8344016/stop-the-wedding-saat-realitas-finansial-mengalahkan-ekspektasi-pernikahan",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-11-30T00:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Icha Yang Tampil di CCTV 4, Bawa Kebaya dan Lagu 'Indonesia Aku'",
+   "snip": "Icha Yang tampil di CCTV 4, membawakan dua lagu Mandarin dan karya \"Indonesia Aku\" sambil mengenakan kebaya. Program ini dijadwalkan tayang Februari 2027 saat I",
+   "img": "https://cdn1-production-images-kly.akamaized.net/s-6jjQ1YTBO20drtA4hmomoW8Dc=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9408654/original/016592600_1795996065-icha-yang-tampil-di-china-central-telev-b8ffab.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8344938/icha-yang-tampil-di-cctv-4-bawa-kebaya-dan-lagu-indonesia-aku",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-11-29T23:48:01Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Mark Tuan GOT7 Umumkan Pernikahan",
+   "snip": "Mark Tuan, anggota grup GOT7 umumkan pernikahan lewat surat dengan tulisan tangan.",
+   "img": "https://akcdn.detik.net.id/visual/2022/09/28/1428121996_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261130063605-234-1433030/mark-tuan-got7-umumkan-pernikahan",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-11-29T23:41:41Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Tayang Bareng, Doomsday dan Dune 3 Bakal Tarik Penonton ke Bioskop",
+   "snip": "Penonton diprediksi bakal membanjiri bioskop pada pertengahan Desember 2026 seiring dengan Avengers: Doomsday dan Dune: Part Three tayang bersamaan.",
+   "img": "https://akcdn.detik.net.id/visual/2026/11/24/film-avengers-doomsday-2026-1795489597376_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261128131746-220-1432658/tayang-bareng-doomsday-dan-dune-3-bakal-tarik-penonton-ke-bioskop",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-11-29T23:30:50Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6",
+   "name": "Liputan6",
+   "av": "",
+   "followers": 0,
+   "cap": "Heboh Stop The Wedding, Ketika Orang Takut Mengikat Janji Sehidup Semati",
+   "snip": "Stop The Wedding jadi tren anak muda yang mempertanyakan pernikahan, kesiapan finansial, dan komitmen.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/IMlusDBmWsqAmsChf-e4fySVvvo=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9407620/original/068599300_1795781470-WhatsApp_Image_2026-11-27_at_16.55.43__1_.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/news/read/8343992/heboh-stop-the-wedding-ketika-orang-takut-mengikat-janji-sehidup-semati",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-11-29T23:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "Vanessa Hudgens Spill Perawatan Kulit Setelah Melahirkan, Salah Satunya Skin Tightening",
+   "snip": "Vanessa Hudgens andalkan Volnewmer untuk perawatan kulit setelah dua kali melahirkan, ini alasannya!",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cantika.com/read/2124665/vanessa-hudgens-spill-perawatan-kulit-setelah-melahirkan-salah-satunya-skin-tightening",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-11-29T23:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Tatjana Saphira Dilamar, Kesehatan Ammar Zoni di Nusakambangan Bikin Khawatir",
+   "snip": "Tatjana Saphira Dilamar, Kesehatan Ammar Zoni di Nusakambangan Bikin Khawatir detikHOT 5 Gaya Lamaran Tatjana Saphira dan Andry Jonathan, Serasi Bernuansa Earth Tone Kompas.com Profil Andry Jonathan, Calon Suami Tatjana Saphira yang Berprof",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOUtJX2hFNVBiVlhZSWliVDZVemNMXzFCdmhNZDNDSTJOT1pvQUhaa0tsNUtvV2ZLYnpLTUhYcjA4SGpjUlVuNjR6Mm9RSEVYUE9IVnZXaXRVQzBBdUpJQ3JtNU5qUWJxYmsyUnhDbEcxNVF4NXhiRzFkNTdpa3oyc0JmZ0d3b0ZJandib0hxYjRuZTVlNEN5cUxob0VodmYycDc2Nl9WRmFxNVRUY1hmSnV6V27SAboBQVVfeXFMT2RoRFdmWUp0dXh2blVYd2hySnNqODZKal9qTDQzU2NtRzJ2S3NDcmM4LTR5ZWJ3RFFpUHFGMENkczUxdE15bzVocFJaQ1Y0YzRqclNFYjFlclBvMGRhZVBza1lFOHhuZnZrZHlMa2JtSEFyc3RzWmJxRmZwdnBheHZBRkFraDFGSkRsREowTnVNY3RiNG5qd0EydnEtYTA1SHgybmNzblVKRVc3OWhxUjRlRmQyR2NQaHl3?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-11-29T22:13:41Z"
   },
   {
    "k": "news",
@@ -125,8 +392,30 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-11-29T16:30:02Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Fun Fact! Marshel Widianto Ternyata Pernah Ditahan Gegara Palak Kapolsek",
+   "snip": "Fun Fact! Marshel Widianto Ternyata Pernah Ditahan Gegara Palak Kapolsek detikHOT Marshel Ceritakan Penahanan akibat Tuduhan Memalak Kapolsek bsinews.id Marshel Widianto Akui Pernah Ditahan karena Pemalakan Kapolsek Demokratis.co.id Marshel",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3ZHV000THZESm5vZUpuVGZIOHdoNUkwbUphNlFsZUQ1VUlhczFMblVDTTZxcHlhS3pfNTgzb2pocFRDaGw3QnIzeXctYV94OTR0WVhuaVJGdXd4WFNFVDF6QmlVaGxvc3JuWGdtWkg4dHJaNTBTMjhJbHY1TEt1NEEtUm1sbGRpSHM2R1g5U2tWM2x3clZBM3dsOUFJd1ZvYUpqMDJOY1lfNldLakHSAbMBQVVfeXFMT3FUWDhLSnlULUEyMnRKdVA0elY5ekVrcHFNdngxbktEaEJFZk5BMkZfQVY1X0FpQ0twenNiay1xb01EQ094RWZPajgzNmdwMERvN1RnWGZkY2phVEh2dEQteUlTZXJZZGpITlhnMXF6MW5rTUF2UHJCV2VfOWFMTU5DaXozQl9GU0c2MWwtSEswSjBxTTZrdHFsTml6czZJdHU2VEZwa2FyMXZGQmwxdlFuQ1U?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-11-29T16:04:15Z"
   },
   {
    "k": "news",
@@ -147,7 +436,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-11-29T15:31:59Z"
   },
   {
@@ -169,8 +458,30 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-11-29T15:10:27Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Gaya Nagita Slavina di Ultah Rayyanza, Padukan Sandal Jepit-Baju Rp 15 Juta",
+   "snip": "Gaya Nagita Slavina di Ultah Rayyanza, Padukan Sandal Jepit-Baju Rp 15 Juta Wolipop Selamat Datang Umur 5! Happy Birthday Rayyanza Malik Ahmad detikHOT Fadil Jaidi Hadiri Ultah Rayyanza, Isu Keretakan Hubungan dengan Raffi Ahmad Terjawab? R",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMm1lWHlhOEhaeFZSbFBRNUpOWmVGS0dxSF9HX0JMTU9HV0Q5TDM2djVhNWlxa3J0MjZwQkNIZXBkUVZDTXNrdFZfV05fOER4d0ZXamc0cXFuLXd1RF9Xa0VxOWVxQ3BGUzhEX3FtNVVMTV95SG5RM3lHaDRfU2dvbkwzTC1Ndk9fNTJNbnY1RmJ3c0FtdGlHVXllOXRIRjFHQWItNDU2eDc4RTcxMnM0S3phazE3TTVRUXNod0d0MnppaHFvMS13NtIBzgFBVV95cUxPc1huOWNNY3JmcV9OVExLR2k4ZEhGck9xREFQdmV0WVJ0c0VyVTZObDBHdk10dXFIbXZ1dTd4cXpTRUJsVDJwWmlqdWVvaVRqdENLWktQMWR3eXhqUWVab290Y3R1S25PbEhkRXdlejlrNFdoSnJGb0QyWHdoaE05Q0l3WHNXeWtEazByUUlRWEVleXM1Y1kzWXNkc0c5OVUxazdaU0pHNHBISlBEMTVHdzBKWXJnNDJIRWx2c1AtWHlseWpjWjFianFJaF9TUQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-11-29T15:00:07Z"
   },
   {
    "k": "news",
@@ -191,7 +502,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-11-29T13:54:34Z"
   },
   {
@@ -213,7 +524,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-11-29T13:47:36Z"
   },
   {
@@ -235,7 +546,7 @@
     "Liputan6"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-11-29T13:21:01Z"
   },
   {
@@ -257,7 +568,7 @@
     "detikcom"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-11-29T13:19:17Z"
   },
   {
@@ -279,8 +590,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-11-29T13:02:18Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Suzy dan Jennie BLACKPINK Nongkrong Bareng, Pamer Wajah Cantik Tanpa Makeup",
+   "snip": "Suzy dan Jennie BLACKPINK Nongkrong Bareng, Pamer Wajah Cantik Tanpa Makeup Wolipop Jennie BLACKPINK dan Suzy Quality Time Bareng, Asik Nge-wine dan Sauna IDN Times Jennie BLACKPINK Dihujat karena Foto Tanpa Filter Bersama Suzy WowKeren",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbkVaOHMzQjN3dzR0Q1kybEFSRWZScTNhdG41WFBsMTE4T0ctNU9kNVJkSllHVWM3QkViVTJiYUhISnNGd04wTHQzTGRlbGd5MmVxWkxYSW0wQURSUGRTaWVZVmliODZ6NTdNTXl3NjVZbkFKVmhjbmk2WTlHM202QktDQWoxSUNpTzBwR25JRW9PV1RWTjJlTEgwRGdBdEZCMWpadmdOMFVhNktuUkUycFVFYWpnV1pMdWlMODBhVUFBTzBRcnNkTNIBzgFBVV95cUxOZUo4R2JyNS1zSGhNMFRtUG55LXZrS0ZGM0prcjBIcG1vMlZ2Q2RfVExpMG1nclB2R0dmbC0zZlJpQnNTVmVsMFlzTUdNTEMwNC10VmlCSTJuRzBaZGhhX1NLcFNDWm5uWGhMYm42Rm50S2F0cHVzelJ2ZDA5R0RRcmc1UkZ1WmFEdnZLeFhxNWtqWHR2VkVxSjkwWlVnQXM4c3kzbW5HLTNaMXhkVzBTWXdadndXLW9ER2dOMjZ0X2ZDMzJSbGZ1U21ELXNjQQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-11-29T13:00:36Z"
   },
   {
    "k": "news",
@@ -301,7 +634,7 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-11-29T13:00:00Z"
   },
   {
@@ -323,7 +656,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-11-29T12:33:29Z"
   },
   {
@@ -377,7 +710,7 @@
    "av": "",
    "followers": 0,
    "cap": "Rifky Balweel Gugat PH ke Pengadilan!",
-   "snip": "Rifky Balweel Gugat PH ke Pengadilan! detikHOT Honor 70 Episode Tak Dibayar, Rifky Balweel Seret PH ke Pengadilan Inilah.com Rifky Balweel Gugat PH soal Honor 70 Episode Sinetron Demokratis.co.id Rifky Balweel Gugat Rumah Produksi ke Pengad",
+   "snip": "Rifky Balweel Gugat PH ke Pengadilan! detikHOT Honor 70 Episode Tak Dibayar, Rifky Balweel Seret PH ke Pengadilan Inilah.com Rifky Balweel Gugat PH soal Honor 70 Episode Sinetron Demokratis.co.id Honor Syuting 70 Episode Tak Dibayar PH, Rif",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -399,7 +732,7 @@
    "av": "",
    "followers": 0,
    "cap": "Bukan Sekadar Layar Tambahan, Ini Kecanggihan Back Display Xiaomi 18 Pro Series",
-   "snip": "Bukan Sekadar Layar Tambahan, Ini Kecanggihan Back Display Xiaomi 18 Pro Series Tek.ID Beda Spek Xiaomi 18 Pro dan Pro Max, dari Layar sampai Kamera Uzone.id Xiaomi 18 Pro Series didukung dua kamera Leica 200MP ANTARA News Megapolitan Saya ",
+   "snip": "Bukan Sekadar Layar Tambahan, Ini Kecanggihan Back Display Xiaomi 18 Pro Series Tek.ID Beda Spek Xiaomi 18 Pro dan Pro Max, dari Layar sampai Kamera Uzone.id Saya Ukur Performa Xiaomi 18 Pro, Ini Hasil Uji AnTuTu dan Geekbench Kompas.com Ha",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -548,6 +881,28 @@
   },
   {
    "k": "news",
+   "u": "https://janalokajournal.id/",
+   "name": "https://janalokajournal.id/",
+   "av": "",
+   "followers": 0,
+   "cap": "Nita Vior dan Vincent Kosasih Pisahkan Hasil Endorse Anak Jadi Tabungan",
+   "snip": "Nita Vior dan Vincent Kosasih Pisahkan Hasil Endorse Anak Jadi Tabungan https://janalokajournal.id/ Vior Beri Putri Tas Chanel untuk Kado Ultah, Vincent Kosasih Larang Flexing detikHOT Jerome Polin ke Ulang Tahun Vinica yang Disebut Mirip d",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTnJ0M0JGVjQ1cXBjU1BjQ05YLVVCZDhhamRpQ0xvRUlkVzAyc3lkREx4NVUzVERVY1VlOWxOSF9oOWdrSkpfY2h5QUZYTEUtbGRTRVN6NXEyZWU2YzhMNURsSFA4VlFfRG84YnloWjZPejNJWHV2Z1l0RHdhaU96QXR4UFdyeVJheUVRaG1OaUU5N05NeFRlTDdWekE0WDli?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "https://janalokajournal.id/"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-11-29T08:27:28Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -658,34 +1013,12 @@
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Saksikan Sinetron Kisah Nyata Siang, Minggu 29 November Pukul 13.30 WIB di Indosiar",
-   "snip": "Saksikan sinetron Kisah Nyata Siang, Minggu 29 November pukul 13.30 WIB di Indosiar.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8340484/saksikan-sinetron-kisah-nyata-siang-minggu-29-november-pukul-1330-wib-di-indosiar",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-11-29T06:00:00Z"
-  },
-  {
-   "k": "news",
    "u": "https://janalokajournal.id/",
    "name": "https://janalokajournal.id/",
    "av": "",
    "followers": 0,
    "cap": "Aktor Rio Reifan Resmi Menikahi Rere Usai Menggelar Acara Lamaran",
-   "snip": "Aktor Rio Reifan Resmi Menikahi Rere Usai Menggelar Acara Lamaran https://janalokajournal.id/ Rio Reifan Umumkan Pernikahan, Doa Baik Mengalir detikHOT Profil Rio Reifan, Aktor Tukang Bubur Naik Haji yang Resmi Menikahi Rere www.topik.id Ri",
+   "snip": "Aktor Rio Reifan Resmi Menikahi Rere Usai Menggelar Acara Lamaran https://janalokajournal.id/ Rio Reifan Umumkan Pernikahan, Doa Baik Mengalir detikHOT Profil Rio Reifan, Aktor Tukang Bubur Naik Haji yang Resmi Menikahi Rere TOPIK.ID Rio Re",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -873,7 +1206,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-11-29T01:00:00Z"
   },
   {
@@ -895,7 +1228,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-11-29T00:30:00Z"
   },
   {
@@ -917,7 +1250,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-11-28T23:54:27Z"
   },
   {
@@ -939,7 +1272,7 @@
     "https://janalokajournal.id/"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-11-28T23:51:57Z"
   },
   {
@@ -961,7 +1294,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-11-28T23:50:19Z"
   },
   {
@@ -983,7 +1316,7 @@
     "https://janalokajournal.id/"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-11-28T23:47:41Z"
   },
   {
@@ -993,7 +1326,7 @@
    "av": "",
    "followers": 0,
    "cap": "Ramalan Shio Hari Ini Minggu 29 November 2026, Simak Peruntungan Rezeki, Karier, Asmara dan Kesehatan",
-   "snip": "Ramalan Shio Hari Ini Minggu 29 November 2026, Simak Peruntungan Rezeki, Karier, Asmara dan Kesehatan TOPIK.ID 4 Shio Diprediksi Raih Kesuksesan dan Keberuntungan pada 29 November 2026 Kompas.com Ramalan Shio Hari Ini untuk Peruntungan Cint",
+   "snip": "Ramalan Shio Hari Ini Minggu 29 November 2026, Simak Peruntungan Rezeki, Karier, Asmara dan Kesehatan TOPIK.ID 4 Shio Diprediksi Raih Kesuksesan dan Keberuntungan pada 29 November 2026 Kompas.com Ramalan Shio Hari Ini, Bagaimana Peruntungan",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1029,28 +1362,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-11-28T17:48:04Z"
-  },
-  {
-   "k": "news",
-   "u": "radartvnews",
-   "name": "radartvnews",
-   "av": "",
-   "followers": 0,
-   "cap": "\"Ruby\" Tembus 3,4 Miliar Streaming, Jennie Jadi Solois Perempuan K-Pop dengan Streaming Album",
-   "snip": "\"Ruby\" Tembus 3,4 Miliar Streaming, Jennie Jadi Solois Perempuan K-Pop dengan Streaming Album radartvnews",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkxpaElVVFlDaDNzMlhZMVBNQ2tpNWVZRE0tRlZjV1NoSWgxb2UwNjRyYkdkaFhwVEtHSGMzRmpmWWhIU1RrNTV4Yml2SS1VaWZXN0hpdmlYa2lxZWZ1TmpGVnZXQjZXYkVreUE1Z1VYVmw5SHFKQXJRUEc2Vi0wMW5HTEp0SzYxUXNQRTc3cGJlUEVlSVZZTTBZT0RjZmNZMV8zV3dmZHpGM09OcXBPc1lFZWduTWc2TllWek9yYTBieHpUMlJIZHU1TV9FVWdsRk5uRUI3NNIB3AFBVV95cUxQbkM2MF9MXzNZS09XZlVZX0NEWlQ5STdVbllIMUF1SkVULTJBcHZmNk14Z2lTcW54Y1psTVRvb1VRZFJYUGRxWGRMV19QazhqeElLcHdZR21oQUx5bC13U043YmZrTWJ1djQ5T1c1WXFPR3lfd09hdEpGOUg4TmVTM19zS3Joa2NLeWhVNmJ3ZkwybFh6N0p1dkxRa3JsaWtMelM5VHdpcEplSHNUSnUwSDhvWWVrSndnR3ZtUVpvVUU2aHlFY1docWx3ckhCSmVjSFZISzIwTi1hajJQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "radartvnews"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-11-28T17:46:06Z"
   },
   {
    "k": "news",
@@ -1098,28 +1409,6 @@
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Lee Dong Yeon Minta Maaf Usai Surat Fan Ditemukan di Sampah",
-   "snip": "Aktor musikal Lee Dong Yeon minta maaf setelah surat penggemar ditemukan di tumpukan daur ulang. Simak kronologi dan pernyataannya selengkapnya di sini!",
-   "img": "https://cdn0-production-images-kly.akamaized.net/UDtDBxiYR7Qnw9m0LNo3qMf69hs=/0x235:3072x1966/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9408153/original/034604300_1795879515-_____________4_____________________________________________._______________________________________________________________.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8344516/lee-dong-yeon-minta-maaf-usai-surat-fan-ditemukan-di-sampah",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-11-28T15:26:26Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -1139,28 +1428,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-11-28T15:22:23Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Bentuk Bakti Bella dan Chiki Fawzi Perhatikan Ikang Fawzi Sehari-hari",
-   "snip": "Bentuk Bakti Bella dan Chiki Fawzi Perhatikan Ikang Fawzi Sehari-hari detikHOT Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3NpWmZLTTlNbGFRQXBiVVBodkdqb0l4NzRta1g4MWJlRmlCTkdUMllnMG5yRGpMRF9acDlocC1nQTFYNFExTld5alpieUY5Y1BSazk4YWZKanFBM0xucFVXandyOTRWTTlwZDd6dEZMRHZJMGU2U21MRS15S2xKbDd4OVBVLVNYNlY3aENLSFhFUW1tRDBnQ0hTRVZfaWVuLUhlVnF0M1VoTmPSAbABQVVfeXFMUGc0azVUak41dERKLUhhbVRaWFF2N0k5NHR3R1JKcW00aWFYY3VQdF8xSk5BRkpZajBoTVM3TE5ialdSVGRwQTF4YWdNZm5lLXlZMUp1S3dOd3BXcmRsSnZ6ZktuY2RqNnVfMi0teUJNN21JbTdubjJTbzZBOThITjhGYWdETGM5NEkzNXhnbk5EUnBPSXRlTVR2V0p3UE96OTNPemNCRTMwRTNaRXpZbHI?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-11-28T14:10:59Z"
   },
   {
    "k": "news",
@@ -1205,50 +1472,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-11-28T12:30:15Z"
-  },
-  {
-   "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Monica Bellucci Kenang Jadi Bond Girl Tertua di Usia 50",
-   "snip": "Monica Bellucci Kenang Jadi Bond Girl Tertua di Usia 50 detikcom Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDdpUzRCRzhENkVPV3I5b1Z3WW1VVVZTbDloRlJfSjBXb0VxLVlwQlhBRG00ZWtrak11ZG9QQTlDSmx5RHhvRTVHVWtzQ0RNM01WUXp4R2gtOG5DQ2RJNFNpcjZTa2pfeXJZanh5bEdISWZhcWJpNGZ4eDBlZHNKRHRTTTFpQmVzSkd1SHlGTUZ4Vmt5d3lpQ2JHbDJJQdIBowFBVV95cUxPSmMyRldXTDA3V29Qcjl2dTdCRC1lOER0VFBaNldBZExIam51UFVadVh1eFNYLVdqbllJZlFvMnpCTDZfR1M2VGRQT1RManJaZGxVNGRLdFBiYVlqV0Zmd1Nyby1VYjJxd0dPQTVFN2x1RkxRS0NyRFFCLUVBYVgtQUlFNUF4dnZUeHBXOVBOSk4tY0pMME03ZGJmN3d3RzJUYWxF?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-11-28T11:26:36Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Natalie Sarah Akui Menyesal Tak Dampingi Putri Sulung Sejak Kecil",
-   "snip": "Natalie Sarah Akui Menyesal Tak Dampingi Putri Sulung Sejak Kecil detikHOT Natalie Sarah Bebaskan Anak Pilih Jalan Karier, Tak Harus Kerja Sesuai Ijazah detikHOT Natalie Sarah Bebaskan Nadiva Maureen Menjajal Karier di Musik dan Hiburan gad",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkxkellOS0JKM3pvVmJIcTNpU0Q4MFBrWnBVN0dvNUpTbXBKaEl0VXh2U0ZUbTFic1NlSmRIcmJKWDJSdEtKbE9oTlNZWHZTUGk4UFJnWjJsRy0tSV9paFJzY0NIS2FiLWQxX3VNMm1uQUEzMG9RN2hOVDZldS1QbjJTTGpGcGxMX0VXLXN5a0VfZTdYMU9oZkZxZHZyaFBteDVfdFRn0gGrAUFVX3lxTE84RWxId041M2ZNampOUGxwRkJFV1p0ZDFmWTNpZGtrOWZnZWxwblVoZ1hsVHRDb3Y3QlA1NGdzbXdvdXJXOGtoVU5NOGMtWmpIZjgwNVFKU3Vac09QU0htUlo0NXlGSTg1WTBWNnRTaHBWbHpZdktiNWRRbUJaUm41Y1lYbEdTUzVyQTdfUkhEemFrMExGMmtSdWFRdFBtWXdseUdHVVNBRWJ4VQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-11-28T11:15:42Z"
   },
   {
    "k": "news",
@@ -1401,7 +1624,7 @@
     "https://janalokajournal.id/"
    ],
    "hot": [],
-   "sc": 30,
+   "sc": 20,
    "ts": "2026-11-28T00:02:53Z"
   },
   {
@@ -1472,50 +1695,6 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Eks Mertua Dukung Tasya Farasya Ambil Langkah Hukum",
-   "snip": "Mantan mertua Tasya Farasya mendukung langkah beauty influencer tersebut untuk menyelesaikan polemik antara Tasya dan Ahmad Assegaf, secara hukum.",
-   "img": "https://akcdn.detik.net.id/visual/2026/10/27/tasya-farasya-1793083788132_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261127184824-234-1432504/eks-mertua-dukung-tasya-farasya-ambil-langkah-hukum",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-11-27T12:00:48Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Rekomendasi dan Sinopsis Film Baru di Bioskop Akhir Pekan Ini",
-   "snip": "Berikut sinopsis 5 rekomendasi film akhir pekan ini di bioskop.",
-   "img": "https://akcdn.detik.net.id/visual/2026/11/26/film-pulang-kampung-2026-1795657542997_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261127115412-220-1432253/5-rekomendasi-film-akhir-pekan-pulang-kampung-dan-hexed",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-11-27T10:00:24Z"
-  },
-  {
-   "k": "news",
    "u": "lph lppom",
    "name": "lph lppom",
    "av": "",
@@ -1535,50 +1714,6 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-11-27T04:16:16Z"
-  },
-  {
-   "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "5 Gaya Lamaran Tatjana Saphira dan Andry Jonathan, Serasi Bernuansa Earth Tone",
-   "snip": "5 Gaya Lamaran Tatjana Saphira dan Andry Jonathan, Serasi Bernuansa Earth Tone Kompas.com Hobi Kulineran, Tatjana Saphira Cicip Froyo di Bali hingga ke Pasar di Laos detikFood Gaya Makeup Tatjana Saphira saat Tunangan, Soft Glam Nuansa Peac",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVhtdUtkOXZocldoSVhDOTZWd2RwZDVsUGdsZGRhc3g5aTBMQUprdzluOXZJeVdyRER1Ymc4aEZpY3hUZXVKcHdwU2VwcTRMajZybzBFTUd6MTFBTE9ZczlUVkY5SmdZUFJtOGEwNWtOQWFZZTlqNS1MVVJEXzVoZnhlZHNLVEs2eGxQRzF0YmdKQXNiLXRkamU2RTNMczJmN1ZyTTFqUEhCT2NnR0lFZ0dXZTZYVnlVT2dmMlJHV0dMbkFrT0E?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-11-26T10:40:00Z"
-  },
-  {
-   "k": "news",
-   "u": "Trans TV",
-   "name": "Trans TV",
-   "av": "",
-   "followers": 0,
-   "cap": "Fajar Sadboy Beli Rumah Untuk Keluarga, Oma Diboyong Dari Gorontalo",
-   "snip": "Fajar Sadboy Beli Rumah Untuk Keluarga, Oma Diboyong Dari Gorontalo Trans TV Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbHBpbmZOYUxlYkhPd211Z091OUhxUkdRTnNfVjR2c0lXZV9HcTdiMWFzbEhsUEZlYW1hWkUzc0lVeWJERnN2dHl4TXJ5RjhRWTVLYTVpakZYNnVqTDVQTVdSVE9aMTVIT0VJekVMY1c1c1RRelk4MU5WZ3RzZ1MwSW1PVkdyNVZWY1dRRG41UjRsS2NGWXcxcVpOQ3phaDlWVXpXekNNdF8zVWFvLTFQZUFaTnE?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Trans TV"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-11-26T09:05:21Z"
   },
   {
    "k": "news",
