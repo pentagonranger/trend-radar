@@ -1,6 +1,47 @@
 {
  "topics": [
   {
+   "t": "Btc Idr",
+   "q": "btc idr",
+   "cat": "Musik",
+   "reg": "ID",
+   "ch": [
+    "Google Trends",
+    "Portal Berita"
+   ],
+   "src": [
+    "Google Trends",
+    "CoinCodex",
+    "CoinMarketCap",
+    "CryptoRank"
+   ],
+   "d": "2026-12-05",
+   "url": "https://coincodex.com/crypto/kingboard-laminates-tokenized/exchanges/",
+   "n": "Kingboard Laminates Tokenized Stock Exchanges - Buy, Sell & Trade HK1888",
+   "vol": 100,
+   "vu": "pencarian"
+  },
+  {
+   "t": "Ut",
+   "q": "ut",
+   "cat": "Film & Series",
+   "reg": "ID",
+   "ch": [
+    "Google Trends",
+    "Portal Berita"
+   ],
+   "src": [
+    "Google Trends",
+    "UT News",
+    "KVUE"
+   ],
+   "d": "2026-12-05",
+   "url": "https://news.utexas.edu/2026/12/04/thirteen-ut-faculty-members-receive-nsf-career-awards/",
+   "n": "13 UT Faculty Members Receive NSF CAREER Awards",
+   "vol": 200,
+   "vu": "pencarian"
+  },
+  {
    "t": "Roger Danuarta dan Cut Meyriska Pantang Bawa Masalah ke Tempat Tidur",
    "q": "Roger Danuarta dan Cut Meyriska Pantang Bawa Masalah ke Tempat Tidur",
    "cat": "Selebriti",
@@ -47,6 +88,160 @@
    "name": "Liputan6 Showbiz",
    "av": "",
    "followers": 0,
+   "cap": "Totalitas Surya Saputra, Berat Badan Sentuh Rekor 101 Kg demi Film Meja Tanpa Laci",
+   "snip": "Surya Saputra menceritakan pengalaman berat badan tembus satu kuintal untuk pertama kali seiumur hidupnya.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/Pd-62IE0lkiHSu0Bdito1vjFWIc=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9413005/original/056332500_1796403477-1000697936.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8348737/totalitas-surya-saputra-berat-badan-sentuh-rekor-101-kg-demi-film-meja-tanpa-laci",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-05T01:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Sinopsis dan Karakter Drakor Gift, Kim Woo Bin Jadi Pelatih Bisbol Berkemampuan Istimewa",
+   "snip": "Drakor Gift yang memadukan drama olahraga dan fantasi akan mulai tayang perdana pada Sabtu (5/12/1026).",
+   "img": "https://cdn1-production-images-kly.akamaized.net/Zzfs25agbcpGv4fjV5WmlcuL_cY=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9411800/original/012055600_1796284883-gift.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8348260/sinopsis-dan-karakter-drakor-gift-kim-woo-bin-jadi-pelatih-bisbol-berkemampuan-istimewa",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-05T00:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Antara",
+   "name": "Antara",
+   "av": "",
+   "followers": 0,
+   "cap": "Mengenal Faktor yang Memengaruhi Pergerakan Saham BUMI",
+   "snip": "Saham PT Bumi Resources Tbk (BUMI) menjadi salah satu saham sektor pertambangan batu bara yang menarik perhatian ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/12/05/saham-bumi_1.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.antaranews.com/berita/5900211/mengenal-faktor-yang-memengaruhi-pergerakan-saham-bumi",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Antara"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-04T23:47:16Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Jadwal Konser Akhir Pekan, 5SOS dan D'MASIV",
+   "snip": "Berikut jadwal konser akhir pekan ini pada 5 dan 6 Desember 2026 di Jakarta dan sekitarnya.",
+   "img": "https://akcdn.detik.net.id/visual/2026/04/28/5-seconds-of-summer-1777369020484_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261204182041-227-1435141/jadwal-konser-akhir-pekan-5sos-dan-dmasiv",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-04T23:20:06Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Tom Holland Dulu Alkoholik, Zendaya Sempat Minta Putus",
+   "snip": "Tom Holland Dulu Alkoholik, Zendaya Sempat Minta Putus detikcom Zendaya Ungkap Pengaruh Keputusan Tom Holland Berhenti Minum Alkohol terhadap Hubungan Mereka Medcom.id Matt Damon Sebut Pernikahan Zendaya dan Tom Holland sebagai Pernikahan T",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2dmbGV3OEktSlotNk9BT0Q0OGJweUgwbXFyVWtXbWd2eGVzVkl6TV9aU2hRaFd2VnEtZXVvVlp5V2RjTnNGWWlvanVvbjZWZEh5SjZiRjgwYjE4MklYOEprLTlIaF9Nc05tWUlQb2FJMi12QjZBWTMwNThsd2pDSHNmRER3OGpVRGJLLXlTOGxJR2tFWUlLZTkwa1hXblnSAaQBQVVfeXFMUC1LMGpJRVRpaEticTJ0cWxFTU51bnhVN05DMm1IZlhsaGk3LWpYZ2VxRXFlQzNkY19OUVlkVzFjbzRLc3B3ZUdVRURVVHdCV01SWkRvVkFGSDdmWE1LX3FPZjFBMGg4c1JGNVBnamcybDY0UlpxWmNTYUNKZFRzVUkyTjJUSktZVFloWXJFVlhRa3B4WXd5OTB5akVDWFdCZkFTT1Q?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-04T23:02:35Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Cara Stephen Chow Ubah Sinema Mandarin",
+   "snip": "Cara Stephen Chow Ubah Sinema Mandarin detikcom",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOanBTS3lUTUUwQ0stbjloRkRZMXBwbkJZcGlIMFVpSG5jOEVvVmt6VU5rMXlCMlkzbE9tbE1mUEJ1YWgxUlIxQTRXVHl3c2lKNzZOaW8xQUxMVjk2ODFhVlFEQXFYTUlJbE83Wkstak9sbzkzUExwWmRVTlZhMm1UT00zbllpRG_SAYwBQVVfeXFMTXN0RlB0aE1QVzUtZ1lvZ0dmQ3ZWdGZOWmF0ZlU4SVJPVUV5bmVVMFRZMll1WVVBbFREZFU3V1NtRFZGSGdyaWxkZ3QweVdJMFVMb1hSYnN4cXNMR05MejJHX3RBci1fNE5kNTJpOTlsZkxYSm8zWThZWnBDck9ISE81R0prTmw2M0tZdE4?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-04T22:39:35Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Ke Jakarta, Ding Yuxi Ungkap Cerita di Balik Dua Dracin Terbarunya",
+   "snip": "Ding Yuxi blak-blakan soal pengalaman di balik penggarapan dua drama terbarunya yang dijadwalkan tayang pada 2027 di WeTV.",
+   "img": "https://akcdn.detik.net.id/visual/2026/11/26/drama-china-the-palace-stewardess-2027-1795674977305_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261204191926-220-1435172/ding-yuxi-bocorkan-kesan-syuting-dua-drama-terbaru-tayang-2027",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-04T22:00:05Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
    "cap": "EVAN Naik Bajaj di Jakarta, Tampil Kasual dengan Outfit Serba Hitam",
    "snip": "EVAN menikmati pengalaman naik bajaj di Jakarta. Ia tampil santai mengenakan busana serba gelap, kacamata hitam, dan aksesori kalung.",
    "img": "https://cdn1-production-images-kly.akamaized.net/xWi-hFecnYVgt220-y2qNb94C2Q=/0x350:1999x1477/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9413006/original/008475200_1796403618-SaveClip.App_939218765_18115498346352337_1786740218754312723_n.jpg",
@@ -60,52 +255,8 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-04T17:20:41Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Surya Saputra Perankan Komandan Polisi di Film Meja Tanpa Laci, Bicara Realita dan Harapan",
-   "snip": "Surya Saputra menceritakan riset yang ia lakoni untuk film Meja Tanpa Laci.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/18sGDsEzM4msrL3FqDn2GeqnLK8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9410691/original/066277500_1796192814-26138.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8348735/surya-saputra-perankan-komandan-polisi-di-film-meja-tanpa-laci-bicara-realita-dan-harapan",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-04T16:45:29Z"
-  },
-  {
-   "k": "news",
-   "u": "Antara",
-   "name": "Antara",
-   "av": "",
-   "followers": 0,
-   "cap": "Aktor negara banyak terlibat kekerasan terhadap perempuan Papua",
-   "snip": "Komisi Nasional Anti Kekerasan terhadap Perempuan (Komnas Perempuan) menyebut bahwa keterlibatan aktor negara dalam ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/04/WhatsApp-Image-2026-12-04-at-14.05.26.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5900055/aktor-negara-banyak-terlibat-kekerasan-terhadap-perempuan-papua",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Antara"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-04T16:44:30Z"
   },
   {
    "k": "news",
@@ -126,30 +277,8 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-04T16:35:41Z"
-  },
-  {
-   "k": "news",
-   "u": "Antara",
-   "name": "Antara",
-   "av": "",
-   "followers": 0,
-   "cap": "Vivo umumkan S70 Series bakal meluncur pada 14 Desember",
-   "snip": "Vivo resmi mengonfirmasi jadwal peluncuran seri ponsel pintar terbarunya, Vivo S70 Series, pada 14 Desember 2026 di ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/04/1000176473.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5900051/vivo-umumkan-s70-series-bakal-meluncur-pada-14-desember",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Antara"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-04T16:34:37Z"
   },
   {
    "k": "news",
@@ -170,7 +299,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-04T16:00:23Z"
   },
   {
@@ -192,8 +321,30 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-04T15:51:54Z"
+  },
+  {
+   "k": "news",
+   "u": "detikNews",
+   "name": "detikNews",
+   "av": "",
+   "followers": 0,
+   "cap": "Pembunuh Pacar di Serpong Sempat Kasih Napas Buatan ke Korban Sebelum Kabur",
+   "snip": "Pembunuh Pacar di Serpong Sempat Kasih Napas Buatan ke Korban Sebelum Kabur detikNews 8 Fakta Wanita di Serpong Tewas Dibunuh detikNews Kurang dari 24 Jam, Polisi Tangkap Terduga Pembunuh Perempuan di Tangsel Tribratanews Fakta-fakta Pembun",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkZnR1FHd2lBdFN5elc5RTF1emRZcUdGcXBvaHhzQjZkQkFfc1FyYVJLWEpvTnA1U3YyVXlab05mM2sxNVJfa3h3ZC1TeXVEN3kyeTZNcm1NdnVwcjBiMHloRDRKaUVqUHVWeEpUM3pzd2lzbXRic3RlMjNoR3BScGozWlBNVnRCSDY2U1V2bG9lakh6Q21wTU5sNWpKcUt1UmhmRzZaaGl0UzhGMmp0WDV3czVWd9IBuwFBVV95cUxNdEJHQmNCY09Pd1lsemMtbTlLQWpqbWNMakdxNDVQdTFXckN4MExreS1ZWXZ6YVVSczRZX3NGYVh2X0VVT0NlSExEbVNjcGFfU0VtTHVqNFRpcEp3SHVyMzJrM1BDbnlUeG56dUhwY0lSRGh3VFI2TUV6THZFcWFFM2kxZkQ2RVhwRGxycUphUV9zOFpTaDVzSTYwM0lZYlZxREc5OVJNcnFjQ0x1dmhxVTlNSmNBcmN4V0Nj?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikNews"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-04T15:04:18Z"
   },
   {
    "k": "news",
@@ -214,7 +365,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-04T15:00:13Z"
   },
   {
@@ -236,7 +387,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-04T14:10:26Z"
   },
   {
@@ -258,7 +409,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-04T14:00:21Z"
   },
   {
@@ -280,7 +431,7 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-04T13:36:40Z"
   },
   {
@@ -302,7 +453,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-04T13:00:20Z"
   },
   {
@@ -370,6 +521,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-04T12:05:17Z"
+  },
+  {
+   "k": "news",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
+   "av": "",
+   "followers": 0,
+   "cap": "Peti Jenazah Karya Nasirun Antar Kepergian Oei Hong Djien, Simbol Persahabatan hingga Akhir Hayat",
+   "snip": "Peti Jenazah Karya Nasirun Antar Kepergian Oei Hong Djien, Simbol Persahabatan hingga Akhir Hayat Kompas.com Oei Hong Djien, Seni Rupa sebagai Jalan Hidup Kompas.id Staf: Lanjutan pengelolaan Museum OHD tunggu pembicaraan keluarga ANTARA Ne",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVDhZcUxNcko2OVE0b0VpTVhCa0w0UVI3WDctMWxHaFBuQXFtY1JYSUJRalRBWTE2Z1dzT3RWSmdDZGZoRklKZ1BHVDU4Z3JzczctaVpSU2xHaWpySWtVZ3ZreE9MR1pRMDZ6TXFra3diQnRfdHFIeVN4NTFTdVp5Q3ZuSEJ1SWtvTGRNb2hrMGtYT3ZOeTMyNEY1c0FRU0pmYkx2NGplUHJ4TTNreVZnRG9FQ3RIalJhcG1OU3Jpc3Brb1c2T2c?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Kompas.com"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-04T12:03:00Z"
   },
   {
    "k": "news",
@@ -615,6 +788,28 @@
   },
   {
    "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Bintang Cilik 'The Walking Dead' Hilang dari Rumah, Terungkap Kondisinya Kini",
+   "snip": "Bintang Cilik 'The Walking Dead' Hilang dari Rumah, Terungkap Kondisinya Kini Wolipop",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcXg3M3lsTENnNkx6OUNxVXRmN1JYZVo4T1Q2LXZpa2lQcmxtTHp6cFFjQzVTd3BMNzRoNV9pTy0yTXdTeWJ2YUxaTnA4Z0JTb2ZfYUR6VFNVOWJ2QkJSQVd1LWU1ZHdPV1RQRlpDcXVjVThhUkZiYnAzTng5eS1ISWpBM0NRbXZqQkpFbWtaazhCcUZiQnlNMWhadzJfV1hwTlYzQWZiRnBGblVBZzBBVTlvdnV1cUFzanQyckhqak9ub1ZBY0hmRNIBzgFBVV95cUxNQnA4TFI5Z21HZzN2eFhiNUhKTWstM1FjUDAtUElJRm82emdpYXRzdUJJZ2NUbXQwdGRXYWpROGlWRXRGWnFCektVV3A1VzV3VmVoU0Q2MzdxVVBEdXJQZGgzaXZFZ25QZTJFQW90Q25MOHdtM3NGRXZhYnZpSzRjaXhycm5PZGVLNzdJRGp6blBCbDBCMXVlTVJaR2FjSmhGLU0xODFfdEQtRGxhc2ZfdlNNd3hpbk10RmJKV0RGOG1GWDR4OE9Zdjc0U25odw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-04T08:30:45Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -659,34 +854,12 @@
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Eca Sukma Jalani Sumpah Profesi Psikolog, Siap Rilis Lagu Terkait Kesehatan Mental",
-   "snip": "Salah satu alasan ketertarikan Eca Sukma terhadap psikologi, berangkat dari keinginannya memahami berbagai persoalan yang berkaitan dengan perilaku manusia.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/SVTTAyg2PnR590NtPGC_PAzaSjk=/0x28:1280x749/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9412627/original/043002800_1796370672-WhatsApp_Image_2026-12-03_at_07.59.11q.jpeg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8348410/eca-sukma-jalani-sumpah-profesi-psikolog-siap-rilis-lagu-terkait-kesehatan-mental",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-04T07:51:53Z"
-  },
-  {
-   "k": "news",
    "u": "https://janalokajournal.id/",
    "name": "https://janalokajournal.id/",
    "av": "",
    "followers": 0,
    "cap": "Citra Anidya Tanggapi Santai Rumor Putus Dari Chef Juna Serta Isu Sara Wijayanto",
-   "snip": "Citra Anidya Tanggapi Santai Rumor Putus Dari Chef Juna Serta Isu Sara Wijayanto https://janalokajournal.id/",
+   "snip": "Citra Anidya Tanggapi Santai Rumor Putus Dari Chef Juna Serta Isu Sara Wijayanto https://janalokajournal.id/ Profil Citra Anidya, Kekasih Chef Juna yang Berprofesi sebagai DJ Mashable Indonesia Respons Citra Anidya Soal Galau-Isu Putus Sama",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -744,28 +917,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-04T07:30:14Z"
-  },
-  {
-   "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Oei Hong Djien Meninggal, Nasib Museum OHD Tunggu Keputusan Keluarga",
-   "snip": "Oei Hong Djien Meninggal, Nasib Museum OHD Tunggu Keputusan Keluarga Kompas.com Peti Jenazah Karya Nasirun Antar Kepergian Oei Hong Djien, Simbol Persahabatan hingga Akhir Hayat Kompas.com Oei Hong Djien, Seni Rupa sebagai Jalan Hidup Kompa",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSXNxZDM4bmY0YnMxS3JsN1ZMYmdtd244eW0zMmFkMDlxVVFlM1QzQ1ZkRFZJMXNfQlNSQ1NIamVXcU02ak9HQXNwYTVNMkI0V3VjMnEzbWhfTmNrbUFhWUpnZkc1UmNBNTFPcE5ZUGhzNHdhdXp6ZDZZdEdYYW5TNk9sNXRQd1o1bjVwbDlmcjBsUExrOElkSkIwOENLTmxiR01ZNUQyN1kybk5qNHBnaWJOYjdfZDNKYkxxX3pkaHQ1UUF4VldBbHVB?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-04T07:16:00Z"
   },
   {
    "k": "news",
@@ -835,34 +986,12 @@
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Jin BTS Berdonasi Rp 4 Miliar Lebih ke 3 Layanan Kesehatan Korea pada Hari Ultahnya",
-   "snip": "Selamat ulang tahun Jin BTS! Jin BTS berdonasi masing-masing 100 juta won atau sekitar 1,4 miliar rupiah ke tiga layanan kesehatan Korea Selatan.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/iLfP4HnZUiTZ7vCzV0FO2s16fYE=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9412487/original/078424800_1796359075-943654947_18144545252690094_5508980810088721774_n.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8348213/jin-bts-berdonasi-rp-4-miliar-lebih-ke-3-layanan-kesehatan-korea-pada-hari-ultahnya",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-04T06:14:48Z"
-  },
-  {
-   "k": "news",
    "u": "Wolipop",
    "name": "Wolipop",
    "av": "",
    "followers": 0,
    "cap": "Gaya Mayangsari Kumpul Bareng Artis Lawas, Kehadiran Diana Pungky Bikin Salfok",
-   "snip": "Gaya Mayangsari Kumpul Bareng Artis Lawas, Kehadiran Diana Pungky Bikin Salfok Wolipop Mayangsari Kumpulkan Enam Artis Senior dalam Reuni Persahabatan https://www.suaralandak.co.id/ Mayangsari Pamer Kebersamaan dengan Lima Sahabat Artis Sen",
+   "snip": "Gaya Mayangsari Kumpul Bareng Artis Lawas, Kehadiran Diana Pungky Bikin Salfok Wolipop Lihat judul & perspektif lainnya di Google Berita",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -906,7 +1035,7 @@
    "av": "",
    "followers": 0,
    "cap": "Shin Min Ah Dapat Penghargaan Hollywood Berkat The Remarried Empress",
-   "snip": "Shin Min Ah Dapat Penghargaan Hollywood Berkat The Remarried Empress detikcom Profil Shin Min Ah, Bintang Drama Korea yang Raih Penghargaan KALH Honors 2026 Bewara Shin Min Ah Raih Penghargaan Aktris Terbaik di Amerika Serikat Jelang Annive",
+   "snip": "Shin Min Ah Dapat Penghargaan Hollywood Berkat The Remarried Empress detikcom Shin Min Ah Raih Distinguished Actress Award di KALH Honors Berkat The Remarried Empress Inforiau Shin Min Ah Raih Penghargaan Aktris Terbaik di Amerika Serikat J",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -950,7 +1079,7 @@
    "av": "",
    "followers": 0,
    "cap": "Momen Ariel NOAH dan Luna Maya Hebohkan Resepsi Pernikahan Sean Gelael",
-   "snip": "Momen Ariel NOAH dan Luna Maya Hebohkan Resepsi Pernikahan Sean Gelael https://janalokajournal.id/ Terpopuler: Luna Maya dan Ariel Ketemu, Cherly Juno-Suami Digugat Orang Tua Sendiri VIVA.co.id Ariel NOAH Salting Lihat Luna Maya Joget di De",
+   "snip": "Momen Ariel NOAH dan Luna Maya Hebohkan Resepsi Pernikahan Sean Gelael https://janalokajournal.id/ Ariel NOAH Salting Lihat Luna Maya Joget di Depannya: Sampai Susah Nyanyi Gue SINDOnews Lifestyle Luna Maya Joget di Nikahan Sean Gelael, Ari",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -964,28 +1093,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-04T04:55:03Z"
-  },
-  {
-   "k": "news",
-   "u": "Wolipop",
-   "name": "Wolipop",
-   "av": "",
-   "followers": 0,
-   "cap": "Foto Perayaan Sederhana Ultah ke-2 Putri Jessica Iskandar, Hagia Bikin Gemas",
-   "snip": "Foto Perayaan Sederhana Ultah ke-2 Putri Jessica Iskandar, Hagia Bikin Gemas Wolipop Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnFRc1ItY0VmVEpUZFFVVmhzaXZyQjltUXJlWEtkNF9NV2NrRW1jVHlYMF9IdU4yc3VENGpFRVNNZzNjM24wZVpPQnVmVjBjcDlybW51NzVuUkg0b2ItRVBpWDJkbUZCSnI5a3h2V25RdTJlZmZaU3dJSDBTQ2RaQlZLZGRCaG1sR2NHNDNhelhUb1RpQ0dXa2lSWTc3YVViQjhxWHlzRlYwREV0clVGMU9UQ3ZCZEFzQVprMGRwUzhGNEY2amQxVzln0gHPAUFVX3lxTE0wc0lKR25YanRpMGdiSDJXd3VKRkdMSk9uckpyUHJkaDJZNmtUOXJjdUhkZjB4UV8tVGVBWXRYanJHMUJfaUxEUEpoenVxRXg5ZEZqZjlOU3BzbUY5eTZqNzcyeTVnazFVb3ZvcTZHY0hwdEZwNmZod045YUowdEZTVmRxVUtRcTJFU2M2VURySU8tZ2ZWdUVsY3RkUThFMHlTay16dmh6T2kxMjRFX0d2Z18zQUk4cTd1OVBaQ1Z0Nm9FcDQxdm1lMm84N2ZqTQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Wolipop"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-04T04:00:24Z"
   },
   {
    "k": "news",
@@ -1072,7 +1179,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-04T01:00:42Z"
   },
   {
@@ -1094,7 +1201,7 @@
     "Wolipop"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-04T00:00:47Z"
   },
   {
@@ -1116,7 +1223,7 @@
     "detikInet"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-03T23:45:43Z"
   },
   {
@@ -1138,7 +1245,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-03T23:41:35Z"
   },
   {
@@ -1160,7 +1267,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-03T22:00:05Z"
   },
   {
@@ -1302,7 +1409,7 @@
    "av": "",
    "followers": 0,
    "cap": "Marsha Aruan Langsung Hadiri Pemakaman Nenek Sepulang dari Korea",
-   "snip": "Marsha Aruan Langsung Hadiri Pemakaman Nenek Sepulang dari Korea detikHOT Marsha Aruan Kehilangan Ibu dan Nenek dalam 2 Bulan, Akui Natal Tahun Ini Akan Terasa Sepi Liputan6.com Marsha Aruan Kembali Berduka, Nenek Menyusul Ibunda Jawa Pos B",
+   "snip": "Marsha Aruan Langsung Hadiri Pemakaman Nenek Sepulang dari Korea detikHOT Nenek Marsha Aruan Meninggal Dunia, Belum 2 Bulan Ibunda Berpulang KapanLagi.com Belum Pulih dari Kepergian Ibu, Marsha Aruan Kembali Berduka Usai Opung Meninggal Inf",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1338,50 +1445,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-03T12:00:19Z"
-  },
-  {
-   "k": "news",
-   "u": "HARIAN DISWAY",
-   "name": "HARIAN DISWAY",
-   "av": "",
-   "followers": 0,
-   "cap": "Portrait of Delusion Rilis Teaser Perdana, Kim Seon Ho Langsung Terpikat Vampir Suzy - harian.disway.id",
-   "snip": "Portrait of Delusion Rilis Teaser Perdana, Kim Seon Ho Langsung Terpikat Vampir Suzy - harian.disway.id HARIAN DISWAY Teaser Trailer Drakor Portraits of Delusion Penuh Misteri! detikcom Suzy dan Kim Seon Ho Reuni dalam Portraits of Delusion",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSF9aUWJhaXdaZGJ0LVFrX0FITWZScFpmd25EdFNRX1Iwb1FDZGhnSkxybTNsbXl2R1JCNzVMaXhweUNPaFhMS0cxcEpMU21BaE5ST190N3E4TzVYX2Y3U3BUcDM4cENKbHJtVWljcmRXYTVhV0xqSUNHWlQwQjNRZkdHUFEycElFejZHSHY3bkFuaTZnVk1odUk3eUhBNEZSRHVUMkJMLWQweHdNR3dsNll1RWg1V2E2d3RQUdIBuwFBVV95cUxQNk5aeGU1MmVCS01TUWtzd0pQUDBuY0o1T0xJSG1LYUl1YnRkVVJ6SXhrR1ZCcUFnSWc4aDVRVFdWZW1pbHVndk5xNmlnLXFKUUVqcGFHY1d2aEFrQzVOYnJjQThicG9XVmNQT2lPdEVXZkdESFZtNXJ4ZDNEYUdDcWpvYlFJSC1pZlYxNlFaRzJCSl9XRmlvZENNdF8wQ01fUHc5UThodHpFTXpjbDZSYkxTcTFBVm42UGFr?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "HARIAN DISWAY"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-03T12:00:00Z"
-  },
-  {
-   "k": "news",
-   "u": "https://janalokajournal.id/",
-   "name": "https://janalokajournal.id/",
-   "av": "",
-   "followers": 0,
-   "cap": "Kronologi Meninggal Aktor Tabah Penemuan Siregar Akibat Kanker",
-   "snip": "Kronologi Meninggal Aktor Tabah Penemuan Siregar Akibat Kanker https://janalokajournal.id/ Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQjFaTkVxNGQ4QUZzZGI2NFdnUFBZTkprem9UX19WZFh0TmV2ajFkcmY2MUl4cjFsQmJpNFpwQkJGc0hfTXNkeDJhQXo4U1o3YlY5TVRGUWpMM1lvXzRSSG1sR1lPbk9MdkJDTHlLVTRVS045YmNUNWRWSlFnUHhmLXFhY1lNeXc4LTFXU0YxTTNFOTF2?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "https://janalokajournal.id/"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-03T11:58:15Z"
   },
   {
    "k": "news",
@@ -1473,6 +1536,28 @@
   },
   {
    "k": "news",
+   "u": "Sudutpandang.id",
+   "name": "Sudutpandang.id",
+   "av": "",
+   "followers": 0,
+   "cap": "Kabar Duka, Aktor Senior Tabah Penemuan Siregar Meninggal Dunia",
+   "snip": "Kabar Duka, Aktor Senior Tabah Penemuan Siregar Meninggal Dunia Sudutpandang.id Lihat judul & perspektif lainnya di Google Berita",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVUyVUNHQmtZNXhRVzNoeks0OXV5QUZqdXlPNVYxUjFINGtGalhIOERBMmlEdDhjS1FOVDdKYll3SXlzSW8yb2lwT1g3cGJ6SDF1Y3Z2d0lZeHhiSUozYTczVWtjc0lTTHRhb2N5ZlFTTS1XOFRRVDJrNEhYTk1CVHBNRUdZdkx5aC1qVTljUTE?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Sudutpandang.id"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-03T07:54:22Z"
+  },
+  {
+   "k": "news",
    "u": "detikHOT",
    "name": "detikHOT",
    "av": "",
@@ -1495,34 +1580,12 @@
   },
   {
    "k": "news",
-   "u": "Wolipop",
-   "name": "Wolipop",
-   "av": "",
-   "followers": 0,
-   "cap": "Pesona Hana Malasan saat Welcome Dinner Jelang Resepsi di Bali, Bikin Terpana",
-   "snip": "Pesona Hana Malasan saat Welcome Dinner Jelang Resepsi di Bali, Bikin Terpana Wolipop 5 Gaya Hana Malasan dan Sean Gelael saat Resepsi di Bali, Elegan dengan Sentuhan Klasik Kompas.com 5 Potret Busana Elegan Pernikahan Sean Gelael & Hana Ma",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTEJzdHd1UnVQMmctSjdpVnN1RlZySFpycW16SFpSTF9RMFV4V2JMaENXblFTNWxuZzJFWEs4Qmc4V0VZcjdqbTVjaGoweTJuOUdpeGtUQnZtdWdtVGxXbXZQN0JHVXpMeW1ldnlkS3VoZGZVaWQzQmVSNTBsWTlCZ2g5dVNuLTZFcWJIQWxCOGhRR0ZBNkk3VXFWMXcxZkJWR2hDS2JfTkNwVVR5LWJGSC1BbVZSYXM2UmZvdncyamU1UHPSAcgBQVVfeXFMTm1DY05kNnJFRGhadE52WlJpY0tFWU1vZU1tbFVZaVdoNmVTQkJoWUNmZ2tsYkJINFo5bFJqMXV4Y2lrY3hFRE5kazRQVVhjaFoxNjBKTC1GYlRMcERnNHJkSi15UUMxTk0tZnhlNzF3ek9LVld3b25uYVI5REx2bWZJVVlmR2xfNDNyaVlDOTlDNmhJVWNjSlRCU2JhUEUyWVZoLUF0RnJabEVUSldQdUFjdVhUWTBMY1B5YnpuTnVYRFhGWlJtVXE?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Wolipop"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-02T09:00:08Z"
-  },
-  {
-   "k": "news",
    "u": "https://janalokajournal.id/",
    "name": "https://janalokajournal.id/",
    "av": "",
    "followers": 0,
    "cap": "Syahrini Lontarkan Gombalan Romantis Untuk Reino Barack Saat Konser Tunggal Di Jakarta",
-   "snip": "Syahrini Lontarkan Gombalan Romantis Untuk Reino Barack Saat Konser Tunggal Di Jakarta https://janalokajournal.id/ Perayaan Comeback Syahrini Usai 7 Tahun Vakum Kompas.com Syahrini Perempuan Tetap Harus Berkarya Epaper Media Indonesia Momen",
+   "snip": "Syahrini Lontarkan Gombalan Romantis Untuk Reino Barack Saat Konser Tunggal Di Jakarta https://janalokajournal.id/ Syahrini Perempuan Tetap Harus Berkarya Epaper Media Indonesia 5 Gaya Rina Nose saat Impersonate Syahrini, Tampil dengan Jamb",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1539,34 +1602,12 @@
   },
   {
    "k": "news",
-   "u": "Suara.com",
-   "name": "Suara.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Daftar Shio Hoki dan Shio Ciong di Tahun Kambing Api 2027",
-   "snip": "Daftar Shio Hoki dan Shio Ciong di Tahun Kambing Api 2027 Suara.com Mahjong Ways dan Konsep Ciong Menjelang Tahun Kambing Api 2027, Menelusuri Alasan Benturan Shio Tidak Harus Disikapi dengan Ketakutan MMC Kabupaten Gunung Mas 6 Shio Paling",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeW0zZldldlFaeGdmS3FEVmd1VE1mMmh5QkV1blRXM0tNdnUycUxGdzRtWVAwZnRmODdtaTV0ZGlwWnlpYmVzaUJMbzFFaXlhMkZMM2ZTdkRneWduZXFxMEtRUU9JdlBTWE5JUzFDNHFOaU01YlYtNkYzU3lreXhDNWhDVDhrTVdCN2JPSF84V3ByWXk3djk0N2N2V3FURkFxQTdleWh5Vmp2TTDSAasBQVVfeXFMTk5sVXFBbUo2cDQwZEx4cjN2SmFuZWlzNVQxb1R1bTZaN1lLMXU5dlZSOGRlTExDV2R2SjZURnNxaVFNaTRaTDBmNzY3WmM1U0FCWnBvM3NIeUJvXy1VWmJsQmt0OWJJME56M3FLTDRTZC1JMHI0YktWQTVGMTZLWWpJa2tJZ1VaWHo2LUJ2UXRMdTFXUXZGMHBPa3V0SFBwaXpGLUxJeVNydldJ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Suara.com"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-02T07:52:51Z"
-  },
-  {
-   "k": "news",
    "u": "Kompas.com",
    "name": "Kompas.com",
    "av": "",
    "followers": 0,
    "cap": "4 Shio yang Diprediksi Terlepas dari Masa Sulit pada 2 Desember 2026",
-   "snip": "4 Shio yang Diprediksi Terlepas dari Masa Sulit pada 2 Desember 2026 Kompas.com 3 Shio Paling Beruntung pada 4 Desember 2026, Kamu Termasuk? Kompas.com 4 Shio Diprediksi Hidup Lebih Mudah Mulai 5 Desember 2026, Kerbau hingga Kuda Beruntung ",
+   "snip": "4 Shio yang Diprediksi Terlepas dari Masa Sulit pada 2 Desember 2026 Kompas.com 3 Shio Paling Beruntung pada 4 Desember 2026, Kamu Termasuk? Kompas.com Ramalan Shio 5 Desember 2026, Ada 3 yang Paling Beruntung Hari Ini! detikcom 4 Shio Dipr",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1588,7 +1629,7 @@
    "av": "",
    "followers": 0,
    "cap": "5 Rekomendasi Film Seru yang Tayang di Bioskop Desember 2026",
-   "snip": "5 Rekomendasi Film Seru yang Tayang di Bioskop Desember 2026 Beautynesia 5 Film Indonesia Tayang Serentak Pekan Ini Kompas.com 20 Film Terbaru yang Tayang di Bioskop Sepanjang Desember 2026 detikcom 6 Film Keluarga Tayang di Bioskop Desembe",
+   "snip": "5 Rekomendasi Film Seru yang Tayang di Bioskop Desember 2026 Beautynesia 20 Film Terbaru yang Tayang di Bioskop Sepanjang Desember 2026 detikcom 5 Film Indonesia Tayang Serentak Pekan Ini Kompas.com 6 Film Keluarga Tayang di Bioskop Desembe",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1624,6 +1665,28 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-12-01T04:10:15Z"
+  },
+  {
+   "k": "news",
+   "u": "CNBC Indonesia",
+   "name": "CNBC Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "6 Shio Paling Beruntung 2027, Rezeki hingga Asmara Diprediksi Bersinar",
+   "snip": "6 Shio Paling Beruntung 2027, Rezeki hingga Asmara Diprediksi Bersinar CNBC Indonesia Mahjong Ways dan Konsep Ciong Menjelang Tahun Kambing Api 2027, Menelusuri Alasan Benturan Shio Tidak Harus Disikapi dengan Ketakutan MMC Kabupaten Gunung",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVkEyUldwYV9ibFNQTzNpYWdPckxzazlrRTVyTGJFaVJDNTdtWUdLYmo4ZnU5UEU5V25oTTM3S3ZNV3FCVkVTNFd5eFVqbEo5TkdHeEYwcnFkZzBpUEVyOE1mU3pDRmN2VlMxVGZDUWVhMGJETVA5bE5ZdVc2M29sTDhIcy1wOE5qN2d1Nm03YUpGNktZNmlvc1h1VXZ0SFd0NWUzaTFDVzJWbmhYUV9yUkctRWhNZWVSNXd0dXFRREJUd3c2Sk9LNEhrb2ZidWfSAdQBQVVfeXFMTW1hcm91U1VwdDJFbV9fWk1qYU5mSGdrY1dDd0hCYTgtTkIwZDNRSk1IcXphZzRMbS1WWDVXRGF6dmxVd19OWnM0Z0poYlhwQ2pqZ2RSME5LZTg1cV9GNjZsTUthcjRMNE0zT1ZpV0xja0VDNjdjM0lIdnN0UG00cDhxTEZzRDdMS190V0RsRUt5cDN0QkJMQWtIRWlTWmNLM1hDNTNnN19VRWEyYTQ0RXR1X3hDOEZENG9zdkhQV1hvNVRrOWMxMERnZ1A2TEhETUR6Tm0?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNBC Indonesia"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-01T02:45:36Z"
   }
  ]
 }
