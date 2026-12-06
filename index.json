@@ -1,48 +1,6 @@
 {
  "topics": [
   {
-   "t": "Jkt",
-   "q": "jkt",
-   "cat": "Selebriti",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "KTOO",
-    "Juneau Independent",
-    "Inside Higher Ed"
-   ],
-   "d": "2026-12-06",
-   "url": "https://www.ktoo.org/2026/12/02/juneau-to-host-multiple-celebrations-for-incoming-governors-inauguration-on-monday/",
-   "n": "Juneau to host multiple celebrations for incoming Governor’s inauguration on Monday",
-   "vol": 200,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Dewi",
-   "q": "dewi",
-   "cat": "Selebriti",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "InfoSAWIT",
-    "Jurnal Kalimantan",
-    "kepriprov.go.id"
-   ],
-   "d": "2026-12-06",
-   "url": "https://www.infosawit.com/wp-content/uploads/2026/dari-legenda-dewi-keberuntungan-hingga-queen-of-bounty-menelusuri-representasi-kemakmuran-dalam-seni-dan-budaya-digital/",
-   "n": "Dari Legenda Dewi Keberuntungan hingga Queen of Bounty, Menelusuri Representasi Kemakmuran dalam Seni dan Budaya Digital",
-   "vol": 100,
-   "vu": "pencarian"
-  },
-  {
    "t": "Tasya Farasya Tak Kejar Ganti Rugi Usai Laporkan Ahmad Assegaf dan Mantan Mertua",
    "q": "Tasya Farasya Tak Kejar Ganti Rugi Usai Laporkan Ahmad Assegaf dan Mantan Mertua",
    "cat": "Selebriti",
@@ -60,30 +18,6 @@
   }
  ],
  "posts": [
-  {
-   "k": "news",
-   "u": "InfoSAWIT",
-   "name": "InfoSAWIT",
-   "av": "",
-   "followers": 0,
-   "cap": "Dari Legenda Dewi Keberuntungan hingga Queen of Bounty, Menelusuri Representasi Kemakmuran dalam Seni dan Budaya Digital",
-   "snip": "Dari Legenda Dewi Keberuntungan hingga Queen of Bounty, Menelusuri Representasi Kemakmuran dalam Seni dan Budaya Digital InfoSAWIT",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMktfV3gzdVBfYWxLUzA4TXc1NFJLUVVMX3pMY3NHYjl5dnlOZUlyNE1JaGlFUzRCY082MGh5cURDREZCTDFVaFlBb1hFVVVsSkJxQUFxMU9OcVVjcWF4UFAwM0JxOWxYeUpRdmFVcnpqSlBDY01xNEgxNmVnbmJTel9OWTFlcXlFYkd4eWxkcE10SEpMS19VNDFfTkR6b3dqbDFTRHF6cV9JSlpEeHY2eG5GR3MzczhiM2QwYm1Lb0lYRE5EZzZWQXVOczF0dTNab3F1Q2t4VllSWWs5aXZDQXVrX3dzaTNqV0EwTTAyaExpUXE5aVkyQjNkTVpXOHc?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "InfoSAWIT"
-   ],
-   "hot": [
-    "Dewi"
-   ],
-   "sc": 75,
-   "ts": "2026-12-05T13:28:38Z"
-  },
   {
    "k": "news",
    "u": "Liputan6 Showbiz",
@@ -109,6 +43,116 @@
   },
   {
    "k": "news",
+   "u": "Antara",
+   "name": "Antara",
+   "av": "",
+   "followers": 0,
+   "cap": "Film Ogun HiStory wariskan semangat juang dan cinta alam",
+   "snip": "Film dokumenter Ogun HiStory menjadi sarana untuk mengenang pendaki Indonesia Muhammad Gunawan atau yang akrab ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/12/06/InShot_20261206_060418933.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.antaranews.com/berita/5901599/film-ogun-history-wariskan-semangat-juang-dan-cinta-alam",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Antara"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-06T00:03:30Z"
+  },
+  {
+   "k": "news",
+   "u": "Antara",
+   "name": "Antara",
+   "av": "",
+   "followers": 0,
+   "cap": "DKI sepekan, pengamanan konser hingga keluarga Hengky Cengkareng",
+   "snip": "Peristiwa penting dan menarik terjadi di Jakarta selama sepekan terakhir mulai dari sterilisasi konser Boy Next Door ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/12/01/IMG_20261201_185127.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.antaranews.com/berita/5901567/dki-sepekan-pengamanan-konser-hingga-keluarga-hengky-cengkareng",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Antara"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-05T23:46:03Z"
+  },
+  {
+   "k": "news",
+   "u": "Antara",
+   "name": "Antara",
+   "av": "",
+   "followers": 0,
+   "cap": "Dari Mariah Carey hingga Wham, ini 7 lagu Natal terpopuler",
+   "snip": "Setiap memasuki bulan Desember, sejumlah lagu Natal mulai terdengar di kafe, pusat perbelanjaan, dan radio. Beberapa ...",
+   "img": "https://img.antaranews.com/cache/800x533/2025/12/16/1000422130.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.antaranews.com/berita/5901555/dari-mariah-carey-hingga-wham-ini-7-lagu-natal-terpopuler",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Antara"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-05T23:40:40Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Kena Mental, Fanny Ghassani Lega Akhirnya Hamil",
+   "snip": "Kena Mental, Fanny Ghassani Lega Akhirnya Hamil detikHOT Lihat judul & perspektif lainnya di Google Berita",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0tQUVhiUkVxbUxTN2JTd3ZVQXItWE0tMjN0el9GMWZ4QktxS1pQaXVpRERwNjBKZUtEQkQ4V0tYd1p4b3ZEb09iNGtmemdiUjNXdnFGWUhBejdIMmdCMUF3T2oxOWZ0LXBVTWdzYkd0Y0pXa2xpY3p6WW4tNDhZbFV4WUpreWR3c3NoYtIBkgFBVV95cUxQWmo5MWhJaTJMNzJwdHdCcWRxNldBb1QzVUZoRjByZHlZUEFtc3pKQVk1LVRVTXY2RUxmSDVVMGk2UHlHUGZXNkpPQnlFT2pJek5FOUJUeGhRWnlFeGZ6bXNfRm9DbWNmZ0hBcWZ1Z0N4MFNkbmNEVnItOGdRR0o3WHR5ZkZBUVlrdXZrUGVMdnpOZw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-05T22:05:40Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Potongan Sejarah Nyata dalam 100 Days of Deception",
+   "snip": "Berikut sejumlah karakter dan latar tempat penting dalam 100 Days of Deception yang berakar dari potongan sejarah nyata Korea.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/03/drama-korea-100-days-of-deception-2026-1796286937582_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261203152004-220-1434655/potongan-sejarah-nyata-dalam-100-days-of-deception",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-05T21:00:39Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -126,7 +170,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-05T17:44:57Z"
   },
   {
@@ -148,7 +192,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-05T17:41:04Z"
   },
   {
@@ -170,7 +214,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-05T17:33:31Z"
   },
   {
@@ -192,7 +236,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-05T16:35:35Z"
   },
   {
@@ -214,7 +258,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-05T15:40:16Z"
   },
   {
@@ -236,7 +280,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-05T15:30:51Z"
   },
   {
@@ -258,7 +302,7 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-05T14:54:57Z"
   },
   {
@@ -280,7 +324,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-05T14:31:10Z"
   },
   {
@@ -302,7 +346,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-05T14:21:07Z"
   },
   {
@@ -324,8 +368,30 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-05T13:37:18Z"
+  },
+  {
+   "k": "news",
+   "u": "InfoSAWIT",
+   "name": "InfoSAWIT",
+   "av": "",
+   "followers": 0,
+   "cap": "Dari Legenda Dewi Keberuntungan hingga Queen of Bounty, Menelusuri Representasi Kemakmuran dalam Seni dan Budaya Digital",
+   "snip": "Dari Legenda Dewi Keberuntungan hingga Queen of Bounty, Menelusuri Representasi Kemakmuran dalam Seni dan Budaya Digital InfoSAWIT",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMktfV3gzdVBfYWxLUzA4TXc1NFJLUVVMX3pMY3NHYjl5dnlOZUlyNE1JaGlFUzRCY082MGh5cURDREZCTDFVaFlBb1hFVVVsSkJxQUFxMU9OcVVjcWF4UFAwM0JxOWxYeUpRdmFVcnpqSlBDY01xNEgxNmVnbmJTel9OWTFlcXlFYkd4eWxkcE10SEpMS19VNDFfTkR6b3dqbDFTRHF6cV9JSlpEeHY2eG5GR3MzczhiM2QwYm1Lb0lYRE5EZzZWQXVOczF0dTNab3F1Q2t4VllSWWs5aXZDQXVrX3dzaTNqV0EwTTAyaExpUXE5aVkyQjNkTVpXOHc?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "InfoSAWIT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-05T13:28:38Z"
   },
   {
    "k": "news",
@@ -346,30 +412,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
-   "ts": "2026-12-05T13:10:13Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Nadya Hutagalung Butuh Jeda Usai Ayah Meninggal",
-   "snip": "Nadya Hutagalung Butuh Jeda Usai Ayah Meninggal detikHOT Ayah Nadya Hutagalung, Ricky Marihut Hutagalung, Meninggal Dunia di Usai Dirawat di RS MataMata.com Nadya Hutagalung Butuh Waktu Usai Ayahnya Meninggal SuaraGarut.ID Belum Sempat Wuju",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTZtU2NocGJIU19sUHl6bmI0TmJNUjRYdVZOUFd3UXM4N1RyTDFBeVhJUzNnckxyZU1YU3pnYW9HQ2pVekFEZ2tVTjFtbi1ERzRMSHZfUGN0ZVZ0TlJ5WEktMEZjal9oZVFISTdCeFdLYWJtWmdUSFFvbFZvdVBfV2hsa1JvWTdzRGltaHlR0gGTAUFVX3lxTE11Mkp0cnBJVE9PaFlHNkdENVVaN2NfS3QzdG12dDdQbzJpV3R2VVBLY1ktNVVXS1FXai0yOS1BTGZXUEJZWm9yOGRneFI2UV9ud2Q3MXB3eUs5ZmRYcDJCM3RjNmlDaHh1TmtSa2szZlg3STZYU2tWSmh0dGJJR3JMQkZNTFpaZVJQRVVmZVpMTWc2SQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
    "sc": 40,
-   "ts": "2026-12-05T13:02:56Z"
+   "ts": "2026-12-05T13:10:13Z"
   },
   {
    "k": "news",
@@ -817,6 +861,28 @@
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
+   "cap": "Konser Kembali Syahrini yang Mestinya Paripurna Cetar Membahana",
+   "snip": "Konser Kembali Syahrini yang Mestinya Paripurna Cetar Membahana CNN Indonesia 5 Gaya Rina Nose saat Impersonate Syahrini, Tampil dengan Jambul Khatulistiwa Kompas.com Syahrini Perempuan Tetap Harus Berkarya Epaper Media Indonesia Lirik Lagu",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc3l5YVpaQUZjaVFpVHhldFlzQ3lfZGV2YkpYQmxNSnBWOWJRclBDQ2NibjFYOHhwc3lYaUNkX2g5ZDB0cnJrNjlJN0I3elVFNkNtcURnM25HNnZ1enFoZ3lNc09fREhOWVREemxraEdOM1VDMVNqbDFpWWdvY1JMUnNLMUtPZEVZa1pjUHRGXzBTUktacjE5MjBrdWwwQkJWbnF2ZU93RTUyc3hXY0xqM3huczZKVERPZXdYTlJkTUtERlZrTFHSAcsBQVVfeXFMUG84V0RrM3phN1JFSDE5N1oybjVqaUdTbnBkWTBuYVkxd2NWQnpZdThMWVpfSDVLWnlMVHd2VkRsOWNzd0FYNW82OTVEaFZCR2dzSTYzY3lSOWEtRVVSVXQwUmF3MU9yZzRVTm1WdE1vOU54WFNnZ1ZXeTlsdDBQT2NjMmp6MFBqandlOUVVX216VHlWR01DVFNWVGIyU2ozREJzWGR4ZkxuTmtCS3U2NDhPaHZqM2VtTGd3TjNRaF9pbzdYaE4tS0J5LWc?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-05T06:25:13Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
    "cap": "Review Konser: Syahrini, Aku Kembali Live in Concert",
    "snip": "Review konser Aku Kembali dari Syahrini: sajian penuh persona nostalgia Inces yang semestinya berkesan paripurna.",
    "img": "https://akcdn.detik.net.id/visual/2026/12/05/syahrini-aku-kembali-live-in-concert-1796447388491_169.jpeg?w=360&q=90",
@@ -884,7 +950,7 @@
    "av": "",
    "followers": 0,
    "cap": "Link Live Streaming Asia Artist Awards 2026 dan Cara Nontonnya",
-   "snip": "Link Live Streaming Asia Artist Awards 2026 dan Cara Nontonnya IDN Times Link Streaming AAA 2026 dan Daftar Line Up-nya - kumparan.com kumparan Jadwal dan Lineup AAA 2026 di Taiwan, Duet Kihyun dan Wonpil Buka Hari Pertama Media Fakta AAA 2",
+   "snip": "Link Live Streaming Asia Artist Awards 2026 dan Cara Nontonnya IDN Times Kim Soo Hyun Menang di Asia Artist Awards 2026 , Skandalnya Kembali Disorot Wolipop AAA 2026 Digelar 5-6 Desember di Kaohsiung, Disney+ Siarkan Langsung riaurealita.co",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -928,7 +994,7 @@
    "av": "",
    "followers": 0,
    "cap": "Diserang saat Premier Doomsday, Chris Hemsworth Tenang-Lindungi Jurnalis",
-   "snip": "Diserang saat Premier Doomsday, Chris Hemsworth Tenang-Lindungi Jurnalis detikcom Chris Hemsworth Diserang Pembuat Onar saat Premier Film Avengers: Doomsday republika.co.id Chris Hemsworth hadapi insiden tak terduga di Australia ANTARA News",
+   "snip": "Diserang saat Premier Doomsday, Chris Hemsworth Tenang-Lindungi Jurnalis detikcom Chris Hemsworth hadapi insiden tak terduga di Australia ANTARA News Chris Hemsworth Diserang Seseorang saat Promosi Doomsday di Australia IDN Times Waduh Chri",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -972,7 +1038,7 @@
    "av": "",
    "followers": 0,
    "cap": "Jebakan Nonton Gratis di IndoXXI dan LK21, Rekening Jadi Taruhan",
-   "snip": "Jebakan Nonton Gratis di IndoXXI dan LK21, Rekening Jadi Taruhan detikInet Ini Bahayanya Nonton Film Streaming Ilegal, Hindari LK21 dan LokLok Kabar24 Cek 50 Situs Link Nonton Film Legal 2026, Alternatif Resmi Pengganti IDLIX, LK21 dan Indo",
+   "snip": "Jebakan Nonton Gratis di IndoXXI dan LK21, Rekening Jadi Taruhan detikInet Ini Bahayanya Nonton Film Streaming Ilegal, Hindari LK21 dan LokLok Kabar24 Nonton Film di LK21 dan LokLok Berisiko Curi Data, Ini Bahayanya Harian Jogja Riset Ungka",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -986,28 +1052,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-05T03:16:51Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Sherry Jolieca Heboh Dipasangkan dengan Kriss Hatta: Cuma Teman",
-   "snip": "Sherry Jolieca Heboh Dipasangkan dengan Kriss Hatta: Cuma Teman detikHOT",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVU9VaXJDM2JFZXNSclBRNUk4b1hRV2k2ZVVOYmtDQ20tSzRib1JxcUx6eGFvLWg3aV8weHlVekhJQW5KcmNDMGVKTzMwY2sxcGZUNGNBOWtrYXRMSlFYdWRvRVF3bFpTaVNIc1phZ1ZXdHViZEYtZVpYaGRlRWlJRlp6M0pUR0NTd19zSVU0TlhCNUxkNlp1STAxZXN3N3dLTkHSAacBQVVfeXFMUEprM1NoY3Jpc054ZExDUHVOd2tKbThrNEl5cEtjMTZwUnpFT2Q4cE9sVkZ0T2FUZ1h6eDNHZ01DOTRJMFlEcUZLOVkwdmZfU2EtR3dKNTBodGxFU0xmNW5kN2RHc2U5QlhLV1Z1MTBJOU5yMTU4TGFPVDNuNU1WclpSbGlvOE5zYlpiMnNxTXNVYXJiM2NJMzFMbVE4TnFkVF9EVXJKNTQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-05T03:02:37Z"
   },
   {
    "k": "news",
@@ -1030,28 +1074,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-05T03:01:20Z"
-  },
-  {
-   "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Diduga Salah Makan di Singapura, Jerry Yan Dilarikan ke RS-Semua Acara Batal",
-   "snip": "Diduga Salah Makan di Singapura, Jerry Yan Dilarikan ke RS-Semua Acara Batal detikcom Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdVVucFBVMTl2ZEFUR1FWcnRJQ2hyek54SzAwSGo5c2dycnZMUnlkVkFVNUpHV0ZTZGZvLTVLQ2lZS2hyZkpRd1h5Mi1wSXhaRHFCNG9iLWswZDluZ1puMkxQdnRjdmNYRk41ZmJ4Ml9XMjNyR01HOFlpaGxxay01Nm4tNXg2UVdVMlBROUtLWGxKLVpRWm85UGlKbVhGb3JqZHZkZFU4Q2JGNVpwR1QwdFoyMXRRaklKVExxV9IBwgFBVV95cUxPTXpTa1YzQk16czdJUXRUVE9NSm5qYTNlOFBlYWN6VkRxamRnOGFxVDRCbkYzMkVRZ1lsSWoyQXpDWWNpSG1LY09IcDB2Y3JCczhpOUw4TXRWWUFHdklZaVRBTWUzVklBTHdWNTBHVmx3OFZFZDVQT09naHZ2NmFLcWdlTUF1SVU4ZUo5NmZnV3dZaGRrd09GQ1FtMV91dUNvMEs4THhhaHR2eXJYZEtuSTdPNml6LVNoeVBLLUtDT3hqUQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-05T02:01:50Z"
   },
   {
    "k": "news",
@@ -1094,8 +1116,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-04T23:20:06Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Tom Holland Dulu Alkoholik, Zendaya Sempat Minta Putus",
+   "snip": "Tom Holland Dulu Alkoholik, Zendaya Sempat Minta Putus detikcom Cerita Tom Holland Lepas dari Alkohol, Dulu Bisa 'Habiskan' Minibar Semalam detikHealth Perdana, Zendaya Sebut Tom Holland sebagai Suaminya di Depan Publik Jawa Pos Matt Damon ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2dmbGV3OEktSlotNk9BT0Q0OGJweUgwbXFyVWtXbWd2eGVzVkl6TV9aU2hRaFd2VnEtZXVvVlp5V2RjTnNGWWlvanVvbjZWZEh5SjZiRjgwYjE4MklYOEprLTlIaF9Nc05tWUlQb2FJMi12QjZBWTMwNThsd2pDSHNmRER3OGpVRGJLLXlTOGxJR2tFWUlLZTkwa1hXblnSAaQBQVVfeXFMUC1LMGpJRVRpaEticTJ0cWxFTU51bnhVN05DMm1IZlhsaGk3LWpYZ2VxRXFlQzNkY19OUVlkVzFjbzRLc3B3ZUdVRURVVHdCV01SWkRvVkFGSDdmWE1LX3FPZjFBMGg4c1JGNVBnamcybDY0UlpxWmNTYUNKZFRzVUkyTjJUSktZVFloWXJFVlhRa3B4WXd5OTB5akVDWFdCZkFTT1Q?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-04T23:02:35Z"
   },
   {
    "k": "news",
@@ -1116,30 +1160,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-04T22:00:05Z"
   },
   {
    "k": "news",
-   "u": "InfoSAWIT",
-   "name": "InfoSAWIT",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
    "av": "",
    "followers": 0,
-   "cap": "Sering Melihat Konten Mahjong Ways 2 di Internet, Mengenal Efek Mere Exposure dalam Membentuk Rasa Familiar",
-   "snip": "Sering Melihat Konten Mahjong Ways 2 di Internet, Mengenal Efek Mere Exposure dalam Membentuk Rasa Familiar InfoSAWIT Identitas Mahjong Ways Memperlihatkan Bagaimana Simbol Budaya Asia Diterjemahkan Untuk Audiens Lintas Negara Aliansi Masya",
+   "cap": "DOTS versi Indonesia Ramai Dikritik, Pihak Rumah Produksi Ingatkan Esensi Adaptasi",
+   "snip": "DOTS versi Indonesia Ramai Dikritik, Pihak Rumah Produksi Ingatkan Esensi Adaptasi Kompas.com 3 Film Hanung Bramantyo Hasil Adaptasi Karya Luar Negeri, Terbaru DOTS IDN Times Reza Rahadian dan Dian Sastrowardoyo Akhirnya Jadi Pasangan Roman",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTGdQOWxnS0piNFdwOVlub3NrbnZkT3huaVJZR3FIWGlVWWpqcXdsRno5TTNncHRIcTdtYzRQTUowRjRBdF9LLXpzaXIzWW5peV8wQnpkS1FlSzg5SDk2ZXV2cDBybEJNR3JNY0Fwc0wtYWwwUkFOSW55NjJoNmpiZ2p2S1NYWXg4WDZQV1ZPeW5MY1d6bi1BZjF5U0EyV2NJV3hUdlBaNnhMLXpNLWUyM3hPU0J5WGdBY0s1MnRuZXNnMzJYMDZZdVhTUXUzSk1jQ1BCWUV5UQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNclhGaWI1NDhGUnB4cldzcDg2YS1MZVBIWktyRExON09wcDdES1pkZmZSR0RHWGh3NHBWZFhkZTJkX0xIN3A4Wm5kQkduMFdQRWxodzQzdEstNjIwM2E5NEEwR0tmUkVQaHVSRDdRUEozVGhEczVKNzRPWUdwX3pDM2JGNVdaYjNQODVTWkJwVW9WMnFUX0NmdG1LTEJtM0k1eVVaWC1mZm5YbndwSlZEdldwWEJKMm84RHVPcUUxRjlHcjhyQnh0U21XZ3FFOUpp?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "InfoSAWIT"
+    "Kompas.com"
    ],
    "hot": [],
    "sc": 30,
-   "ts": "2026-12-04T17:18:42Z"
+   "ts": "2026-12-04T16:47:00Z"
   },
   {
    "k": "news",
@@ -1324,7 +1368,7 @@
    "av": "",
    "followers": 0,
    "cap": "Citra Anidya Tanggapi Santai Rumor Putus Dari Chef Juna Serta Isu Sara Wijayanto",
-   "snip": "Citra Anidya Tanggapi Santai Rumor Putus Dari Chef Juna Serta Isu Sara Wijayanto https://janalokajournal.id/ Respons Citra Anidya Soal Galau-Isu Putus Sama Chef Juna detikHOT Biodata dan Karier Citra Anidya: Awal Karier DJ, Personel Black C",
+   "snip": "Citra Anidya Tanggapi Santai Rumor Putus Dari Chef Juna Serta Isu Sara Wijayanto https://janalokajournal.id/ Lihat judul & perspektif lainnya di Google Berita",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1412,7 +1456,7 @@
    "av": "",
    "followers": 0,
    "cap": "Momen Ariel NOAH dan Luna Maya Hebohkan Resepsi Pernikahan Sean Gelael",
-   "snip": "Momen Ariel NOAH dan Luna Maya Hebohkan Resepsi Pernikahan Sean Gelael https://janalokajournal.id/ Luna Maya Joget Depan Ariel NOAH, Begini Respons Maxime Bouttier iNews.ID Soroti Luna Maya yang Berjoget di Depan Ariel NOAH, Pakar Ekspresi:",
+   "snip": "Momen Ariel NOAH dan Luna Maya Hebohkan Resepsi Pernikahan Sean Gelael https://janalokajournal.id/ Luna Maya Santai Video Joget di Depan Ariel NOAH Viral SINDOnews Lifestyle Luna Maya Akui Biasa Saja saat Video Bertemu Ariel Noah Viral di M",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1495,28 +1539,6 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Cara Film Secrets di Netflix Kawal Isu Sensitif dan Adegan Intim",
-   "snip": "Sutradara Ravi Bharwani menyatakan punya rem yang pakem saat menggarap berbagai isu sensitif perempuan untuk film Secrets.",
-   "img": "https://akcdn.detik.net.id/visual/2026/11/30/film-indonesia-secrets-2026-1796032371762_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261130174921-220-1433377/sutradara-secrets-terapkan-rem-ketat-saat-garap-isu-sensitif",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-04T01:00:42Z"
-  },
-  {
-   "k": "news",
    "u": "Крылья - Все об украинской авиации",
    "name": "Крылья - Все об украинской авиации",
    "av": "",
@@ -1543,12 +1565,12 @@
    "name": "Крылья - Все об украинской авиации",
    "av": "",
    "followers": 0,
-   "cap": "Sweet Bonanza dan Prinsip Kinetic Typography Membahas Penggunaan Gerakan Huruf untuk Membangun Komunikasi Visual yang Dinamis - Крылья",
-   "snip": "Sweet Bonanza dan Prinsip Kinetic Typography Membahas Penggunaan Gerakan Huruf untuk Membangun Komunikasi Visual yang Dinamis Крылья - Все об украинской авиации",
+   "cap": "Mahjong Ways dan Teknik Generative Art Membahas Proses Pembentukan Ilustrasi Kompleks melalui Algoritma Visual Digital - Крылья",
+   "snip": "Mahjong Ways dan Teknik Generative Art Membahas Proses Pembentukan Ilustrasi Kompleks melalui Algoritma Visual Digital Крылья - Все об украинской авиации Identitas Mahjong Ways Memperlihatkan Bagaimana Simbol Budaya Asia Diterjemahkan Untuk",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMYlY2OHJFQm9ZbjVTTHNDWGpBRHVCdS0tSFN0RlhnZnpkODdNQmEySmNWMlZpSnB6dE5sSlp2LWUyUzkyZlVJU1RNZWkzVEZsNlpsVjVVZUFiTlZnQzFuUG4wckdzelQ0VTR3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vZjBBQS1Ra0NiaTJ1ZHgzeWdqeTBXSzN1U1pYSlJaTDUyM1FKRWYxTG1HTjFpNHZlM1ltNUV2NVhONjFnSkJ3NUtUbzQxTlRUbTZFczhRcm1RTzNTcW1BNkhKLUJCTFctNGtn?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1557,29 +1579,7 @@
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-03T13:50:50Z"
-  },
-  {
-   "k": "news",
-   "u": "https://janalokajournal.id/",
-   "name": "https://janalokajournal.id/",
-   "av": "",
-   "followers": 0,
-   "cap": "Syahrini Lontarkan Gombalan Romantis Untuk Reino Barack Saat Konser Tunggal Di Jakarta",
-   "snip": "Syahrini Lontarkan Gombalan Romantis Untuk Reino Barack Saat Konser Tunggal Di Jakarta https://janalokajournal.id/ Konser Kembali Syahrini yang Mestinya Paripurna Cetar Membahana CNN Indonesia 5 Gaya Rina Nose saat Impersonate Syahrini, Tam",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMlR2ZmRRWWF3YVg5RVcyQ19FQXUxZ1dMQWNTcWFSbmtkc2FoaFptakJPSkxlU21jUkl1VUJ0enVacjlRcjFyZVpFTU43dmFEVlJ6bkpORnpFVjN6ZHZLSHlhNlAxcThIWDNDQjNJS25fQ1lacGlmRkl6LXA4WjRuV3R5VUdGTDVMekFYdHBn?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "https://janalokajournal.id/"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-02T08:14:11Z"
+   "ts": "2026-12-03T13:48:27Z"
   },
   {
    "k": "news",
@@ -1602,6 +1602,28 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-12-02T07:52:51Z"
+  },
+  {
+   "k": "news",
+   "u": "Vidio",
+   "name": "Vidio",
+   "av": "",
+   "followers": 0,
+   "cap": "Nonton The Odyssey (2026) Sub Indo",
+   "snip": "Nonton The Odyssey (2026) Sub Indo Vidio Daftar Lengkap Nominasi Critics Choice Awards 2027 CNN Indonesia The Odyssey Hadir di VOD: Ulasan Kami tentang Film Christopher Nolan Sortir à Paris Tempat Nonton Film Legal: The Odyssey hingga Platf",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KaS1OOXh5aExCVFh5aUZoLWwtUnpyVXk1ZGdCQzJpMzJNLXBweTFjTGNUR2R6cHFxUlkxMG93eFYwcmJSdFdHek5GSnQyME9ZbTBRMFhfVnR3cGM?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Vidio"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-01T07:44:28Z"
   },
   {
    "k": "news",
@@ -1631,12 +1653,12 @@
    "name": "Liputan6 Showbiz",
    "av": "",
    "followers": 0,
-   "cap": "Saksikan Sinetron Kisah Nyata Pagi, Minggu 6 Desember Pukul 07.00 WIB di Indosiar",
-   "snip": "Saksikan sinetron Kisah Nyata Pagi, Minggu 6 Desember pukul 07.00 WIB di Indosiar.",
+   "cap": "Saksikan Sinetron Kisah Nyata Pagi, Minggu 6 Desember Pukul 08.30 WIB di Indosiar",
+   "snip": "Saksikan Sinetron Kisah Nyata Pagi, Minggu 6 Desember Pukul 08.30 WIB di Indosiar.",
    "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8345317/saksikan-sinetron-kisah-nyata-pagi-minggu-6-desember-pukul-0700-wib-di-indosiar",
+   "url": "https://www.liputan6.com/showbiz/read/8345321/saksikan-sinetron-kisah-nyata-pagi-minggu-6-desember-pukul-0830-wib-di-indosiar",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1645,7 +1667,7 @@
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-01T05:12:53Z"
+   "ts": "2026-12-01T05:14:29Z"
   },
   {
    "k": "news",
@@ -1654,7 +1676,7 @@
    "av": "",
    "followers": 0,
    "cap": "Genshin Impact dan Wuthering Waves Kembali Masuk Nominasi Players' Voice di The Game Awards 2026",
-   "snip": "Genshin Impact dan Wuthering Waves Kembali Masuk Nominasi Players' Voice di The Game Awards 2026 gamerwk.com The Game Awards 2026 Digelar Pekan Depan, Ini Daftar Nominasi Game of the Year RRI.co.id The Witcher 4 ai Game Awards 2026, teaser ",
+   "snip": "Genshin Impact dan Wuthering Waves Kembali Masuk Nominasi Players' Voice di The Game Awards 2026 gamerwk.com The Game Awards 2026: Sejumlah Game Baru Siap Diumumkan, Ada The Witcher 4? Liputan6.com Prediksi Pemenang Best Multiplayer di The ",
    "img": "",
    "vid": false,
    "vt": "NEWS",
