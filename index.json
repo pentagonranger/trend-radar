@@ -1,50 +1,8 @@
 {
  "topics": [
   {
-   "t": "Kelsey Grammer",
-   "q": "kelsey grammer",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "Fox News",
-    "Hollywood Life",
-    "Yahoo"
-   ],
-   "d": "2026-12-10",
-   "url": "https://www.foxnews.com/entertainment/frasier-star-says-cast-staged-heartbreaking-intervention-kelsey-grammer-height-sitcom-fame",
-   "n": "‘Frasier’ star says cast staged ‘heartbreaking’ intervention for Kelsey Grammer at height of sitcom fame",
-   "vol": 100,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Sonic 4",
-   "q": "sonic 4",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "Variety",
-    "NickALive!",
-    "ScreenRant"
-   ],
-   "d": "2026-12-10",
-   "url": "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-amy-rose-metal-sonic-time-travel-1236968688/",
-   "n": "‘Sonic the Hedgehog 4’ Trailer: Amy Rose Joins the Team as They Travel Through Time and Fight Metal Sonic",
-   "vol": 100,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Bwf World Tour Finals",
-   "q": "bwf world tour finals",
+   "t": "Penerima",
+   "q": "penerima",
    "cat": "Musik",
    "reg": "ID",
    "ch": [
@@ -53,72 +11,178 @@
    ],
    "src": [
     "Google Trends",
-    "ANTARA News Sumbar",
-    "CNN Indonesia",
-    "Pontianak Post"
+    "Universitas Nusa Mandiri",
+    "Alumni UNUSA"
    ],
-   "d": "2026-12-10",
-   "url": "https://sumbar.antaranews.com/berita/794839/tiwifadia-evaluasi-pola-permainan-usai-kalah-dari-iwanaganakanishi",
-   "n": "Tiwi/Fadia evaluasi pola permainan usai kalah dari Iwanaga/Nakanishi",
+   "d": "2026-12-11",
+   "url": "https://news.nusamandiri.ac.id/bisnis/bekali-mahasiswa-penerima-beasiswa-unm-kampus-margonda-siap-gelar-generasi-mandiri-conference-2026/",
+   "n": "Bekali Mahasiswa Penerima Beasiswa, UNM Kampus Margonda Siap Gelar Generasi Mandiri Conference 2026",
    "vol": 1000,
    "vu": "pencarian"
   },
   {
-   "t": "Penyanyi Rock, Arul Eks Power Metal Meninggal Dunia",
-   "q": "Penyanyi Rock, Arul Eks Power Metal Meninggal Dunia",
-   "cat": "Musik",
+   "t": "Robert Downey Jr",
+   "q": "robert downey jr",
+   "cat": "Film & Series",
+   "reg": "ID",
+   "ch": [
+    "Google Trends",
+    "Portal Berita"
+   ],
+   "src": [
+    "Google Trends",
+    "detikcom",
+    "CNN Indonesia",
+    "Vietnam.vn"
+   ],
+   "d": "2026-12-11",
+   "url": "https://www.detik.com/pop/movie/d-8792526/netizen-heboh-robert-downey-jr-cueki-simu-liu-dicap-aktor-sombong",
+   "n": "Netizen Heboh Robert Downey Jr. Cueki Simu Liu, Dicap Aktor Sombong",
+   "vol": 1000,
+   "vu": "pencarian"
+  },
+  {
+   "t": "Simu Liu Pushes Back on 'Avengers: Doomsday' Filming Rumors",
+   "q": "Simu Liu Pushes Back on 'Avengers: Doomsday' Filming Rumors",
+   "cat": "Selebriti",
    "reg": "ID",
    "ch": [
     "Portal Berita"
    ],
    "src": [
-    "CNN Indonesia",
-    "Liputan6 Showbiz"
+    "Tempo",
+    "detikcom"
    ],
-   "d": "2026-12-10",
-   "url": "https://www.cnnindonesia.com/hiburan/20261210091452-227-1437057/penyanyi-rock-arul-eks-power-metal-meninggal-dunia",
+   "d": "2026-12-11",
+   "url": "https://en.tempo.co/read/2125441/simu-liu-pushes-back-on-avengers-doomsday-filming-rumors",
    "n": ""
   },
   {
-   "t": "Review Film Once Upon a Time in the Middle East: Bikin Perut Lapar, Hati Remuk Redam",
-   "q": "Review Film Once Upon a Time in the Middle East: Bikin Perut Lapar, Hati Remuk R",
+   "t": "Ms Marvel Bakal Muncul di Avengers: Doomsday",
+   "q": "Ms Marvel Bakal Muncul di Avengers: Doomsday",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
     "Portal Berita"
    ],
    "src": [
-    "Liputan6 Showbiz",
+    "CNN Indonesia",
+    "Tempo"
+   ],
+   "d": "2026-12-11",
+   "url": "https://www.cnnindonesia.com/hiburan/20261211075814-220-1437496/ms-marvel-bakal-muncul-di-avengers-doomsday",
+   "n": ""
+  },
+  {
+   "t": "Pindah Venue, Maroon 5 Gak Jadi Konser di JIS 2027",
+   "q": "Pindah Venue, Maroon 5 Gak Jadi Konser di JIS 2027",
+   "cat": "Musik",
+   "reg": "ID",
+   "ch": [
+    "Portal Berita"
+   ],
+   "src": [
+    "detikcom",
     "CNN Indonesia"
    ],
    "d": "2026-12-10",
-   "url": "https://www.liputan6.com/showbiz/read/8351468/review-film-once-upon-a-time-in-the-middle-east-bikin-perut-lapar-hati-remuk-redam",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHcwOXVzUW1PU191RkpEYmwxOVU4WkNYbUVwenFSdkdOMlY0b2ZBREVCeDZPUDRCd1EzUEZYbl9QdGxfYk4tWXItQUo0bTRZQk9EZ0dBVmpwQlE0OWoxWHJKMlVFaVVuYW9KZGE5c0JvYVZOU21lOXlUd1VaMHRvcy1pRll2WERBU0w5d2pkZWhkZnhfdEHSAZsBQVVfeXFMT1R1NlJVd0NmOFF5LVpkNGtjVEg1cXkxMjJQdkZPdFdFa3FubTZuTkE0dHgzQm9zcUFrekNMX1dobUllTHY3R3h1RC1vNUV6cm5ab0VfbWNKWTV3cFVRNXNtbUdLSGtEMFJKNFBady1HT3l4dHpLa2hGZDhxUGtpQlRRN21OMDNycHhyUzRYeThoLUZWdUdBU1U1RE0?oc=5",
    "n": ""
   }
  ],
  "posts": [
   {
    "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "Simu Liu Pushes Back on 'Avengers: Doomsday' Filming Rumors",
+   "snip": "Shang-Chi actor Simu Liu dismissed fan rumors that he filmed \"Avengers: Doomsday\" separately from co-stars ahead of its December 18, 2026, release.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2125441/simu-liu-pushes-back-on-avengers-doomsday-filming-rumors",
+   "likes": null,
+   "com": 0,
+   "m": 2,
+   "src": [
+    "Tempo",
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 68,
+   "ts": "2026-12-11T04:03:53Z"
+  },
+  {
+   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Penyanyi Rock, Arul Eks Power Metal Meninggal Dunia",
-   "snip": "Penyanyi rock eks Power Metal, Arul Efansyah, meninggal dunia dalam usia 62 tahun.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/10/arul-efansyah-1796869010775_169.png?w=360&q=90",
+   "cap": "Ms Marvel Bakal Muncul di Avengers: Doomsday",
+   "snip": "Satu lagi superhero yang dikonfirmasi muncul di Avengers: Doomsday.",
+   "img": "https://akcdn.detik.net.id/visual/2022/06/07/serial-ms-marvel-2022-2_169.png?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261210091452-227-1437057/penyanyi-rock-arul-eks-power-metal-meninggal-dunia",
+   "url": "https://www.cnnindonesia.com/hiburan/20261211075814-220-1437496/ms-marvel-bakal-muncul-di-avengers-doomsday",
    "likes": null,
    "com": 0,
    "m": 2,
    "src": [
     "CNN Indonesia",
-    "Liputan6 Showbiz"
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 68,
+   "ts": "2026-12-11T02:30:30Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Netizen Heboh Robert Downey Jr. Cueki Simu Liu, Dicap Aktor Sombong",
+   "snip": "Netizen Heboh Robert Downey Jr. Cueki Simu Liu, Dicap Aktor Sombong detikcom Robert Downey Jr. Diduga Abaikan Simu Liu di Premiere Avengers: Doomsday, Videonya Viral SINDOnews Lifestyle Kontroversi menyelimuti para bintang Marvel menjelang ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0dkd0RuajRJcldFQkpLR0lubUcxYlNaVG5fckRqOVhCUHotN01HTzFkckh6WDFlRURKMnFJMzVMUHMyVjFKcG5qREVQMUZjRkprblhtdnlMajlIanpsUzJSdzJBZExsQ1cxbDFIb1V3UjRxT3MzWHhrM0RiQkJUT3BucDNRazNsN294NkdpSm9FWG9xTV92TWNPdVJqZGE0YlQ4SDlQWTg3MDTSAbABQVVfeXFMTUZkclNqUllHNDRWSTVxU1V0N3QzckJyNmFWS3BoeHgxWVdQNVB6bW45eElVdFpGVzRURkdnYlBmWnRaTEdOMmdrbUMyTVotTEVib0h3MHU2VkdBOElmRUpqZVZpWFF5UVEzQ0ktTjVMQ0dhWU5wWFhVQklUME1hZUE1YUtnQzVuM1J0ZnpnanYwa1BfZjdCZjFpY2x5S01fNlN3cHJlRl9nVVRwQzhFUGY?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [
+    "Robert Downey Jr"
+   ],
+   "sc": 65,
+   "ts": "2026-12-10T14:57:24Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Konser Maroon 5 di Jakarta Pindah dari JIS ke Indonesia Arena",
+   "snip": "Konser Maroon 5 di Jakarta resmi pindah lokasi dari Jakarta International Stadium (JIS) ke Indonesia Arena pada 5 Februari 2027.",
+   "img": "https://akcdn.detik.net.id/visual/2026/08/12/maroon-5-1786509023443_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261210131217-227-1437178/konser-maroon-5-di-jakarta-pindah-dari-jis-ke-indonesia-arena",
+   "likes": null,
+   "com": 0,
+   "m": 2,
+   "src": [
+    "detikcom",
+    "CNN Indonesia"
    ],
    "hot": [],
    "sc": 58,
-   "ts": "2026-12-10T02:17:47Z"
+   "ts": "2026-12-10T08:30:15Z"
   },
   {
    "k": "news",
@@ -126,22 +190,725 @@
    "name": "Liputan6 Showbiz",
    "av": "",
    "followers": 0,
-   "cap": "Review Film Once Upon a Time in the Middle East: Bikin Perut Lapar, Hati Remuk Redam",
-   "snip": "Film Once Upon a Time in the Middle East adalah film yang dikirim China untuk ajang Piala Oscar 2027 mendatang.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/0jkbGkiffrz3ieQPcTwS3lb4vZQ=/0x1070:2357x2398/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416037/original/086322900_1796815118-once_upon.jpg",
+   "cap": "Jennifer Coppen Dibuat Stres saat Live Bareng Kamari, Ternyata Ini Penyebabnya",
+   "snip": "Jennifer Coppen bercerita tentang pengalaman siaran langsung bersama Kamari yang terkadang membuatnya kewalahan karena kesulitan memahami keinginan sang anak.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/XYr3ftz3b24jlRPfwHzFK0cQXRE=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9354101/original/014688900_1790003967-1820.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8351468/review-film-once-upon-a-time-in-the-middle-east-bikin-perut-lapar-hati-remuk-redam",
+   "url": "https://www.liputan6.com/showbiz/read/8352449/jennifer-coppen-dibuat-stres-saat-live-bareng-kamari-ternyata-ini-penyebabnya",
    "likes": null,
    "com": 0,
-   "m": 2,
+   "m": 1,
    "src": [
-    "Liputan6 Showbiz",
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-11T04:00:43Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Kirim Surat ke Harry Potter Baru, Ini Pesan Daniel Radcliffe",
+   "snip": "Pemeran Harry Potter versi serial, Dominic McLaughlin, mengungkapkan pesan yang ia terima dari pendahulunya, Daniel Radcliffe.",
+   "img": "https://akcdn.detik.net.id/visual/2026/03/26/serial-harry-potter-and-the-philosophers-stone-1774498969207_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261211095715-220-1437542/kirim-surat-ke-harry-potter-baru-ini-pesan-daniel-radcliffe",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 58,
-   "ts": "2026-12-10T01:00:00Z"
+   "sc": 50,
+   "ts": "2026-12-11T04:00:11Z"
+  },
+  {
+   "k": "news",
+   "u": "Antara",
+   "name": "Antara",
+   "av": "",
+   "followers": 0,
+   "cap": "UGREEN × POP MART Series Hadirkan Koleksi HACIPUPU di Asia Tenggara, Usung Karakter The Little Forest Mage",
+   "snip": "UGREEN, merek teknologi global, menjalin kolaborasi perdana dengan POP MART, perusahaan terkemuka di bidang budaya pop ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/12/11/UGREEN-t-POP-MART-HACIPUPU.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.antaranews.com/berita/5914183/ugreen-pop-mart-series-hadirkan-koleksi-hacipupu-di-asia-tenggara-usung-karakter-the-little-forest-mage",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Antara"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-11T03:35:58Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Sinopsis Series Roh Halu dan Jadwal Tayangnya di Vidio, Angkat Genre Horor Komedi",
+   "snip": "Sinopsis Roh Halu, Vidio Original Series horor komedi tentang Jaya dan kru Atuut TV yang menghadapi ancaman supranatural. Tayang 26 Desember 2026.",
+   "img": "https://cdn0-production-images-kly.akamaized.net/Fe65gPOavbZXLwzZv9g336xlehU=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9417318/original/033547500_1796959564-f833d8.webp",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8352433/sinopsis-series-roh-halu-dan-jadwal-tayangnya-di-vidio-angkat-genre-horor-komedi",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-11T03:26:04Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "Jokowi's Downstreaming Policy Breeds Rent-Seeking",
+   "snip": "The investigation into Arif Kurniawan's nickel mining case exposes a tangled web of power. The rent-seeking risks behind Jokowi-era downstreaming.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2125436/jokowis-downstreaming-policy-breeds-rent-seeking",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-11T03:26:02Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Link Live Streaming Sidang Pemilihan Wapres, Tonton di Sini",
+   "snip": "Sidang paripurna pemilihan Wakil Presiden (Wapres) Republik Indonesia berlangsung hari ini. Berikut link live streaming sidang pemilihan wapres.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/11/cawapres-amran-sulaiman-dan-cawapres-sugiono-hadir-di-komplek-parlemen-dpr-mpr-1796954512791_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/nasional/20261211092839-32-1437529/link-live-streaming-sidang-pemilihan-wapres-tonton-di-sini",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-11T02:43:43Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Boyz II Men + Dewa 19 Hadirkan Malam Penuh Nostalgia Lewat Lagu-Lagu Hits di Konser Jakarta",
+   "snip": "Konser Boyz II Men + Dewa 19 di Istora Senayan mempertemukan pop rock Indonesia dan balada R&B romantis dalam satu panggung.",
+   "img": "https://cdn0-production-images-kly.akamaized.net/kyXhDwZ8YotVXciCavU8MPtviQk=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9417150/original/066996000_1796923089-S__76865546_0.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8352285/boyz-ii-men-dewa-19-hadirkan-malam-penuh-nostalgia-lewat-lagu-lagu-hits-di-konser-jakarta",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-11T02:42:38Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "'American Pie' Singer-Songwriter Don McLean Dies at 81",
+   "snip": "Don McLean, who turned a plane crash that killed three rock 'n' roll stars into the nearly nine-minute hit \"American Pie,\" has died at the age of 81.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2125435/american-pie-singer-songwriter-don-mclean-dies-at-81",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-11T01:45:51Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "FOTO: Robert Pattinson Jadi Villain Baru di Dune Part Three",
+   "snip": "Robert Pattinson mencuri perhatian saat menghadiri premiere Dune: Part Three di London, Inggris, Rabu (9/12). Ia berperan sebagai Scytale, villain film itu.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/10/premiere-dune-3-1796882719674_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261210131422-222-1437179/foto-robert-pattinson-jelang-jadi-shapeshifter-di-dune-3",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-11T01:00:13Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Ratu Kecantikan Ini Berani Tampil Botak di Miss Grand International All Stars",
+   "snip": "Ratu Kecantikan Ini Berani Tampil Botak di Miss Grand International All Stars Wolipop Lihat judul & perspektif lainnya di Google Berita",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYmFseEVxTmVpX09RTGgwODlwYjJGbWVxRnF6Z2J1bDhraFdGWXZaaVprcjlHcW9jdmdVbXlLcHNkY0xlNWNKZmtsTmJiY0ExQkpaQmM2OUxaU0tSMTM3ZWdXZ0pWRmpidzUyVmpNTzFGYmlKckI5YnphMkFEellSWXNrOVI2cTJ4WVlQWk9qcVpNUkNMbXozanR5NnFaSmRsZjBzekdJREp2N3lrWkFhdFQtUFNsUGtiY0ZSVTdpV2UxVl96R0wzMlhETnfSAdIBQVVfeXFMT3NuWFc0M3Exd056TllVMGpoaVAtUF85M2taR2stbGxTaHpHc25jM0JvVUZCV0xtOVlqeVNpdlJxZl9UYm5RZXJnMVl6MEtfazltMlNUbmVjZ1VPdXVlNlQ2MUJzb1cxWW9JRm5VWURTbWQwZ3gzOHgydjREMm41RWRjLVMzaV9LWkNIUl9JNUg1NWtwRlZfeHI2Q1VqOXgtVkdTWnhCUlRxaUdUalBfZW4xRURIZGczbHhBY0NsdVBRNzdUX2V0eGhGWm5NWjVWV0ln?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-11T00:00:26Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Deretan Foto Anak Seleb Hollywood yang Mirip Banget dengan Orang Tua",
+   "snip": "Deretan Foto Anak Seleb Hollywood yang Mirip Banget dengan Orang Tua detikcom",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHdNaGkwcjM0ZVVjU3E0ZnBFbEN5bG9pbXdJMGc2cFBUVHUxMll0TW9vYnJtRzM2VzUxX2NLNUVuWWJRQm1jWU5HOFZfU19jTkNXTFRyYm41MDBDSnJrR1JWVUhSYjV5V1ZnQVRJTXZOV2JEVG94M2ZJVGpFWUR6dzlBaHk0M05JY0RzZkdRQTVOOHlscFQxaFFSeWFJQ20zOVRQN3NSbjJqbTBJaXfSAbMBQVVfeXFMUDVlMXFNcjhVZG15RXJBb3BjcEd6YkRiWkJ3VFZJZ3BxS3JQX1lldlhVSlNOdXprZ3RrMEpQSEJBUklFdzVJYmlvTUlJQ1NSQm9TZU9vVkxXNDI1aVlia0xrSVIzT25ITEwyM2w4OXJkTzd2X2J0akw0ZXNRMVhqVHI4SjVGcElaaXZTcEhMeURVTmF6Z0pwbkNydy1UVGlWOGJZbUlFbk11S010QjFYNmExd0U?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-11T00:00:02Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "Spotify Cuts 400 Jobs, Plans Further Layoffs in 2027",
+   "snip": "Spotify has reportedly laid off around 400 employees, about five percent of its total workforce.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2125430/spotify-cuts-400-jobs-plans-further-layoffs-in-2027",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-10T23:41:01Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Daftar dan Sinopsis 10 Film Indonesia Terbanyak Dicari di Google 2026",
+   "snip": "Berikut daftar lengkap dan sinopsis 10 film Indonesia paling banyak dicari di Google sepanjang 2026.",
+   "img": "https://akcdn.detik.net.id/visual/2026/03/11/film-na-willa-2026-1773210422070_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261210164943-220-1437328/na-willa-puncaki-google-indonesia-2026-kalahkan-danur-4",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-10T23:20:06Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Gaya Couple Ayu Ting Ting-Kevin Gusnadi Kondangan Bareng, Tampil Makin Mesra",
+   "snip": "Gaya Couple Ayu Ting Ting-Kevin Gusnadi Kondangan Bareng, Tampil Makin Mesra Wolipop 5 Gaya Resepsi Wika Salim dan Max Adam, Elegan Bernuansa Putih Kompas.com Momen Kuliner Max Adam, dari Ngopi Santai hingga Makan Bareng Wika Salim detikFoo",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUDdGczhpWnh3aERmZ3lLbVBEVUVTNm5UWWVSczl2TFIzYkFrdXpjNWZMUjZFYVFwOEtHMm9SSDZZT245S280MEZxVk5GWGc1XzFhc0xtVzZCVEZLN3ZIeFlCOUgwUkY1OFh4aTZJQUZmR2JBMXFuU2xDZ0U0d0hMTi00UEU3R29hRmxvNXQ4ZGhwTEc2cVYzejdXUGtOaHB0OEtSRGhyb3RwZFYzeDY4MjR4VktpYzJoVzRKeVhuUmtWeE5OWC1CTG9B0gHPAUFVX3lxTFAwd1laMWExMUE3MU00U2pRV2Z0N1phVXB2WkhWU1VFQ09nMk5LbW9vWVVQRDBydjdRNGtQdG5kTlJ6aUNtbUtWU2F4bURRU1ljSEVyOTBKdmlDRXFZVklDY1MwVW1jZ0FnNlB1cTFUSWlvdVE0bHBiUUgzTU1KRUNrWGF6Y243b0xoSVZXWEhaSzBWbUZVZDdtOC1PMlJVUUYtWi1EMmVma2NZbkZLSHV2Q0tzQm9kclh0eDl3V3QtbG81b2Roc3d0TTRIV1VjTQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-10T23:15:15Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Harry dan Meghan Dinilai Manfaatin Anak Demi Bisa Diterima di Inggris",
+   "snip": "Harry dan Meghan Markle dinilai sedang bersiasat memenangkan kembali hati masyarakat Inggris dengan memanfaatkan sisi kehidupan anak-anak mereka.",
+   "img": "https://akcdn.detik.net.id/visual/2026/04/15/meghan-markle-dan-pangeran-harry-di-australia-1776219113393_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261209142835-234-1436773/harry-dan-meghan-dinilai-manfaatin-anak-demi-bisa-diterima-di-inggris",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T22:00:05Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Viral, Dudut Kreator Cianjur Raup di Atas Rp50 Juta Sekali Tampil",
+   "snip": "Konten kreator asal Cianjur, Dudut, kini kebanjiran tawaran pekerjaan setelah konten fashion buatannya viral di media sosial.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/10/dudut-kreator-konten-berusia-16-tahun-asal-agrabinta-cianjur-1796874391037_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261210131536-234-1437175/viral-dudut-kreator-cianjur-raup-di-atas-rp50-juta-sekali-tampil",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T16:00:23Z"
+  },
+  {
+   "k": "news",
+   "u": "lifestyle.teknokrat.ac.id",
+   "name": "lifestyle.teknokrat.ac.id",
+   "av": "",
+   "followers": 0,
+   "cap": "Gates of Olympus dan Konsep Isolated Composition Membahas Penempatan Objek dalam Ruang Visual",
+   "snip": "Gates of Olympus dan Konsep Isolated Composition Membahas Penempatan Objek dalam Ruang Visual lifestyle.teknokrat.ac.id",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUxaMUk2NUphTVhDZGc0NkJpc2pUZVpSR2hwZUdpWm5tNTA2MW1HQlczZUlRVzhxUm9zYzBKLVdqbVFBY2stY1R0VXRKaFBiUm9XUVpSa3dSOVJIVnRXaWEwUHJ5QzQ5UEVlZ3ppTC1Zc1dpd3hjM2tsQmhKRmVmWmthVEpBZw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "lifestyle.teknokrat.ac.id"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T15:08:17Z"
+  },
+  {
+   "k": "news",
+   "u": "detikFood",
+   "name": "detikFood",
+   "av": "",
+   "followers": 0,
+   "cap": "Momen Niken Salindry Ngemil Pentol hingga Masak Bakwan Jagung",
+   "snip": "Momen Niken Salindry Ngemil Pentol hingga Masak Bakwan Jagung detikFood Niken Salindry Tertabrak Kameramen saat Manggung, Momen Tak Terduga Jadi Sorotan Radar Solo Niken Salindry Nyaris Nangis Usai Ditabrak Kameramen Saat Manggung KapanLagi",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1pnUjAwZFZoSmdKV0FURTFqNTBnajMwNmp0WmtWUmRxTURvNy15Y01WZlJ5RjdOSFhkcjkybEtXQmVnVV83Nkx2WEpKYUJNdE9KQzVqREZ5RzdkcHRDQlFOSGJXQ1MyYmU5YWZlLXBodk9yX2ZubUE5SW9STGtkNjFoQVl3NFVjUWhiaXo3MDhnZE54TzR5cHI4NWNlMUVuQmwtdWdSNDVpY1nSAbABQVVfeXFMT1dXa1VnNDY2TjhNUlRKRFBQYTFmNTVOLUpva3MwMnRJb2ZPX1BDaHhsWDNVbl9nMHJHV1BiSUJZZEZmLXBEUEhTS1doT1YtUzg0dE8wZTh4R2tUN3UtTjR3RVRib3ZwdS1IRzJwZ1kwS0wwSU9OSjJoVk9FNU10Y3o2YkJYR2E5UEdoNHdzRjRkRm9QS1lDVnI2RlNqd1Z2ZHp1aVpWRV9hMXVVZzQzWE8?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikFood"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T15:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Jennifer Coppen Sebut Kamari Antusias Sambut Kehadiran Adik",
+   "snip": "Jennifer Coppen ungkap Kamari antusias menyambut calon adik hingga rutin mencium perut sang ibu. Intip cerita Jennifer soal kesiapan putrinya menjadi kakak dan",
+   "img": "https://cdn1-production-images-kly.akamaized.net/_w_4qokj33hVNXod0MO4AXUL_Yw=/0x634:3072x2365/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9355134/original/052010000_1790076293-SaveClip.App_810485506_18625465630060813_6072679270607496721_n.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8352248/jennifer-coppen-sebut-kamari-antusias-sambut-kehadiran-adik",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T14:38:54Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Iis Dahlia Sudah Keliling Pasar Hari Kedua Pasca Sedot Lemak",
+   "snip": "Iis Dahlia mengaku tetap jalan-jalan sejak hari kedua setelah sedot lemak di Korea Selatan. Intip cerita pemulihan, rasa sakit, hingga hasil operasi yang dirasa",
+   "img": "https://cdn1-production-images-kly.akamaized.net/sUx3y_Kw-amROuO33lris9f8xLQ=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/5126720/original/032902800_1739099118-WhatsApp_Image_2025-02-09_at_17.35.03.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8352239/iis-dahlia-sudah-keliling-pasar-hari-kedua-pasca-sedot-lemak",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T14:08:55Z"
+  },
+  {
+   "k": "news",
+   "u": "detikFood",
+   "name": "detikFood",
+   "av": "",
+   "followers": 0,
+   "cap": "Berburu Roti Lobster hingga Matcha, Ini Keseruan Iris Wullur Jajan di Jepang",
+   "snip": "Berburu Roti Lobster hingga Matcha, Ini Keseruan Iris Wullur Jajan di Jepang detikFood Iris Wullur Pamer Wajah Suami Baru, Umumkan Hamil Anak Laki-Laki KapanLagi.com Iris Wullur Melahirkan Anak Ketiga, Andrew Rahardja Bagikan Kabar Bahagia ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWM4QmVTc3JlSGR2Y1NzODZyMkdsenE1Z3Z5dXhIRGlUUy0xb2tHZ0Q2MEJia1o0ckxUbE1FWUh5QzNVa2dNTmUyNGJKVXhscGYzbTBnQWdaRHVfRFBlRnFJdnNieC1OdWRoNXZlaE1IakhPUF9UQ1pleU1TdzRFak1WQURzMVRMdjhIT3hJMDZqVi1BLUlYcDl5ck9aY212dzI0SVlBckNEcWlsS0tVNHNINWNQdmFiaE1WdnJR0gHDAUFVX3lxTE9kQ0l0Wkl3VUVVaURWWm5mMkxPdlFZN3llSHZKWXVXd1lrcXhtTnZzcDdnamw0YVU5T3R6WmhzMUlNMGFJT3FlcjUzNEVJZzdVQzNUeUlpLXh2SG44Nk5VNkh6RzVtdE13LTRDTDFzZGdOTzRYSWZTY1ZpTXVJZEtuRDQxSzhkLW9uTDBldWpSWDBjTVU1ZDRWb0dxMWpKOS1td08wLS1JZDJ2eFVEanlSS19aMU1oczRHODFSX0M3a1RFOA?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikFood"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T14:00:21Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Once Upon a Time in the Middle East Terinspirasi Kisah Nyata?",
+   "snip": "Berikut penjelasan apakah Once Upon a Time in the Middle East berdasarkan kisah nyata?",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/09/film-china-once-upon-a-time-in-the-middle-east-2026-1796812966919_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261210145023-220-1437241/apakah-once-upon-a-time-in-the-middle-east-berdasarkan-kisah-nyata",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T14:00:21Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "NPD Syuting Video Klip di Korea Selatan, Dapat Dukungan Korea Tourism",
+   "snip": "NPD jalani syuting video klip di Korea Selatan dengan dukungan Korea Tourism hingga mengunjungi lebih dari delapan lokasi. Intip selengkapnya!",
+   "img": "https://cdn0-production-images-kly.akamaized.net/Uvimc71_dGh-DSFo-9SQnCisKfM=/0x575:4032x2847/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9417086/original/098530900_1796908919-IMG-20261209-WA0124.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8352215/npd-syuting-video-klip-di-korea-selatan-dapat-dukungan-korea-tourism",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T13:24:55Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Jing Boran hingga Zhang Linghe, Aktor Dracin Terpopuler 2026",
+   "snip": "Daftar aktor drama China terpopuler sepanjang 2026 beserta peran ikonis yang mereka mainkan.",
+   "img": "https://akcdn.detik.net.id/visual/2026/09/02/drama-china-the-early-spring-2026-1788337500151_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261208160220-220-1436384/daftar-aktor-drama-china-terpopuler-2026-dan-peran-ikonisnya",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T13:15:20Z"
+  },
+  {
+   "k": "news",
+   "u": "lifestyle.teknokrat.ac.id",
+   "name": "lifestyle.teknokrat.ac.id",
+   "av": "",
+   "followers": 0,
+   "cap": "Mahjong Wins Tiga dan Konsep Accessibility Design Mengulas Kemudahan Penggunaan Platform Digital bagi Beragam Pengguna",
+   "snip": "Mahjong Wins Tiga dan Konsep Accessibility Design Mengulas Kemudahan Penggunaan Platform Digital bagi Beragam Pengguna lifestyle.teknokrat.ac.id Menembus Batas Global dan Inklusi: Seni Desain UI/UX yang Menyapa Semua Pengguna Universitas Ai",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMmZsM0E3eGMwVEhvUTYzNnZYT1loSmFlVGlLVHpiTWtHQ044MDZVTndiMnRoQzhQc0VYbDk3WThLYl9XbzYxYTk0MXNpZlZnbXo3T1MwbmdsSHpMa2xVb1RCLXgtY015ZDBzdmpVZVJUaVZpX29Rd2plSmZ1Mk13SVVGQkplUQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "lifestyle.teknokrat.ac.id"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T12:38:01Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Menpar Spill BTS Bakal Keliling Jakarta pada 28 Desember",
+   "snip": "Menteri Pariwisata mengungkapkan BTS kemungkinan akan menghabiskan waktu untuk berkeliling Jakarta pada 28 Desember 2026.",
+   "img": "https://akcdn.detik.net.id/visual/2026/03/25/bts-1774406640798_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261210135615-227-1437212/menpar-spill-bts-bakal-keliling-jakarta-pada-28-desember",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T12:30:19Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Jadwal NCT Wish Tampil di HUT ke-25 Transmedia",
+   "snip": "NCT Wish bakal menjadi headliner HUT ke-25 Transmedia pada 15 Desember 2026.",
+   "img": "https://akcdn.detik.net.id/visual/2025/05/31/konser-nct-wish-di-jakarta-1748689617348_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261209190545-227-1436928/kapan-nct-wish-kembali-ngonser-di-indonesia",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T11:45:18Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Ada Apa Saja di Bad Guys 2? Ini Bocoran Cerita dan Pengakuan Para Pemain",
+   "snip": "Ada apa saja di Bad Guys 2? Simak petunjuk trailer, karakter baru, cerita di balik layar, hingga pengakuan Randy Pangalila.",
+   "img": "https://cdn0-production-images-kly.akamaized.net/PpilTERodRZ2b6XJDiocblHdGyU=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9417023/original/048873200_1796902313-Vidio-Original-Series-Bad-Guys-2_Still-1__1_.webp",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8352160/ada-apa-saja-di-bad-guys-2-ini-bocoran-cerita-dan-pengakuan-para-pemain",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T11:31:53Z"
+  },
+  {
+   "k": "news",
+   "u": "lifestyle.teknokrat.ac.id",
+   "name": "lifestyle.teknokrat.ac.id",
+   "av": "",
+   "followers": 0,
+   "cap": "Wild Bandito dan Prinsip Visual Storytelling Mengulas Penyampaian Narasi melalui Komposisi Gambar",
+   "snip": "Wild Bandito dan Prinsip Visual Storytelling Mengulas Penyampaian Narasi melalui Komposisi Gambar lifestyle.teknokrat.ac.id",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUkhBdzVmNG0wRE8xd0R5allMTjZTVlpMX2R0YlZ0a3o1YkVuR09qTUsyUXhmU2dZYlNUanJyam5nekE4SjVpa3lxNjV5MzNtUmdDbnptemNLMHcxaUxBWXp3S2hMZ1NFU2psZFZkYzRBaGJtYUExNzZnd2FZcXhiZURQc29wQQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "lifestyle.teknokrat.ac.id"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T11:17:26Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Sinopsis Operation Fortune, Bioskop Trans TV 10 Desember 2026",
+   "snip": "Jadwal dan sinopsis Bioskop Trans TV hari ini (10 Desember) Operation Fortune: Ruse De Guerre dibintangi Jason Statham hingga Hugh Grant.",
+   "img": "https://akcdn.detik.net.id/visual/2026/03/10/film-operation-fortune-ruse-de-guerre-2023-1773103517144_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261210114955-220-1437146/sinopsis-operation-fortune-bioskop-trans-tv-10-desember-2026",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T11:00:18Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Tantangan Royyan Sungkar Lakoni Peran Ikonis Georg von Trapp dalam Musikal The Sound of Music",
+   "snip": "Royyan Sungkar tampil dalam pementasan teater musikal The Sound of Music produksi Center Stage Community di Ciputra Artpreneur pada Januari 2027.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/DO_xewWBk1HRZjTCskr-yVLTgMs=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416998/original/006270700_1796900196-Jersey_Boys_2_LC.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8352140/tantangan-royyan-sungkar-lakoni-peran-ikonis-georg-von-trapp-dalam-musikal-the-sound-of-music",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T10:59:57Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Ria Ricis Bocorkan Biaya Sekolah Moana, Nominalnya Bikin Netizen Tercengang",
+   "snip": "Ria Ricis memperlihatkan nominal pembayaran sekolah putrinya, Moana, yang mencapai ratusan juta rupiah serta memberikan semangat bagi para orang tua yang berjuang.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/bYxmRl7qfbIFwo4GD8mNmiSjL_k=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/5564662/original/037283600_1776991189-IMG_8063_1_.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8352136/ria-ricis-bocorkan-biaya-sekolah-moana-nominalnya-bikin-netizen-tercengang",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T10:47:20Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Jihyo TWICE Rilis Single Solo Baru, Jadi Karya Pertama Usai Tinggalkan JYP Entertainment",
+   "snip": "Jihyo TWICE resmi merilis single solo terbaru berjudul 'on my way', Rabu (7/12/2026). Lagu ini menjadi rilisan solonya setelah mendirikan agensi sendiri.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/54KLfcn1wxaeUmck7e8G0vyyXhU=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416964/original/042698000_1796898155-Untitled_Design__93_.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8352117/jihyo-twice-rilis-single-solo-baru-jadi-karya-pertama-usai-tinggalkan-jyp-entertainment",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T10:22:26Z"
   },
   {
    "k": "news",
@@ -162,52 +929,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T10:15:17Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Penyanyi Farel Prayoga Dipolisikan Ayah Imbas Kasus Rp10 Miliar",
-   "snip": "Penyanyi cilik Farel Prayoga dipanggil polisi terkait laporan ayahnya soal penghasilan Rp10 miliar di podcast.",
-   "img": "https://akcdn.detik.net.id/visual/2025/07/18/farel-prayoga-1752842508132_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/nasional/20261210163209-12-1437307/penyanyi-farel-prayoga-dipolisikan-ayah-imbas-kasus-rp10-miliar",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-10T09:53:29Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6",
-   "name": "Liputan6",
-   "av": "",
-   "followers": 0,
-   "cap": "3 Faktor Produk Ilegal Masih Diminati",
-   "snip": "BPOM mengajak masyarakat berpartisipasi dalam pengawasan obat dan makanan untuk mencegah semakin banyak korban produk ilegal.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/aFA9b4K3sV62CLAtySzJwa91pRs=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416872/original/092417100_1796895114-IMG_6423.jpeg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/news/read/8352065/3-faktor-produk-ilegal-masih-diminati",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-10T09:47:37Z"
   },
   {
    "k": "news",
@@ -228,7 +951,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T09:30:16Z"
   },
   {
@@ -250,7 +973,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T09:14:50Z"
   },
   {
@@ -272,8 +995,30 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T09:11:57Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Tamara Bleszynski Terharu Kenzo Raih Penghargaan dari Dewan Keamanan PBB",
+   "snip": "Tamara Bleszynski Terharu Kenzo Raih Penghargaan dari Dewan Keamanan PBB detikHOT Kenzu Lion, Putra Tamara Bleszynski Raih Penghargaan Bergengsi di Forum Model PBB SINDOnews Lifestyle Putra Tamara Bleszynski Kenzu Lion Sukses Raih Pengharga",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTRzZnZFRFV2NGVFVHZ2YmU2bWh6NHlOdXFualhoM0pGVGV3NGRiWHlzb0NrNWZ4clRhOGh2dnlGTFlEWEVJeEtJY3NYOXRHYTdveVlZc051dXFTM0w4dzBBQmg0dzQ5ZkVLU01uUElhV1N4MVE4d2pQZF9OeTJkeVVLMnk5QklDRWUtNFVRYzkzbnpza040UHJVTFhLQjAwbjNzeUFIQmFIREFfQzZF0gG0AUFVX3lxTE9XQkFJVk5Yek9JejlvQlRaLVJUS243ck1QTnhVY1ZYR0xJd0U5TURKS2hid05fX2dSN05iTjZTZGdTWmpCUDdsZWp0NHl3T3VKMGxhQWZoYzZ0OVhXWk9LMGQweDVnSVlyR3o0YzJnZ3VuRnJvUE5kZjZ3OVZ1X1VsSVRtZzhBeWtzdEg0ZWJmWFRzdGRZWkxmZ25tbFZTQXExSG9KSk12YW4xbVg5ZjdKbFNNaw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T09:06:20Z"
   },
   {
    "k": "news",
@@ -294,7 +1039,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T08:54:15Z"
   },
   {
@@ -316,30 +1061,8 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T08:47:00Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Konser Maroon 5 di Jakarta Pindah dari JIS ke Indonesia Arena",
-   "snip": "Konser Maroon 5 di Jakarta resmi pindah lokasi dari Jakarta International Stadium (JIS) ke Indonesia Arena pada 5 Februari 2027.",
-   "img": "https://akcdn.detik.net.id/visual/2026/08/12/maroon-5-1786509023443_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261210131217-227-1437178/konser-maroon-5-di-jakarta-pindah-dari-jis-ke-indonesia-arena",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-10T08:30:15Z"
   },
   {
    "k": "news",
@@ -360,7 +1083,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T08:17:15Z"
   },
   {
@@ -382,7 +1105,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T08:04:34Z"
   },
   {
@@ -404,8 +1127,30 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T08:00:39Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Song Hye Kyo Pamer Kaki Jenjang Pakai Hot Pants, Gandengan dengan Gong Yoo",
+   "snip": "Song Hye Kyo Pamer Kaki Jenjang Pakai Hot Pants, Gandengan dengan Gong Yoo Wolipop 3 Rekomendasi Drakor Slice of Life Gong Yoo, Comeback di Tantara! IDN Times Intip Chemistry Gong Yoo dan Song Hye Kyo di Pemotretan untuk Drakor Tantara Beau",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMFhtdV9CV2hMbzQyVXlXWjNyTEc3NzdPWTdLbmlWUDBKS01hWHU5U3VzQUlQRG5sTXBBTnN3eWpxbHB5LUtDaFAzOE9Cc2szd0wtM2UxZkItTG1MVk9FcnMtRGh4dGxSZnB4cW4xZGttRDBxcEJUX0JEcGdvdWlzM19vRGlQNXROY3ljUzM5Q0JMcXk2ZTV2S1M3TVBJWldnbHpVQ0ZZOWFkdWJ2aUdmT3IwNEtDeGxZNjNidnJjT0UxTUxDc3BR0gHMAUFVX3lxTFBKd01yTmVOWDNwbzlxcmZWdGR3am5KQzIxc3NaYkZtVGQ0NTlDWG80eThRV3RqbXZxTUozZ1NLTVZ0dEFKbENUa2s2QnoxVG56Y09GRk9kaENFTUFrMzhEcFpjaU9EMC1JY3JrR2dFTC1SdE5sWEkwUmlmMHd0VTRXMzBwcFRLV3hDZUlnMFpaU0dzMVZjd1FxcVp5QXJPbWlaTzJfRkdNTlRzNElLTWhBOUFLd1RiVjRrUnpXczdqRG00OGNpODdrOU1adg?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T08:00:29Z"
   },
   {
    "k": "news",
@@ -426,8 +1171,30 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T07:52:41Z"
+  },
+  {
+   "k": "news",
+   "u": "lifestyle.teknokrat.ac.id",
+   "name": "lifestyle.teknokrat.ac.id",
+   "av": "",
+   "followers": 0,
+   "cap": "Fortune Dragon dan Konsep Motion Graphics Membahas Penggabungan Animasi dengan Elemen Komunikasi Visual",
+   "snip": "Fortune Dragon dan Konsep Motion Graphics Membahas Penggabungan Animasi dengan Elemen Komunikasi Visual lifestyle.teknokrat.ac.id",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFZIeVNkUXRJajVjZk4zRld1UjBoZXhpaFM3VWdfMlowRGg2cmVnZ2ZlRzViTkEtb3Z3bnR3ZHZtSGRwZUVkdkt2NDc0WFNLSldMUnNGRVFnclZPYUx5Y2V3SjZ6TmhjSTdoY1JlV1V4bkZncmQyczFIQlBrRkZXNEo2YUFaQQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "lifestyle.teknokrat.ac.id"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T07:50:23Z"
   },
   {
    "k": "news",
@@ -448,7 +1215,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T07:30:14Z"
   },
   {
@@ -470,30 +1237,8 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T06:41:53Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Jennifer Coppen Ungkap Kondisi Kehamilan Trimester Kedua, Tak Lagi Mual Muntah",
-   "snip": "Jennifer Coppen merasa kondisi tubuhnya semakin membaik setelah sempat mengalami mual dan muntah cukup berat pada awal kehamilan.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/Np5Fg_Kz1gO7J3-qtcUQmKWZXEM=/0x155:3648x2211/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416576/original/042353700_1796883091-SaveClip.App_946667269_18653868505060813_8802630045749310678_n.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8351879/jennifer-coppen-ungkap-kondisi-kehamilan-trimester-kedua-tak-lagi-mual-muntah",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-10T06:32:28Z"
   },
   {
    "k": "news",
@@ -514,8 +1259,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T06:30:08Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Jennifer Coppen Ungkap Kondisi Kehamilan Trimester Kedua, Tak Lagi Mual Muntah",
+   "snip": "Jennifer Coppen merasa kondisi tubuhnya semakin membaik setelah sempat mengalami mual dan muntah cukup berat pada awal kehamilan.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/Np5Fg_Kz1gO7J3-qtcUQmKWZXEM=/0x155:3648x2211/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416576/original/042353700_1796883091-SaveClip.App_946667269_18653868505060813_8802630045749310678_n.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8351879/jennifer-coppen-ungkap-kondisi-kehamilan-trimester-kedua-tak-lagi-mual-muntah",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T06:25:19Z"
   },
   {
    "k": "news",
@@ -536,8 +1303,52 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T06:01:46Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "MLTR Berduka, Pria Asal Jakarta yang Populerkan Musik Mereka Meninggal Dunia",
+   "snip": "MLTR Berduka, Pria Asal Jakarta yang Populerkan Musik Mereka Meninggal Dunia detikcom Ini Sosok yang Populerkan Michael Learns to Rock ke Pasar Indonesia detikcom MLTR Berduka, Kenang Pria Asal Indonesia yang Pernah Berjasa dalam Karier Int",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVlYxN1YxSy1MSjc2NXhpTURWTW9NMjBJTFhkdGtlTlhDbmJjMmVwN2M5V1p0d3U0OW8wV2ZLWTFQN3U5c3NWNUF3emViYUFtTVFJdjBLQ2lkOUJRdlFIdm5WaFpJN2xmOTB0bmo4cVFKSXhWMnREWUJTZHZYMHRTQ01pTXhtUnF6SHM0WFVNM2xEektBOFVRalUwb0dMMVFnaEFvR2FScWMxa3E5MW9MLXZwVXNyQmMt0gG-AUFVX3lxTE12Tm5iNDl2Y3kyemh2RFdxcjNZVllNWlpBTV94VVdCYzBqdkJDLV9BYXFUNG9fR2liRDFsMGliamRCcFVOYlp3X1ZjbEdXXzFoX0FVVVp3RVZVOXEzNENnRnc3VFZKaDdEYWhDT1dDUG8zbW5UMEdldi1sbEplQ0pXeG1BUVhnOUdleUhmM2czeE41bUNvcDF3S3pGblZFb2RBc3BMS1JzTkhYYjVEZ19SY2x4WFNLb0xxcUszdmc?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T05:42:33Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Gemas! Ajak Vinica Catwalk Bareng, Vior Tampil Beda Pakai Hijab",
+   "snip": "Gemas! Ajak Vinica Catwalk Bareng, Vior Tampil Beda Pakai Hijab detikHOT 7 Potret Vior Pakai Hijab di Runway Shella Sauki 2026, Ajak Anak IDN Times Nita Vior Tampil Berhijab di Fashion Show Shella Saukia, Kompak dengan Putri Kecilnya Radar ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVlQZFlrZ0ZEVUhkZ1FOODFqdl9UU1FlVkgyeEQ5Yl83UTl0VEV0SEctaHl1a0pONWRFd2E1OTZFQTNJVHZ1eEJTUW5oeUF0SERXWmZFOWF1Y0g0RG5OYXgzczh2RExMUlVpbUoyb1NIN2tTYUVFSExrejN4bndTbjBSbmxDREVyV3pLZWVkbGZlbkgyVzN1V1d3ZmU0RGpK0gGmAUFVX3lxTE5tb1BvMkdxTVZKR25LTUJaSmdnbHk5NXIwRTRHcFVLWXpmLXdmTjZ0MTFHSFNWMG5GSmozOGI1eEpJVE5QdmZiS2JCeTN1bm1mdl9fN1ptOUJmQ3FoWW52c0JhUV9maTJQR2ZaVkdNZDJHZXNRaEVBRjFIMWZvRHlXQlNTNjB5SlhsMkkxbGltbENaU19hT0U2eF9kQmdEVG1ScnpBYUE?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-10T05:31:33Z"
   },
   {
    "k": "news",
@@ -558,7 +1369,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T05:30:30Z"
   },
   {
@@ -580,52 +1391,8 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
-   "ts": "2026-12-10T05:26:00Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Jennifer Coppen Hamil Anak Kedua, Justin Hubner Makin Protektif",
-   "snip": "Jennifer Coppen juga mengungkap reaksi Kamari atas kehamilannya,",
-   "img": "https://cdn0-production-images-kly.akamaized.net/LJ-6z7xLPF4-mKi7PWFISo83y5U=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9366095/original/067433300_1791251394-Lip6838612099_18632750983060813_7102342442850815223_n.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8351819/jennifer-coppen-hamil-anak-kedua-justin-hubner-makin-protektif",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-10T05:13:47Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Bongky hingga Eza Yayang Bentuk Rocknroll Theatre, Berawal dari Nongkrong Bareng",
-   "snip": "Rocknroll Theatre debut dengan Bukannya Aku Takut. Grup ini dibentuk tanpa sengaja.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/G1IdaNmNEQK9m1qujhhnRtyaUcM=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416448/original/022847900_1796876874-1000702032.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8351791/bongky-hingga-eza-yayang-bentuk-rocknroll-theatre-berawal-dari-nongkrong-bareng",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-10T04:36:29Z"
+   "sc": 40,
+   "ts": "2026-12-10T05:24:20Z"
   },
   {
    "k": "news",
@@ -646,52 +1413,52 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-10T04:30:08Z"
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
+   "u": "Universitas Jambi",
+   "name": "Universitas Jambi",
    "av": "",
    "followers": 0,
-   "cap": "Rossa Kenang Ibunda Kris Dayanti dan Yuni Shara, Tak Pernah Siap Kehilangan Orang Tua",
-   "snip": "Rossa mengaku sangat kehilangan sosok Mama Yaya yang telah dikenalnya sejak lama. Ia juga menyampaikan belasungkawa kepada keluarga.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/9GFp2-ZCEFuahx83mYeOCpnHdCk=/0x67:1440x878/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416431/original/045728300_1796876137-SaveClip.App_630054036_18559073317017121_7503302670363625899_n__1_.jpg",
+   "cap": "Membaca Perubahan Makna Simbol Mahjong Ways melalui Semiotika Budaya dan Perkembangan Seni Digital Modern",
+   "snip": "Membaca Perubahan Makna Simbol Mahjong Ways melalui Semiotika Budaya dan Perkembangan Seni Digital Modern Universitas Jambi Game Developer, Profesi Kreatif di Dunia Digital RRI.co.id Apa yang Terjadi pada Informasi Mahjong Ways ketika Sebua",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8351779/rossa-kenang-ibunda-kris-dayanti-dan-yuni-shara-tak-pernah-siap-kehilangan-orang-tua",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMk5JLTRjYjBXNHJCaHRhdTVjYVBGMVRYNE1lVjJQY2UyeC1SNXM0NmxVRnNBcG1GaUtqZnNTSWJ3MHRQZVJTeDRUZXRlS1RDTG1aZTVpWklPamZnT1Y3Zlh2T25rLUdzaVpMZTRrTVNxRXlHVW1KcjJVSjMzelk2RGRMZ2NvdkFWTnJudmktQk50c3hGX01YTm9hMHpWRWhrWmdhUWhxajN6bld3QUh6VEsweFFRNkJTR1hJbDZzZ2ZHTXRrX3dLU3Y1NEdWd00xSWU4WWp2V2g2ZjBncWJvb1ZzVlJpMjktY0VEVGVxNjFRV3o2S29qdlZnaGlkLUtESDM3bXZYWU9oeFByTXVmQVlmUQ?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Liputan6 Showbiz"
+    "Universitas Jambi"
    ],
    "hot": [],
-   "sc": 50,
-   "ts": "2026-12-10T04:24:15Z"
+   "sc": 30,
+   "ts": "2026-12-10T03:49:43Z"
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
    "av": "",
    "followers": 0,
-   "cap": "Frank Miller, Kreator Komik The Dark Knight Returns Meninggal Dunia di Usia 69 Tahun",
-   "snip": "Komikus legendaris Frank Miller meninggal dunia pada usia 69 tahun. Ia dikenal lewat karya ikonik seperti Daredevil, The Dark Knight Returns, Sin City, dan 300.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/771BBpbCEcozM7NGsFH9_xF9g1Y=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416404/original/026057000_1796875706-frankmiller1280.jpg",
+   "cap": "4 Shio yang Diprediksi Makin Dekat dengan Kesuksesan 10 Desember 2026",
+   "snip": "4 Shio yang Diprediksi Makin Dekat dengan Kesuksesan 10 Desember 2026 Kompas.com Cek Peruntungan 12 Zodiak Hari Ini 11 Desember 2026 detikcom 4 Shio Paling Hoki Secara Finansial 11 Desember 2026, Urusan Uang Lancar Suara.com 3 Shio Paling B",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8351766/frank-miller-kreator-komik-the-dark-knight-returns-meninggal-dunia-di-usia-69-tahun",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlVmRzFQUkRNNWNkbmdTaWxEZ0poTDNLYlVjLTBHZ055RG8wS2wxdl9mNVBKcUVCUFlBSmZlTnU5blpVc3UzdjFjMlI0YUtFTWNiZjA5RVdSVTNfczQtdUZPazVTMXRzSFNRcC01TFJDd3c5eEFJVnJVcnRVdkdQb21Gb1plSHQwTG5wNS04TE93cUJoRHpFZFFLRUh6NkxzWkJabGNmLVF1bzYzVUQ1U3Zvbl96bDl1SjdiaDg0bWdyaHNaMExLTVhza3NVUQ?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Liputan6 Showbiz"
+    "Kompas.com"
    ],
    "hot": [],
-   "sc": 40,
-   "ts": "2026-12-10T04:08:26Z"
+   "sc": 30,
+   "ts": "2026-12-10T03:32:00Z"
   },
   {
    "k": "news",
@@ -712,8 +1479,74 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-10T03:00:07Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Penyanyi Rock, Arul Eks Power Metal Meninggal Dunia",
+   "snip": "Penyanyi rock eks Power Metal, Arul Efansyah, meninggal dunia dalam usia 62 tahun.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/10/arul-efansyah-1796869010775_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261210091452-227-1437057/penyanyi-rock-arul-eks-power-metal-meninggal-dunia",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-10T02:17:47Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Viral Pewaris Hilton Keluhkan Pengasuh Anaknya Pesan Salad Lobster, Tuai Hujatan",
+   "snip": "Viral Pewaris Hilton Keluhkan Pengasuh Anaknya Pesan Salad Lobster, Tuai Hujatan Wolipop Nicky Hilton, Salad Lobster, dan Perdebatan Etika Mentraktir republika.co.id Mantan Pengasuh Nicky Hilton, Bethenny Frankel, Tanggapi Kontroversi Salad",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGVfMU5aUjRvaE1xcVhaTzZyc244YjY5cXZrU1EtZ2hnWmd1VUcxdTJGT19rUnp1SFJmM1NKc3FJQkREcWI0bm9idHVqTDBZNDZpTUVGR2tvT0NxREFIWG5WWXk4N1IzODJKMHBCSlNaU1R3WkhIeGR3a3RPaFJ4c3hFWktWU25oUkFuejdkUjJOMUQ0WFR4ck1yeHltU3g1Y1pzWFJpSFhZTEhqZk5xRUk2bWJvZktiMHBlc21fajdPNzJCdjlpaDZYRDhvVlnSAdQBQVVfeXFMT1hXTnRCdHV4WXFBSDlpUnY5c0oxSllNY0JrajVHbFZGUzljOE1TVi1vOWpfN0JYcVpKeC1lNlBLbXppNVZFRTkwTVFjRlQySEUwOFhwWjh0eVlFRC1mRXFxS3hiMm9Db0l4Q3hieU5Vazh2ZW93anRDeUFnSzE4VFBpR1RCSFFSWF9Wak1LQk1SbVZHX2NmaVFSY2w5SV9tSlRRWlVmaFoyXy10NDdSTVNYdHZ3M2RiWWxQd3VWVUZZZEdDUFl5LU56VFBkUjg2M0M2czI?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-10T01:00:25Z"
+  },
+  {
+   "k": "news",
+   "u": "Beautynesia",
+   "name": "Beautynesia",
+   "av": "",
+   "followers": 0,
+   "cap": "5 Daftar Shio yang Akan Banjir Cuan di Tahun Kambing Api 2027",
+   "snip": "5 Daftar Shio yang Akan Banjir Cuan di Tahun Kambing Api 2027 Beautynesia Ramalan Shio 2027: Cek Peruntungan 12 Shio di Tahun Kambing Api Bisnis Style Pantangan Warna dan Hal yang Perlu Dihindari Shio Ciong di Tahun Kambing Api 2027 Suara.c",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWJYT2xmTHNtTl9BaHRnRC14MGRhS0lEYXdQYVJGZUE2N1JleXRCdEJTcWdwLUlZV1BZa281QzNnOTNtc2EyYTVBYXEzM3lxeW9QUWwxUzB4QjNFbTE4ZjF1OXBCV1ZVZ1Z4OEp4dXRvdmNEWmc5Q0xPVTRYVEItT0RoWGt0eElzNkVQbXFLbW0zczNrMHpBM3hubnVJNHo2TGVIMNIBqgFBVV95cUxQT0x3eEdIOWVlSDBDTUtmZnp3RUFwN2s1Z3lyMDc2LTlOa1FCdm5KQ2piQU1XVVp4NGZyYkh6bThlNkhTZEtZbE9JclNZbFRDZTVuMjdmVzVXZVRLNXZUQlRRVmlJZjJiM3EwNzRfaV9lU3FWMnpzOTNVYU9rWDBOSVJsZWlKdEh5VGE2c0xpMm4wdmNkMWc5R0tkZzV1d1JDVFJ2T3BKNzhIZw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Beautynesia"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-10T00:15:50Z"
   },
   {
    "k": "news",
@@ -734,8 +1567,52 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-09T23:52:48Z"
+  },
+  {
+   "k": "news",
+   "u": "Jakarta Review",
+   "name": "Jakarta Review",
+   "av": "",
+   "followers": 0,
+   "cap": "Arul Efansyah Meninggal Dunia di Usia 62 Tahun, Begini Perjalanan Karier sang Vokalis Legendaris",
+   "snip": "Arul Efansyah Meninggal Dunia di Usia 62 Tahun, Begini Perjalanan Karier sang Vokalis Legendaris Jakarta Review Dudut dari Cianjur Banjir Job, Arul Efansyah Eks Power Metal Meninggal Dunia detikHOT Mantan Vokalis Power Metal Meninggal Dunia",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGc5Um5YN0xpZnBQWWdUa1hMRG5BWlU3d0VTSmlteHFCVlAtUUx6bWtPaGZVc1p5VXllMkRfZU56YllKQ2JmQkZBU2JiM2RSUFk2bVdNaHI1b2l3aUthQTFTWnEwMWxwUk9zMDJDMjNzV0VMUnczZUsxN2VKc3c3QjVNbDI0ZWh2Um4ydG5SbTF5MUx0MmN4dEdlYXY5cUxkTEVJOXV5TzMxTy1LeXdxV1h4MnpBQXBQVTFFMExR?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Jakarta Review"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-09T23:45:48Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Kejutan! Prilly Latuconsina-Omara Ngobrol Bareng Chris Hemsworth dan Chris Evans",
+   "snip": "Kejutan! Prilly Latuconsina-Omara Ngobrol Bareng Chris Hemsworth dan Chris Evans detikHOT",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXlSNHVYMGRhYWEzZm1CS3lqUTZ1QXhlcFlZTTVlNHlqT2ZKS3ZxVWxNVUJST3hQYjdmampkUVBYYUxxV1I0aWZrOTZVVGpTMmVpUjNLQktlZXpOSnpRVG9iOHJGb3JDN0RkYmxOMUhlSmlhbVJua3JsN1lCd0NyUHNoVjZDa0VkNTVWN3Y4QnhUb21BWU5lYU8zemNteFZ1alJLQkJvQ0JIT1VkeUtjcHB1cEJneXls0gG-AUFVX3lxTE5JOUxQb1BGVmFZZFlMcGYtT2xkU1hrdGxLNV9LbG4yakZ6Mjl2QUpmUFRjTUdXd2JHUUpwaFBiemcyd1Y4eks1X1RYcGdiaHF0ZTZwaVBHeGlBc3NPUVBpSWpTX1NKelozWnF4SDMxZ211NzVJRkpKSTZzNUdUQVdJV3pLeHBGZjFDbUtBbUdJYXMwTl9DcVJGR0F1YnZ3ZWxkaDNvX3pvdXZiOEY2ZTJRVmxUMFlnS0hZejAyUVE?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-09T23:05:07Z"
   },
   {
    "k": "news",
@@ -756,96 +1633,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-09T22:45:05Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Audi Marissa Tak Takut Dibenci karena Perankan Pelakor di La Tahzan The Series",
-   "snip": "Audi Marissa ingin eksplor karakter lewat tokoh Asih meski harus dibenci banyak orang.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/GyRE1dC0HC11zh4u-kx4KDM-Usc=/942x767:3211x2044/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9415882/original/040917700_1796806045-IMG_3638.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8351337/audi-marissa-tak-takut-dibenci-karena-perankan-pelakor-di-la-tahzan-the-series",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-09T16:47:53Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Pengakuan Sha Ine Febriyanti Usai Bintangi Film Secrets, Sisakan After Taster Luar Biasa",
-   "snip": "Film Secrets dibintangi 2 pemenang Piala Citra untuk Pemeran Utama Terbaik, Sha Ine Febriyanti dan Abimana Aryasatya.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/SehVcYJubx0DA03G8sNxCGn2kXE=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9415836/original/091406300_1796804416-Secrets_Netflix_DSCF4406_16989.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8351296/pengakuan-sha-ine-febriyanti-usai-bintangi-film-secrets-sisakan-after-taster-luar-biasa",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-09T16:41:43Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Kamari Anak Jennifer Coppen Ikut Fashion Show di Usia 3 Tahun",
-   "snip": "Kamari, anak Jennifer Coppen, tampil di fashion show Shella Saukia pada usia 3 tahun. Simak selengkapnya di sini.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/n8XHMZvjBVnkty6x7QainR0soOE=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416199/original/022849200_1796833724-L6jenniferhubner_1796730041_4047587286387580237_521276812.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8351603/kamari-anak-jennifer-coppen-ikut-fashion-show-di-usia-3-tahun",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-09T16:31:09Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Jelang Hari Ibu, Film SARA Mengajak Menatap Kembali dan Memahami Orang Tua",
-   "snip": "Film SARA terinspirasi dari pengalaman pribadi sang sutradara saat merawat ibunya yang jatuh sakit.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/B6CuwMCJgCtgSnOkTQ_D4HgmdXI=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9416193/original/069512500_1796832992-1000701425.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8351599/jelang-hari-ibu-film-sara-mengajak-menatap-kembali-dan-memahami-orang-tua",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-09T16:26:19Z"
   },
   {
    "k": "news",
@@ -866,7 +1655,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-09T16:00:23Z"
   },
   {
@@ -888,206 +1677,52 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-09T14:00:12Z"
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
+   "u": "https://janalokajournal.id/",
+   "name": "https://janalokajournal.id/",
    "av": "",
    "followers": 0,
-   "cap": "Jadwal Tayang dan Sinopsis Dracin Yunchu's Vengeance",
-   "snip": "Sinopsis Yunchu's Vengeance tentang seorang mendapat kesempatan hidup kedua dan menggunakannya untuk balas dendam atas pengkhianatan.",
-   "img": "https://akcdn.detik.net.id/visual/2026/10/27/drama-china-yunchus-vengeance-2026-1793086446285_169.webp?w=360&q=90",
+   "cap": "Kris Dayanti Ungkap Mimpi Kertas Putih Jelang Wafat Sang Ibunda",
+   "snip": "Kris Dayanti Ungkap Mimpi Kertas Putih Jelang Wafat Sang Ibunda https://janalokajournal.id/ Sebelum Ibunya Meninggal Dunia, Kris Dayanti: Mata Saya Terus Berdenyut Kompas.com Rossa Kenang Ibunda Kris Dayanti dan Yuni Shara, Tak Pernah Siap ",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261209094508-220-1436618/sinopsis-yunchus-vengeance-balas-dendam-esther-yu-di-istana",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHBUN1BNZzJxeUZkMklwYW0xWlg2a1lTLWE0b1Z6VEFTRDhWT0RrMWtINWJKWjdvQmd6MnVEMU0xMUxVQ3c3T3FhRmlPR3hBOUUwZVhZOGZsS19ud0xDLXpVVWx4UWszSUlaNU02Q2F1NDZ4S3lPTkZ0c1h2b2pfajdta0xzN0JUZEpfQkptdVBJN0NrS0E?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-09T13:10:20Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Trump Yakin Insentif Pajak Hollywood Segera Jadi UU",
-   "snip": "Jelang sidang Kongres, Trump yakin RUU insentif pajak film dan televisi federal segera disahkan jadi UU.",
-   "img": "https://akcdn.detik.net.id/visual/2023/12/09/tanda-ikonik-hollywood-rayakan-hari-jadinya-yang-ke-100-2_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261209083723-220-1436601/jelang-sidang-trump-yakin-insentif-pajak-hollywood-segera-sah",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-09T12:20:19Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Sinopsis Bloodshot, Bioskop Trans TV 9 Desember 2026",
-   "snip": "Jadwal Bioskop Trans TV hari ini (9 Desember) Bloodshot. Berikut sinopsis Bloodshot dibintangi Vin Diesel dan Eiza Gonzales.",
-   "img": "https://akcdn.detik.net.id/visual/2022/11/07/film-bloodshot-2020-3_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261209080802-220-1436594/sinopsis-bloodshot-bioskop-trans-tv-9-desember-2026",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-09T11:30:18Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "NPD Siapkan Album Debut Best of the Best dan 'World Tour' Part 2",
-   "snip": "New Pusat Dunia (NPD) bakal merilis album perdana bertajuk Best of the Best pada pertengahan 2027.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/09/new-pusat-dunia-npd-1796803911145_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261209150850-227-1436788/npd-siapkan-album-debut-best-of-the-best-dan-world-tour-part-2",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
+    "https://janalokajournal.id/"
    ],
    "hot": [],
    "sc": 30,
-   "ts": "2026-12-09T09:50:16Z"
+   "ts": "2026-12-09T10:56:23Z"
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
    "av": "",
    "followers": 0,
-   "cap": "Lebih Dekat dengan NCT Wish, Headliner HUT ke-25 Transmedia",
-   "snip": "Profil NCT Wish yang jadi headliner HUT ke-25 Transmedia di Trans Studio Cibubur pada 15 Desember 2026.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/04/nct-wish-1796361983786_169.jpeg?w=360&q=90",
+   "cap": "KPI Akan Panggil Trans TV soal Program Pagi-Pagi Ambyar Imbas Omongan Billy Syahputra",
+   "snip": "KPI Akan Panggil Trans TV soal Program Pagi-Pagi Ambyar Imbas Omongan Billy Syahputra Kompas.com Respons KPI soal Candaan Billy Syahputra ke Indira Seruni di Pagi Pagi Ambyar IDN Times Kronologi Polemik Billy Syahputra dan Indira Eks JKT48:",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261208181737-227-1436467/lebih-dekat-dengan-nct-wish-headliner-hut-ke-25-transmedia",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUzZUTXVUa1FBbUF1cXBrdnBTYlZoemh0YVR1dE9xWlA1SjNOTGVJWk5CbXVTc3dCMGxkY1poc1BuZWlXTkpNenRxX3VzVXpNN3RUVFExdmVjZUE2RGpaY29YUl9Na2VJY1ZWbjFycUdTOHh6R21Sa2UyTktRckl2QXZaN0g4QVBoMEhIbDNSQ3BsOVNBcEJ1SndfQ2ZTZVRXUlFhbFZ0Vmp2RWpnOGktcnp2V2RvUWhpYTVmVnZCdzNIb1RjWVBRNk5wcXZuc1FweXlhSg?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "CNN Indonesia"
+    "Kompas.com"
    ],
    "hot": [],
    "sc": 30,
-   "ts": "2026-12-09T08:00:15Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Apa Saja Larangan Nonton Konser BTS di Jakarta 2026?",
-   "snip": "Berikut panduan konser BTS World Tour Arirang in Jakarta 2026, mulai dari wristband hingga larangan selama acara.",
-   "img": "https://akcdn.detik.net.id/visual/2026/03/22/bts-tampil-enerjik-di-konser-comeback-1774161559708_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261208191341-227-1436484/panduan-dan-aturan-ketat-konser-bts-di-gbk-jakarta-2026",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-09T07:00:07Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Bad Bunny Kecam Pemerintahan Trump: Bikin AS Jadi Komedi Konyol",
-   "snip": "Bad Bunny mengkritik tajam Pemerintahan Donald Trump dan menyebut sudah mengubah Amerika Serikat menjadi \"pertunjukan komedi konyol\".",
-   "img": "https://akcdn.detik.net.id/visual/2026/02/09/bad-bunny-halftime-super-bowl-2026-1770618646316_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261209125848-234-1436722/bad-bunny-kecam-pemerintahan-trump-bikin-as-jadi-komedi-konyol",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-09T06:03:40Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Ibu Kris Dayanti dan Yuni Shara Meninggal, Pemakaman Berlangsung Haru",
-   "snip": "Suasana haru menyelimuti pemakaman ibunda Kris Dayanti dan Yuni Shara, Rochma Widadiningsih, pada Rabu (9/12).",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/09/ibunda-kris-dayanti-dan-yuni-shara-meninggal-dunia-1796791533281_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261209114836-234-1436675/ibu-kris-dayanti-yuni-shara-meninggal-pemakaman-berlangsung-haru",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-09T05:01:52Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Trailer Serial Harry Potter Season 1 Tampilkan Peeves Pertama Kalinya",
-   "snip": "Serial Harry Potter and the Philosopher's Stone tampaknya mendengar protes para penggemar beberapa minggu terakhir.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/09/harry-potter-and-the-philosophers-stone-1796787658907_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261209105558-220-1436647/usai-kena-protes-trailer-final-serial-harry-potter-lebih-berwarna",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-09T04:01:12Z"
+   "ts": "2026-12-09T07:40:00Z"
   },
   {
    "k": "news",
@@ -1095,12 +1730,12 @@
    "name": "Liputan6 Showbiz",
    "av": "",
    "followers": 0,
-   "cap": "Saksikan Sinetron Kisah Nyata Siang, Kamis 10 Desember Pukul 11.00 WIB di Indosiar",
-   "snip": "Saksikan sinetron Kisah Nyata Siang, Kamis 10 Desember pukul 11.00 WIB di Indosiar.",
+   "cap": "Saksikan Sinetron Kisah Nyata Pagi, Jumat 11 Desember Pukul 07.00 WIB di Indosiar",
+   "snip": "Saksikan sinetron Kisah Nyata Pagi, Jumat 11 Desember pukul 07.00 WIB di Indosiar.",
    "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8350323/saksikan-sinetron-kisah-nyata-siang-kamis-10-desember-pukul-1100-wib-di-indosiar",
+   "url": "https://www.liputan6.com/showbiz/read/8350327/saksikan-sinetron-kisah-nyata-pagi-jumat-11-desember-pukul-0700-wib-di-indosiar",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1109,7 +1744,29 @@
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-08T07:27:52Z"
+   "ts": "2026-12-08T06:01:57Z"
+  },
+  {
+   "k": "news",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
+   "av": "",
+   "followers": 0,
+   "cap": "3 Shio yang Baru Bersinar Setelah Usia 40 Tahun, Adakah Shiomu?",
+   "snip": "3 Shio yang Baru Bersinar Setelah Usia 40 Tahun, Adakah Shiomu? Kompas.com Tiga Shio Diprediksi Meraih Kesuksesan Setelah Usia 40 Tahun SuaraGarut.ID 5 Shio yang Dikenal Punya Insting Bisnis Paling Tajam - harian.disway.id HARIAN DISWAY Akh",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2hZcXVMQXZqVGNlYk9jMjVPcWFqbVFiMzRoNEppY0x4RlJ5YThISDBMamZ4amQ0cG80cHZJRHZoVUFhWjNaU1dIN1ZHYTZEYnJEZWVmSUxHRUZ1Z0s5am1OdjNlUzJqanZYdnBacGlLWjRqLXhxNUdqdC03ZGZYTG9RckQ2YjBpUVZIRUpRUnhRV2lhOElvYmdmam5TX1Jyb3BJcEQ0aGxzNGg5cTdUX3NxTVhNUHRpN0tMdWhKaUh6ZmJX?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Kompas.com"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-06T11:04:00Z"
   }
  ]
 }
