@@ -1,8 +1,8 @@
 {
  "topics": [
   {
-   "t": "Masayoshi Yokoyama",
-   "q": "masayoshi yokoyama",
+   "t": "Pyramids Fc",
+   "q": "pyramids fc",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
@@ -11,39 +11,315 @@
    ],
    "src": [
     "Google Trends",
-    "Kotaku",
-    "Game Informer",
-    "Digg"
+    "beIN SPORTS",
+    "Goal.com",
+    "Foot-Africa.com"
+   ],
+   "d": "2026-12-19",
+   "url": "https://www.beinsports.com/en-us/soccer/caf-champions-league/articles/live-pyramids-fc-vs-al-hilal-sc-on-bein-sports-2026-12-18",
+   "n": "Pyramids FC vs Al Hilal SC LIVE: Kickoff Time and Where to Watch the CAF Champions League on beIN SPORTS",
+   "vol": 200,
+   "vu": "pencarian"
+  },
+  {
+   "t": "Patrick Stewart",
+   "q": "patrick stewart",
+   "cat": "Film & Series",
+   "reg": "ID",
+   "ch": [
+    "Google Trends",
+    "Portal Berita"
+   ],
+   "src": [
+    "Google Trends",
+    "Entertainment Weekly",
+    "Mashable",
+    "CNN"
    ],
    "d": "2026-12-18",
-   "url": "https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367",
-   "n": "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us",
+   "url": "https://ew.com/patrick-stewart-last-day-doomsday-set-revealed-marvel-tribute-video-12381751",
+   "n": "Patrick Stewart’s last day on Avengers: Doomsday set revealed in Marvel’s tribute video to late actor",
    "vol": 100,
    "vu": "pencarian"
   },
   {
-   "t": "Live Streaming Rcti",
-   "q": "live streaming rcti",
-   "cat": "Film & Series",
+   "t": "Selebgram Aa Juju Ditangkap Terkait Narkoba",
+   "q": "Selebgram Aa Juju Ditangkap Terkait Narkoba",
+   "cat": "Selebriti",
    "reg": "ID",
    "ch": [
-    "Google Trends",
     "Portal Berita"
    ],
    "src": [
-    "Google Trends",
-    "detikSport",
-    "Bolasport.com",
-    "Suara Merdeka"
+    "Liputan6",
+    "CNN Indonesia"
+   ],
+   "d": "2026-12-19",
+   "url": "https://www.liputan6.com/news/read/8356892/selebgram-aa-juju-ditangkap-terkait-narkoba",
+   "n": ""
+  },
+  {
+   "t": "Robert Pattinson-Matt Reeves produseri remake film “The Hidden”",
+   "q": "Robert Pattinson-Matt Reeves produseri remake film “The Hidden”",
+   "cat": "Film & Series",
+   "reg": "ID",
+   "ch": [
+    "Portal Berita"
+   ],
+   "src": [
+    "Antara",
+    "CNN Indonesia"
    ],
    "d": "2026-12-18",
-   "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8801484/asean-club-championship-borneo-takluk-1-2-dari-10-pemain-ratchaburi",
-   "n": "ASEAN Club Championship: Borneo Takluk 1-2 dari 10 Pemain Ratchaburi",
-   "vol": 500,
-   "vu": "pencarian"
+   "url": "https://www.antaranews.com/berita/5928305/robert-pattinson-matt-reeves-produseri-remake-film-the-hidden",
+   "n": ""
   }
  ],
  "posts": [
+  {
+   "k": "news",
+   "u": "Liputan6",
+   "name": "Liputan6",
+   "av": "",
+   "followers": 0,
+   "cap": "Selebgram Aa Juju Ditangkap Terkait Narkoba",
+   "snip": "Selebgram Aa Juju ditangkap di salah satu kamar Apartemen Kalibata City, kawasan Pancoran, Jakarta Selatan.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/Tn-mcoMUzgp398DQAFyX8sod5nk=/0x283:1066x884/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422517/original/077238100_1797615441-200736.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/news/read/8356892/selebgram-aa-juju-ditangkap-terkait-narkoba",
+   "likes": null,
+   "com": 0,
+   "m": 2,
+   "src": [
+    "Liputan6",
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 68,
+   "ts": "2026-12-18T17:38:36Z"
+  },
+  {
+   "k": "news",
+   "u": "Antara",
+   "name": "Antara",
+   "av": "",
+   "followers": 0,
+   "cap": "Robert Pattinson-Matt Reeves produseri remake film “The Hidden”",
+   "snip": "Aktor Robert Pattinson dan sutradara Matt Reeves kembali berkolaborasi dalam proyek film terbaru dengan menjadi ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/11/17/007.jpg.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.antaranews.com/berita/5928305/robert-pattinson-matt-reeves-produseri-remake-film-the-hidden",
+   "likes": null,
+   "com": 0,
+   "m": 2,
+   "src": [
+    "Antara",
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 68,
+   "ts": "2026-12-18T16:26:50Z"
+  },
+  {
+   "k": "news",
+   "u": "Antara",
+   "name": "Antara",
+   "av": "",
+   "followers": 0,
+   "cap": "Kejari Tarakan tahan kontraktor tersangka korupsi TPA Juata Kerikil",
+   "snip": "ANTARA - Kejaksaan Negeri Tarakan resmi menahan kontraktor pelaksana berinisial C-K pada Jumat (18/12/2026) terkait ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-18-232202.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.antaranews.com/video/5928302/kejari-tarakan-tahan-kontraktor-tersangka-korupsi-tpa-juata-kerikil",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Antara"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T16:33:04Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "6 Kasus Mistis Liao Zhai, Pertemukan Zhang Miaoyi dan Chang Huasen",
+   "snip": "Sinopsis Liao Zhai tentang perjalanan siluman rubah Xi Yue dan pemburu iblis Xia Feixue melewati enam kasus supranatural.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/14/drama-china-liao-zhai-2026-1797241262391_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261214163824-220-1438727/sinopsis-liao-zhai-kisah-cinta-siluman-rubah-dan-pemburu-iblis",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T16:00:23Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Polisi Sita Sabu hingga Kotak Disney Princess dari Aa Juju Makanlurrr",
+   "snip": "Polisi menangkap selebgram Aa Juju di Apartemen Kalibata City terkait dugaan penyalahgunaan narkoba. Barang bukti sabu dan alat pakai disita.",
+   "img": "https://akcdn.detik.net.id/visual/2023/08/09/ilustrasi-sabu-2_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/nasional/20261218213939-12-1440706/polisi-sita-sabu-hingga-kotak-disney-princess-dari-aa-juju-makanlurrr",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T14:50:39Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Richard Lee Bacakan Pleidoi 6 Halaman, Optimistis Bebas",
+   "snip": "Richard Lee mendesak jaksa menjelaskan dasar yurisprudensi serta rumus tuntutan atas produknya yang sudah mengantongi izin Badan Pengawas Obat dan Makanan (BPOM",
+   "img": "https://cdn1-production-images-kly.akamaized.net/VJG7FFuVWFdGCfFAO5oSaA1a14c=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9407432/original/075472300_1795769305-richard_lee.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8356828/richard-lee-bacakan-pleidoi-6-halaman-optimistis-bebas",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T14:46:16Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Jihan Fahira Lebih Suka Jahit Baju Sendiri dengan Biaya Rp150 Ribu, Tak Terikat Barang Branded",
+   "snip": "Jihan Fahira ternyata suka jahit baju sendiri bahkan punya penjahit langganan. Yuk lihat ceritanya!",
+   "img": "https://cdn1-production-images-kly.akamaized.net/kGGLh3sMvq5Y4ogp4QcUBhg7dMA=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422475/original/073359200_1797603267-_SN_8346.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8356833/jihan-fahira-lebih-suka-jahit-baju-sendiri-dengan-biaya-rp150-ribu-tak-terikat-barang-branded",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T14:14:27Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Doomsday Raup Rp1,84 Triliun di Hari Pertama dari 28 Negara",
+   "snip": "Angka tersebut berasal dari hari pertama penayangan di pasar internasional, atau pada Rabu (16/12), yang berasal dari 28 negara.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/16/film-avengers-doomsday-2026-1797392886507_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261218195443-220-1440668/doomsday-raup-rp184-triliun-di-hari-pertama-dari-28-negara",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T14:00:21Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Manoj Punjabi Ungkap Film Paus Akan Syuting di Roma dan Vatikan",
+   "snip": "Manoj Punjabi sebut proses syuting film Paus dijadwalkan berlangsung pada Januari hingga Februari 2027.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/0l3J1F7K79SKKWQ6apiLlxQ2SQg=/494x412:3531x2122/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422181/original/038511600_1797577779-WhatsApp_Image_2026-12-18_at_13.47.41.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8356579/manoj-punjabi-ungkap-film-paus-akan-syuting-di-roma-dan-vatikan",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T13:58:07Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "SEEN dan MARBLES Ikut Meriahkan HUT ke-32 Indosiar! Ada Kejutan yang Disiapkan",
+   "snip": "SEEN dan MARBLES akan tampilkan penampilan spektakuler di HUT ke-32 Indosiar nanti.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/DynvDJBOK9XFw-6S0pu_KIXgGYU=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422253/original/045608100_1797581003-IMG_7759.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8356610/seen-dan-marbles-ikut-meriahkan-hut-ke-32-indosiar-ada-kejutan-yang-disiapkan",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T13:45:43Z"
+  },
+  {
+   "k": "news",
+   "u": "Hybrid.co.id",
+   "name": "Hybrid.co.id",
+   "av": "",
+   "followers": 0,
+   "cap": "Samsung Siapkan Aktivitas Interaktif Galaxy S26 Ultra untuk Penonton Konser BTS 'ARIRANG' di GBK",
+   "snip": "Samsung Siapkan Aktivitas Interaktif Galaxy S26 Ultra untuk Penonton Konser BTS 'ARIRANG' di GBK Hybrid.co.id Hasil Foto Konser Gelap? HP Samsung Punya AI untuk Memperbaikinya Kompas.com Galaxy S26 Ultra Rekam Penampilan 5SOS dari Tribun In",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUtUeEFodUlTZlpLVEY1eHBVb0xVQTZaVzdhbWhsYmxvLUVST0w5ZFl3alFTb3ZWdjBUbDEtTndfV280N2Z2Z2RET0duRUZqa242SEg1SVZiT19rRU5vY0ROeDhOd21sX2UzR3JGXzhxSWRHZWxRSjVvVjhlSDJjMEFoRlh0bUhVVHc1S1VzWkk2LS1UekhkTG5UekVXMWVPcHpBV0N2SkxpaVkwQ2c5Zk1TX1QzcnlyOXpaLTFn?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Hybrid.co.id"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T13:31:09Z"
+  },
   {
    "k": "news",
    "u": "Liputan6 Showbiz",
@@ -65,6 +341,28 @@
    "hot": [],
    "sc": 50,
    "ts": "2026-12-18T13:08:09Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Cesen Wisuda S2: Aura Wanita yang Tumbuh Lalui Berbagai Fase Hidup",
+   "snip": "Cesen Wisuda S2: Aura Wanita yang Tumbuh Lalui Berbagai Fase Hidup detikHOT",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWU0M3RVWjVSU0hYeWRxOHlmOGZmSktnUkNLMlhHYXFCbHpZUU5RQ0plNFFlRUE5Z0JMemUwVlBfb3dOaWd0T00wNkNHc2k1VkpqRVQwY2NoV0o1REs1ZTdkTm55UDB3MUtKWGRlVVNFNlpEVlRYLVFGMHFINHhGc2pYRjIyYTdWeW5PSWVVdlJkV2kxLUVIck15aENDWTVrYWZWVVpR0gGrAUFVX3lxTE4xZWNuRjg1dTdDemRGYzgxMkEzUVRmcS1vaUtqLUh1aHk5MUFJQUJhdEJubFJXcTJEVExrZGRvaXVBU0JFbXJmdW82Qnh1enYxU3dQZlMyYmdZdUcxVGJXNUFSaXMteWI1NkpYenNxZFROX2VEemZfSXdaZjN1N2NmSlpFUkNMN3RweVhHbmFESk43SGxqdUlITFAxOXJzMExCSDl3OW5yZFBQdw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T13:02:06Z"
   },
   {
    "k": "news",
@@ -107,7 +405,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T12:00:31Z"
   },
   {
@@ -129,7 +427,7 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T11:40:44Z"
   },
   {
@@ -151,7 +449,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T11:38:18Z"
   },
   {
@@ -173,7 +471,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T11:21:46Z"
   },
   {
@@ -195,30 +493,8 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T11:18:35Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Alasan Manoj Punjabi Pilih Aktor Anak untuk Film Paus",
-   "snip": "Pedro Alexandro dan Halim Latuconsina bintangi film Paus sebagai peran utama.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/O-kXKfk-87DpaeqgjpaW5iiB9sI=/630x468:3712x2204/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422186/original/074643200_1797578202-WhatsApp_Image_2026-12-18_at_13.47.43.jpeg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356666/alasan-manoj-punjabi-pilih-aktor-anak-untuk-film-paus",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-18T11:17:56Z"
   },
   {
    "k": "news",
@@ -239,7 +515,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T11:14:48Z"
   },
   {
@@ -261,7 +537,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T11:00:03Z"
   },
   {
@@ -283,7 +559,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T10:00:23Z"
   },
   {
@@ -305,7 +581,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T09:45:36Z"
   },
   {
@@ -327,7 +603,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T09:02:05Z"
   },
   {
@@ -349,7 +625,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T08:29:27Z"
   },
   {
@@ -371,7 +647,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T08:00:15Z"
   },
   {
@@ -393,7 +669,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T07:49:21Z"
   },
   {
@@ -415,7 +691,7 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T07:45:44Z"
   },
   {
@@ -437,7 +713,7 @@
     "detikcom"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T07:44:36Z"
   },
   {
@@ -447,7 +723,7 @@
    "av": "",
    "followers": 0,
    "cap": "Hampir Nangis, Justin Timberlake Akui Dilecehkan di Daycare Saat Usia 3 Tahun",
-   "snip": "Hampir Nangis, Justin Timberlake Akui Dilecehkan di Daycare Saat Usia 3 Tahun Wolipop Justin Timberlake Ungkap Pernah Dilecehkan saat Masih Kecil IDN Times Justin Timberlake ungkap pernah jadi korban pelecehan saat balita ANTARA News Justin",
+   "snip": "Hampir Nangis, Justin Timberlake Akui Dilecehkan di Daycare Saat Usia 3 Tahun Wolipop Justin Timberlake Ungkap Pernah Dilecehkan saat Masih Kecil IDN Times Justin Timberlake Ungkap Pernah Jadi Korban Pelecehan Seksual Saat Masih Belia Medco",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -513,7 +789,7 @@
    "av": "",
    "followers": 0,
    "cap": "Jill Gladys Gugat Cerai Suami Setelah 7 Tahun Menikah",
-   "snip": "Jill Gladys Gugat Cerai Suami Setelah 7 Tahun Menikah detikHOT Jill Gladys Gugat Cerai Billy Soelaiman di PN Jaksel, Sidang Masih Tahap Mediasi iNews.ID 7 Tahun Menikah, Jill Gladys Ungkap Suami Doyan Judol hingga Selingkuh celebrity.okezon",
+   "snip": "Jill Gladys Gugat Cerai Suami Setelah 7 Tahun Menikah detikHOT Pernah Rujuk dengan Mantan Suami, Kini Jill Gladys Kembali Dihadapkan pada Perceraian, Ada Apa dengan Rumah Tangganya? Grid.ID Jill Gladys Gugat Cerai Billy Soelaiman di PN Jaks",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -618,6 +894,28 @@
   },
   {
    "k": "news",
+   "u": "Bloomberg Technoz",
+   "name": "Bloomberg Technoz",
+   "av": "",
+   "followers": 0,
+   "cap": "21 Situs Nonton Film Online Full Legal, IndoXXI - LK21 Ilegal",
+   "snip": "21 Situs Nonton Film Online Full Legal, IndoXXI - LK21 Ilegal Bloomberg Technoz Biaya Langganan Nonton Film Legal Termurah, Bukan di LK21 dan Indoxxi Kabar24 Cara Download Film Sub Indo di Netflix dan Disney+ Tanpa LK21 Harian Jogja Cara No",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc001Zi1JblBnRWZ1UVcyR2E4SlM0bTR3TUo3QU4xdFlmWElrUEM4eFRNbkc4NXpBTUVtMFVHMENqeWZnc1ZRb29Rd3p5VGNHT1FGQjdORUc0ei1WVktRMHZOOGJObzBYMkF0SmVXVnZDNHEzUFhlR2hJZVZqUGFCVTNJSkFXUUwzbVpqOV9jN1hKNDBQaEVPLXlpQ05UMVU3eTRqNGVVWDdjNTVqRS1n?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Bloomberg Technoz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-18T05:13:45Z"
+  },
+  {
+   "k": "news",
    "u": "Wolipop",
    "name": "Wolipop",
    "av": "",
@@ -659,28 +957,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-18T04:51:52Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Robert Pattinson Jadi Produser Bareng Matt Reeves, Remake The Hidden",
-   "snip": "Robert Pattinson dan sutradara The Batman, Matt Reeves, punya proyek baru di luar semesta Gotham. Mereka bersiap remake film The Hidden.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/17/robert-pattinson-1797474457449_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261218075059-220-1440282/robert-pattinson-dan-matt-reeves-produksi-bareng-remake-the-hidden",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T04:40:11Z"
   },
   {
    "k": "news",
@@ -755,7 +1031,7 @@
    "av": "",
    "followers": 0,
    "cap": "7 Bedak Padat Terbaik 2026, Makeup Flawless Tahan Lama",
-   "snip": "7 Bedak Padat Terbaik 2026, Makeup Flawless Tahan Lama Popbela.com",
+   "snip": "7 Bedak Padat Terbaik 2026, Makeup Flawless Tahan Lama Popbela.com Lihat judul & perspektif lainnya di Google Berita",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -794,6 +1070,28 @@
   },
   {
    "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Anisa Rahma Umumkan Hamil Anak Keempat, Jadi Kejutan Buat Suami di Jepang",
+   "snip": "Anisa Rahma Umumkan Hamil Anak Keempat, Jadi Kejutan Buat Suami di Jepang detikHOT Momen Kulineran Anisa Rahma Liburan di Jepang, Cicip BBQ hingga Matcha detikFood Momen Manis Anisa Rahma Umumkan Hamil Anak Keempat, Berlatar Fuji IDN Times ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVzNpYVl3Z201U0xMVEdubHlZZV9vdEhldXBxQTdhWVhIclNiQ1JDd0N5UFQtVTVFOUR1QmdIM0VHanAweWtNQ204eWs3QzdLckpiV1ZXUUJCYl9feFFZNld4MmdyTkdhd3lSeDhZYlFjaVc2UVZsTjRPX0dfVmpfQ1dJTEZhZGtiVlowbC12TzVXaEVUNDdyOUJkelc2Vi11ZXFKbU1oSHg3dDlkbHVR0gG0AUFVX3lxTE9jNTlFVVVoMDdnaE83YVBudFB3TzlVeThtOTJCQzNvR1h2ZVhVN2JEa1Z2YXNsOVJ0cWw1Ym9JaTQ4YnNRUGJNa1UxYXJmN3EtMDdkWWJqa0FVSVk1dUZ5aS1oSGN4RFo4UHBvbndoMWU0Y2ItcWgySU5Zb1I5emVPN2JVQXBtUkxFeG1BdzNGQUFqYXZEV05BQnNkUzJiQjZGYmNOaEFmUTVRLWVDVHpqVGMyTg?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-18T04:04:46Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -813,50 +1111,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-18T04:02:36Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Jihan Fahira Akui Rindu Syuting Sinetron, Tapi Tak Sanggup Kembali ke Rutinitas Lama",
-   "snip": "Jihan Fahira menilai industri sinetron sekarang berbeda dibandingkan dengan saat ia aktif dahulu. Selengkapanya di sini.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/Azld3itLUeohKCj56Bp_YlGHZJk=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9421930/original/019540400_1797565026-L6g_2025_01_21_r_jihan_fahira-20250121-003-non_fotografer_kly.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356391/jihan-fahira-akui-rindu-syuting-sinetron-tapi-tak-sanggup-kembali-ke-rutinitas-lama",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T03:37:06Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Rio Dewanto Ceritakan Komentar Anaknya Usai Nonton 'Cahaya Bidadari', Malah Dibilang Kalah Ganteng",
-   "snip": "Rio Dewanto mengungkapkan reaksi anaknya ketika nonton sinetron 'Cahaya Bidadari', dan komentarnya cukup menggelitik. Baca di sini yuk.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/ZlOZOMSuyRgnOQfwpl1Ku_8xup0=/0x101:640x462/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9421920/original/042687400_1797564699-Rio_Dewanto_1.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356385/rio-dewanto-ceritakan-komentar-anaknya-usai-nonton-cahaya-bidadari-malah-dibilang-kalah-ganteng",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T03:32:54Z"
   },
   {
    "k": "news",
@@ -882,25 +1136,25 @@
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
    "av": "",
    "followers": 0,
-   "cap": "Mark Zuckerberg Umumkan Kelahiran Anak Keempat, Sambut Baby Leo Jadi Putra Pertamanya",
-   "snip": "Mark Zuckerberg dan Priscilla Chan resmi menyambut kelahiran anak keempat mereka yang berjenis kelamin laki-laki.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/1TV240par12QhwBqmKwt0WTnZIU=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9421917/original/015998900_1797564581-New_Project__5_.jpg",
+   "cap": "4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026",
+   "snip": "4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026 Kompas.com Cek Ramalan Shio 18 Desember 2026, Simak Peruntunganmu! detikcom Hari Keseimbangan Kelinci Api, 4 Shio Ini Diprediksi Lebih Bahagia dan Tenang Pontianak Post Ramalan ",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356382/mark-zuckerberg-umumkan-kelahiran-anak-keempat-sambut-baby-leo-jadi-putra-pertamanya",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMzd5ZW51M2xyOWxPTTNzaW5kcmdoT29rSWo5STRpdEEwTjg5c3BlRkdkT2RBZFB6RTZTdW1FSkJtdVVqaXpyYTFSSnFlLUxFYTJjTE51MFBkX2VnR3pfMVdBTk8zNkhuVWlFdWdhR1VveE4wZ3JGclVzZTh4d1JzRGJsbGJPS1U4NG1xLXRIdTV3OEdFYmZkbk42ZEdpNGhPTzZkTlNua050c3RzWUR5UC0xT2pJWURERWZLVUlyNWpnb21T?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Liputan6 Showbiz"
+    "Kompas.com"
    ],
    "hot": [],
    "sc": 40,
-   "ts": "2026-12-18T03:29:41Z"
+   "ts": "2026-12-18T03:30:00Z"
   },
   {
    "k": "news",
@@ -948,28 +1202,6 @@
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Haru Sandra, Aktor Asal Yogyakarta yang Konsisten Menjelajahi Berbagai Genre Film dan Serial",
-   "snip": "Lebih dari satu dekade berkarier, Haru Sandra terus mengeksplorasi beragam karakter lewat film sejarah, drama, thriller, horor, hingga serial laga.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/x9A8OtFReL3usSFtD248XGxFsdk=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9421886/original/077657600_1797561451-HaruSandra.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356357/haru-sandra-aktor-asal-yogyakarta-yang-konsisten-menjelajahi-berbagai-genre-film-dan-serial",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T02:37:31Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -997,7 +1229,7 @@
    "av": "",
    "followers": 0,
    "cap": "Kisah Haru Wanita 22 Tahun Nikahi Diri Sendiri Sebelum Meninggal",
-   "snip": "Kisah Haru Wanita 22 Tahun Nikahi Diri Sendiri Sebelum Meninggal Wolipop Setelah didiagnosis menderita kanker, gadis itu mengatur sendiri pernikahan dan pemakamannya. Vietnam.vn Wanita Muda Gelar Pernikahan Dan Pemakaman Sendiri RM.ID Kisah",
+   "snip": "Kisah Haru Wanita 22 Tahun Nikahi Diri Sendiri Sebelum Meninggal Wolipop Wanita Taiwan berusia 22 tahun itu mengatur sendiri pernikahan dan pemakamannya saat ia masih hidup. Vietnam.vn Mengidap Kanker Langka, Perempuan 22 Tahun di Tiongkok ",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1063,7 +1295,7 @@
    "av": "",
    "followers": 0,
    "cap": "Meme Sule Freekitiw Ada di Mana-mana, Aksi Netizen Bikin Ngakak",
-   "snip": "Meme Sule Freekitiw Ada di Mana-mana, Aksi Netizen Bikin Ngakak detikInet Meme Wajahnya Prikitiw Viral, Sule: Gara-gara Kalian Saya Jadi Terkenal Kompas.com Viral Meme Freekitiew, Sule Tambah Stok Foto Kocak untuk Netizen IDN Times Potret R",
+   "snip": "Meme Sule Freekitiw Ada di Mana-mana, Aksi Netizen Bikin Ngakak detikInet Viral Jadi Meme di Medsos, Ini Potret Sule saat Asyik Kulineran detikFood Viral Meme Freekitiew, Sule Tambah Stok Foto Kocak untuk Netizen IDN Times Meme Wajahnya Pri",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1163,7 +1395,7 @@
     "UpStation Media"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-17T16:12:02Z"
   },
   {
@@ -1173,7 +1405,7 @@
    "av": "",
    "followers": 0,
    "cap": "Daftar Lagu yang Jadi OST Avengers: Doomsday, AC/DC hingga Sienna Spiro",
-   "snip": "Daftar Lagu yang Jadi OST Avengers: Doomsday, AC/DC hingga Sienna Spiro IDN Times Pengalaman Penonton Nonton Avengers: Doomsday Jam 6 Pagi Kompas.com Kenapa Doctor Doom Pakai Kostum Hijau di Avengers: Doomsday? IDN Times Review Film: Avenge",
+   "snip": "Daftar Lagu yang Jadi OST Avengers: Doomsday, AC/DC hingga Sienna Spiro IDN Times Pengalaman Penonton Nonton Avengers: Doomsday Jam 6 Pagi Kompas.com Robert Downey Jr. Jadi Doctor Doom, Tanda MCU Mulai Putus Asa? IDN Times \"Avengers: Doomsd",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1185,7 +1417,7 @@
     "IDN Times"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-17T16:03:50Z"
   },
   {
@@ -1207,7 +1439,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-17T16:00:23Z"
   },
   {
@@ -1217,7 +1449,7 @@
    "av": "",
    "followers": 0,
    "cap": "Eks Mertua Bereaksi Usai Adly Fairuz Ditahan, Anisa Bahar Cerai",
-   "snip": "Eks Mertua Bereaksi Usai Adly Fairuz Ditahan, Anisa Bahar Cerai detikHOT Anisa Bahar Ngaku Cerai dari Suami Berondong detikHOT Pisah Rumah dari Suami, Anisa Bahar: Konsumsi Alkohol dan Kekerasan BeritaSatu.com Anisa Bahar dan Firmansyah Sal",
+   "snip": "Eks Mertua Bereaksi Usai Adly Fairuz Ditahan, Anisa Bahar Cerai detikHOT Anisa Bahar Akui Salah Pilih Suami: Trauma, Kini Menyesal Menikah Lagi detikHOT Anisa Bahar Akui Menyesal Menikahi Firmansyah Salambela Usai Bercerai Meski Sempat Berd",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1229,7 +1461,7 @@
     "detikHOT"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-17T15:04:09Z"
   },
   {
@@ -1251,7 +1483,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-17T14:00:16Z"
   },
   {
@@ -1278,34 +1510,12 @@
   },
   {
    "k": "news",
-   "u": "Bisnis Style",
-   "name": "Bisnis Style",
-   "av": "",
-   "followers": 0,
-   "cap": "Jangan Nonton di LK21 dan Indoxxi, Segini Harga Langganan Streaming Film Legal",
-   "snip": "Jangan Nonton di LK21 dan Indoxxi, Segini Harga Langganan Streaming Film Legal Bisnis Style Harga Langganan Nonton Film Legal dari yang Termurah, Bukan di LK21 dan Indoxxi Kabar24 Cara Download Film Sub Indo di Netflix dan Disney+ Tanpa LK2",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV1dPWWlGMHZpZGYySUltRlFkczZQWWI3UmJveFNvY05TYVlxQzJiMzhUZG5NRTVxS0pFU1lQUDU2QnhzeHhrNWJfYkVOdERSVWdXbTlUMkEyVzRQYjI2OFZCT281emFwcWZ1cW1NY2V1b2hIMWFCRWFZakxWRHZDWHVBdnR6dkt4LTY2SjltLTFvZEN1TTdTR0ExTG1sOE9odmozNjFrMGhmVHRoTGpJdkY1RWtOVTlHVjFqN0ZsaTBuZXk1SklCQ1VwaFE?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Bisnis Style"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-17T12:29:43Z"
-  },
-  {
-   "k": "news",
    "u": "detikcom",
    "name": "detikcom",
    "av": "",
    "followers": 0,
    "cap": "Deretan Konser K-Pop di Jakarta Januari-Maret 2027",
-   "snip": "Deretan Konser K-Pop di Jakarta Januari-Maret 2027 detikcom Daftar Lengkap Konser K-Pop Jakarta Januari sampai Maret 2027 dan Lokasinya Medcom.id Jadwal Penukaran Wristband Konser BIGBANG 2027 di Jakarta, Siap-siap! IDN Times Jadwal, Syarat",
+   "snip": "Deretan Konser K-Pop di Jakarta Januari-Maret 2027 detikcom Jadwal, Syarat, dan Lokasi Penukaran Tiket Konser BIGBANG Jakarta 2027, Wajib Catat! Medcom.id BIGBANG Pop-Up Store di Jakarta: Cek 4 Lokasi dan Jadwalnya IDN Times Big Bang Festiv",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1388,28 +1598,6 @@
   },
   {
    "k": "news",
-   "u": "cwibc.co.id",
-   "name": "cwibc.co.id",
-   "av": "",
-   "followers": 0,
-   "cap": "Cara Edit Foto Konser agar Lebih Cerah dengan Samsung AI",
-   "snip": "Cara Edit Foto Konser agar Lebih Cerah dengan Samsung AI cwibc.co.id Hasil Foto Konser Gelap? HP Samsung Punya AI untuk Memperbaikinya Kompas.com Galaxy S26 Ultra Rekam Penampilan 5SOS dari Tribun Indonesia Arena - Indonesians.id Indonesian",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsUDYzTEZqSEpJZzV3S1NILW1OUkg0MDV5RjFIYVFmYnNvakIwTHZHMUE2Sk1EanhnNGF1M09reEpvU1M0ZUIyb0hqN1FVVUJ4NmV1QXdtbVdOc00?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "cwibc.co.id"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-17T08:08:57Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -1454,91 +1642,25 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
+   "u": "KapanLagi.com",
+   "name": "KapanLagi.com",
    "av": "",
    "followers": 0,
-   "cap": "Daftar Artis Ditangkap Polisi Sepanjang 2026, Terbaru Adly Fairuz",
-   "snip": "Berikut daftar artis berurusan dengan polisi sepanjang 2026, terbaru ada Adly Fairuz.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/14/adly-fairuz-ditangkap-terkait-dugaan-kasus-perintangan-bandar-narkobaadly-fairuz-ditangkap-terkait-dugaan-kasus-perintangan-ba-1797242668989_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261217113357-234-1439952/daftar-artis-ditangkap-polisi-sepanjang-2026-terbaru-adly-fairuz",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-17T06:00:13Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "The Housemaid 2 Siap Tayang Bareng Secret Wars dan Hunt for Gollum",
-   "snip": "The Housemaid's Secretbakal tayang di bioskop 17 Desember 2027 bareng Avengers: Secret Wars dan Lord of the Rings: Hunt for Gollum.",
-   "img": "https://akcdn.detik.net.id/visual/2026/01/08/film-the-housemaid-2025-1767856143919_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261217101731-220-1439916/the-housemaids-secret-tantang-avengers-dan-gollum-desember-2027",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-17T04:40:11Z"
-  },
-  {
-   "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Momen Nia Daniaty Nyanyi di Depan Jenazah Nur Afni Octavia",
-   "snip": "Momen Nia Daniaty Nyanyi di Depan Jenazah Nur Afni Octavia Kompas.com Kronologi Nur Afni Octavia Meninggal dan Rencana Natal yang Pupus detikHOT Kris Dayanti Kenang Nur Afni Octaviai: Pribadi yang Baik dan Lembut Kompas.com Profil Penyanyi ",
+   "cap": "Henry Siahaan Ungkap Kronologi Meninggalnya Nur Afni Octavia, Sempat Jalani Operasi Bypass",
+   "snip": "Henry Siahaan Ungkap Kronologi Meninggalnya Nur Afni Octavia, Sempat Jalani Operasi Bypass KapanLagi.com Kris Dayanti Kenang Nur Afni Octaviai: Pribadi yang Baik dan Lembut Kompas.com Kronologi Nur Afni Octavia Meninggal dan Rencana Natal y",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYlZ2S1FBZ05GTkZHQTVld2VJQnJDWmVkV0JsSkJuazVMdzlPeTdtWlZXUkhBTVVhT0RNRXZCY1l4NFlwb0I0VFg1Y24xR3Y3bmhxLTMyNE5WU0NaZEtPWDNLTzhzY09vUHZ4OWktSE1tSjVjMDg5VGVKYW9HRlVHMlg4QThFZHNseFcxUzlRNHUxWC14cE43Wkhlb3JUYkhqVUM4TVY0YThZblRyQk5sOGRB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYW85ZlpEbTlJY3RaZHdEN05aMlh4cUVnR3NVaU5VSHRHNGY4RTBJRDl4RXRCRjhPSnZQQkZHTlY5UEthUnhUUzMyZ0ZFbHRDdVd3Mzlka2FmS2p1SjlBYUxkbUc3QVp6b0ZnbkNpYVZwc0w0c3M3clZ4WjdxYmtfNVI4emI2ek1lWmdpNzk3ZXBVNGM4RGxzODVnYVhqSkZ5SXdPZi1CRElNQUdmOEYzWWVaTHpDQ1NkOUNtekJ3eEFEWkVGZGZWWE1NNWlfTzQ2N1J2RHBuSTFxVEtiYmlLT9IB5gFBVV95cUxOeE9iZWNsYm0zY1dnQXFDR2FVekYxNDVzazBMZF9CMzFkTWh4U1RFNUJacDJCY0JUdnA4UEpuZHVLWUl0MkRfVjJWdXNVZHNjckVqMTBMM1lWUFplV0Ribk1TMmtBQlFaTlpJYkFKNkViT0JaU0tiU05Gc1VaS0h3RVh5UzdqT0lQcXlKQ1NtVDZVWUdQTEtjQ1V2RGdtb0EtZHVTUE9ndm04MGJvYTdmMnA3QnhzbUt3TEFBQVhwNU45Rm9uSnhuTEZXMmc2WEt2Z29kSkFfcHJlZlZrdWNuVkxfeHd1UQ?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Kompas.com"
+    "KapanLagi.com"
    ],
    "hot": [],
    "sc": 30,
-   "ts": "2026-12-17T03:51:00Z"
-  },
-  {
-   "k": "news",
-   "u": "Beautynesia",
-   "name": "Beautynesia",
-   "av": "",
-   "followers": 0,
-   "cap": "4 Zodiak yang Diprediksi Paling Berjaya di Tahun 2027",
-   "snip": "4 Zodiak yang Diprediksi Paling Berjaya di Tahun 2027 Beautynesia Membaca 2027: Antara Prediksi, Intuisi, dan Kenyataan Halaman 1 Kompasiana.com 4 Zodiak Ini Diprediksi Raih Masa Paling Membahagiakan Mulai 2027, Ada Taurus dan Scorpio Ponti",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHdfbHZzN01hX0pYVmlhUko5YzZDTEQxTWZEUWh1enExRkN5NXU2UGd0NW14aHVVN3BfLUZaeWpfWlhSR2xKRjIxZXQ0LUNRMkJrV1U4NW9fUlFVUnMyRFhGOU9RMFY1ZHc4Rjk5MFlYY1R3azNGZkZ0LVFJTjdvcGpERmcteTFoVGF6VndFQUVITmdsMXF2ZnFkeFFqY2Q1bGRVS3hR0gGrAUFVX3lxTE4yT200SUt2LWNFQUw4SkxGUEhZVEw2MEpmby1KcUQ2dFdfeGJfdTZuTjhEcnU5X0Mydk50NzE2VnhkWExMdVlGc1BQdzIzY0VqVWt3RDk4UkVXcWxib3lKZHdYSTlzUmpuTHJ3bzZHMUZfNU1xUGY2Zk5mX3dOVU0td081eXZqQlV0Yy1WY0Q2NFR0YkJvTlVMREdvOXo0RGV3WkVMcHJsWEtlYw?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Beautynesia"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-16T06:30:08Z"
+   "ts": "2026-12-17T06:54:11Z"
   },
   {
    "k": "news",
@@ -1568,12 +1690,12 @@
    "name": "Liputan6 Showbiz",
    "av": "",
    "followers": 0,
-   "cap": "Saksikan Sinetron Kisah Nyata Siang, Jumat 18 Desember Pukul 12.00 WIB di Indosiar",
-   "snip": "Saksikan sinetron Kisah Nyata Siang, Jumat 18 Desember pukul 12.00 WIB di Indosiar.",
+   "cap": "Saksikan Sinetron Kisah Nyata Siang, Jumat 18 Desember Pukul 13.30 WIB di Indosiar",
+   "snip": "Saksikan sinetron Kisah Nyata Siang, Jumat 18 Desember pukul 13.30 WIB di Indosiar.",
    "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8354423/saksikan-sinetron-kisah-nyata-siang-jumat-18-desember-pukul-1200-wib-di-indosiar",
+   "url": "https://www.liputan6.com/showbiz/read/8354429/saksikan-sinetron-kisah-nyata-siang-jumat-18-desember-pukul-1330-wib-di-indosiar",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1582,51 +1704,7 @@
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-15T11:51:38Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Jihan Fahira Gak Update Trend Fashion, Pilih Jahit Baju Sendiri Rp 250 Ribuan",
-   "snip": "Jihan Fahira Gak Update Trend Fashion, Pilih Jahit Baju Sendiri Rp 250 Ribuan detikHOT Jihan Fahira Tetap Antar Anak Sekolah di Tengah Kesibukan sebagai Anggota DPD Liputan6.com Jihan Fahira Masih Sering Ditawari Main Sinetron, Primus Yusti",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYUcxb1JnVnZIcHN1bzhrNjlQa09sRzFVWnJEd3lQdjJScWlMTTZpRGpPaEl3MmRFbVZGX3RYQ2FETm93TTBjcGdjYjB0RHUxLXRlNlgyUXFQWG82bGtuVXJ5R2Q2MFFjZkxlRmVBRjFOcEJ1bnRGVnh0VzNPYnQ0TlA5VE5XLV9Kcml6bHZJQktTR3FTd2Y5eFQwZUR6RDltVnNYSDFGMVd6RWVXMjNYTGJidFnSAboBQVVfeXFMTnZCTjhCX0R6MFlacmVmS2g4LUoyNUk3a21uVFBjMEpPT0lZUGt6RUk1dzVDY1JJTV9UOFVXNEF6bnJpMW1WN3JuQndJM3hURmlKZm1LSlFwdER0eklEUVQwVlJxc2kybmVrNE03Yk1BeFBVRUtqaXkyaUZuMXlmUVQ2ODJId2l3ZmhlWElsV0xTTngtX05uRk5fTWRQTFBMZWFEZnVMdnN5c1RBWWpTcFp4RjZHb2hacXpn?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-15T09:08:41Z"
-  },
-  {
-   "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Ramalan Asmara Tahun 2027, Shio Kambing Cocok dengan Siapa?",
-   "snip": "Ramalan Asmara Tahun 2027, Shio Kambing Cocok dengan Siapa? Kompas.com 5 Shio Paling Beruntung pada 2027, Karier dan Kehidupan Cinta Membaik Kompas.com Tahun Kambing Api 2027, Lima Shio Ini Diprediksi Mengalami Kemajuan Karier Pontianak Pos",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1Zqbl8tZlJqbnhBSU56WUhjbmxrMGV5d3hnNjBxRDZ6YXYtTEVFN3pVVHBvOTh4bDJyOGZaMkMtMDMyTHhFSGVVQ00wbUQ5Q0gxNUdIOWZkSnpZaHZmci1hWlVfWnR4TVVRbHBGcjlqaWVfWWY1bzhTbUczSW5QdjVmcXZESXg3YTZScHZJb05lUUdjc3BGMXZWdHpRc3Z3cjhxX1FuYXgwTkN5WFdMOElQTQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-14T09:05:00Z"
+   "ts": "2026-12-15T11:47:46Z"
   },
   {
    "k": "news",
@@ -1652,34 +1730,12 @@
   },
   {
    "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Ramalan 12 Shio Minggu Ini 14-20 Desember 2026, Ada Peluang dan Perubahan",
-   "snip": "Ramalan 12 Shio Minggu Ini 14-20 Desember 2026, Ada Peluang dan Perubahan Kompas.com 4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026 Kompas.com Cek Ramalan Shio 18 Desember 2026, Simak Peruntunganmu! detikcom Hari Keseimbanga",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORE90MHJSN2JsUUZDWmMySEpqLTV4VUFXVmRSQjRycE5TTzlOMmZVNnBlLUF0ZW05ZFhXY1czMGxQc2s4YWc2Rmw3X2NOUGRGNFpSYlRwdnhJenU5VjZXY3BFeUx3cmpGQWNvT3BBVk1FVFEwRzZzdVpOTzcwQXBhSnkzR3RtVlZfZjFObWVmR3NMZEllbmQycVlhTnFXNmMzam9ZQnhTei1OaXllYjM4bHdCd21nV0Q1cFp6VXllTnNabWxmeWdZUUZWd01JbUUwMkE?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-13T04:01:00Z"
-  },
-  {
-   "k": "news",
    "u": "iNews.ID",
    "name": "iNews.ID",
    "av": "",
    "followers": 0,
    "cap": "Profil Cynthia Simamora Istri Sah Muhammad Fardhana, Bukan Orang Sembarangan!",
-   "snip": "Profil Cynthia Simamora Istri Sah Muhammad Fardhana, Bukan Orang Sembarangan! iNews.ID Mantan Tunangan Ayu Ting Ting Resmi Menikah, Unggahan Romantisnya Jadi Sorotan SINDOnews Lifestyle Sosok Cynthia Paramitha Simamora, Usia dan Anak Siapa ",
+   "snip": "Profil Cynthia Simamora Istri Sah Muhammad Fardhana, Bukan Orang Sembarangan! iNews.ID Ramai Ayu Ting Ting Skakmat Netizen yang Singgung Ayah Ojak soal Mahar, Buntut Pernikahan Muhammad Fardhana - disway.id Disway Sosok Cynthia Paramitha Si",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1693,6 +1749,28 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-12-13T01:24:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Beautynesia",
+   "name": "Beautynesia",
+   "av": "",
+   "followers": 0,
+   "cap": "4 Shio yang Diprediksi Paling Beruntung di Tahun Kambing Api 2027",
+   "snip": "4 Shio yang Diprediksi Paling Beruntung di Tahun Kambing Api 2027 Beautynesia 5 Shio Paling Beruntung pada 2027, Karier dan Kehidupan Cinta Membaik Kompas.com 5 Shio Diprediksi Lepas dari Kesulitan Keuangan dan Pekerjaan di Tahun Kambing Ap",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPam1KcmZzUkptS0pRSFp4SloyZDE5LW52VW1UUUpxN2hpaTRLQVI0NE0yWV9La2xDdlJnSWMyQllJRHRiZEg5Q2ZEY0ZEVmZDN0pDaHBfRzVkRHVHSzhEMlkydlVrdHJTa2lqRllkLTg5Q3I4aFRBZERLME5WSDhNbkFId2Rzd3dSbkk0NTk0Z1hhaDZRWlV4TE5nUVZMZTBud3E2TUtUaDRYZ9IBrwFBVV95cUxNZy10SW1UTlpTLWxoMGpZSjU0RnR6WUhrZXpoN2lPZlhwVUE4eVk3d0xoRUJDdjNrSm0wVDJZc1pqT19fMzI4ZFVyRjNsLWpBa3YtcGp5Um1yMkx1TnBEbFA5VlV1WU1WSTNNZjVZMVo1ZnhoalJ0aGNzQU5vXzdYRS1ya3dqOTZ5TmRPN3U3dTBpWXhVc3NYNEJuU0o4dnJPbEcyeDVDLVZ6VWNLbjg0?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Beautynesia"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-12T08:30:47Z"
   }
  ]
 }
