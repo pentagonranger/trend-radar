@@ -1,8 +1,8 @@
 {
  "topics": [
   {
-   "t": "Pyramids Fc",
-   "q": "pyramids fc",
+   "t": "Rating Avengers Doomsday",
+   "q": "rating avengers doomsday",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
@@ -11,20 +11,20 @@
    ],
    "src": [
     "Google Trends",
-    "beIN SPORTS",
-    "Goal.com",
-    "Foot-Africa.com"
+    "Kompas.com",
+    "IDN Times",
+    "detikcom"
    ],
    "d": "2026-12-19",
-   "url": "https://www.beinsports.com/en-us/soccer/caf-champions-league/articles/live-pyramids-fc-vs-al-hilal-sc-on-bein-sports-2026-12-18",
-   "n": "Pyramids FC vs Al Hilal SC LIVE: Kickoff Time and Where to Watch the CAF Champions League on beIN SPORTS",
-   "vol": 200,
+   "url": "https://www.kompas.com/hype/read/2026/12/17/172923766/instalasi-avengers-doomsday-the-reign-of-doom-di-taman-literasi-blok-m",
+   "n": "Instalasi Avengers: Doomsday, The Reign of Doom di Taman Literasi Blok M",
+   "vol": 100,
    "vu": "pencarian"
   },
   {
-   "t": "Patrick Stewart",
-   "q": "patrick stewart",
-   "cat": "Film & Series",
+   "t": "Download Video",
+   "q": "download video",
+   "cat": "Musik",
    "reg": "ID",
    "ch": [
     "Google Trends",
@@ -32,13 +32,13 @@
    ],
    "src": [
     "Google Trends",
-    "Entertainment Weekly",
-    "Mashable",
-    "CNN"
+    "Android Authority",
+    "Telugu360",
+    "The Assam Tribune"
    ],
-   "d": "2026-12-18",
-   "url": "https://ew.com/patrick-stewart-last-day-doomsday-set-revealed-marvel-tribute-video-12381751",
-   "n": "Patrick Stewart’s last day on Avengers: Doomsday set revealed in Marvel’s tribute video to late actor",
+   "d": "2026-12-19",
+   "url": "https://www.androidauthority.com/spotify-music-video-downloads-3744723/",
+   "n": "Here's how Spotify music video downloads are going to work",
    "vol": 100,
    "vu": "pencarian"
   },
@@ -119,8 +119,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 68,
+   "sc": 58,
    "ts": "2026-12-18T16:26:50Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Justin Timberlake Mengaku Alami Pelecehan saat Balita",
+   "snip": "Justin Timberlake mengaku mendapatkan pelecehan saat dirinya masih anak-anak.",
+   "img": "https://akcdn.detik.net.id/visual/2019/10/02/aecb652f-71a7-461f-8e5b-ed2a565023f7_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261218200709-234-1440673/justin-timberlake-mengaku-alami-pelecehan-saat-balita",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-18T22:15:05Z"
   },
   {
    "k": "news",
@@ -141,7 +163,7 @@
     "Antara"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T16:33:04Z"
   },
   {
@@ -163,7 +185,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T16:00:23Z"
   },
   {
@@ -185,7 +207,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T14:50:39Z"
   },
   {
@@ -207,7 +229,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T14:46:16Z"
   },
   {
@@ -229,7 +251,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T14:14:27Z"
   },
   {
@@ -251,7 +273,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T14:00:21Z"
   },
   {
@@ -273,7 +295,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T13:58:07Z"
   },
   {
@@ -295,7 +317,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T13:45:43Z"
   },
   {
@@ -317,7 +339,7 @@
     "Hybrid.co.id"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T13:31:09Z"
   },
   {
@@ -339,7 +361,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T13:08:09Z"
   },
   {
@@ -361,7 +383,7 @@
     "detikHOT"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T13:02:06Z"
   },
   {
@@ -383,7 +405,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T13:00:20Z"
   },
   {
@@ -539,6 +561,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-18T11:00:03Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Model Momo Moriska Curi Hati Warga Lewat Konten Olahraga",
+   "snip": "Model Momo Moriska Curi Hati Warga Lewat Konten Olahraga detikHOT",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORWRlb0JGVThXT3U0b25XdW4wOVpoOEJCdWlWVnpLVHgydnJOOEdIN1hnMjNTV2t6eUlOdHVoOXg5TEFOMUIzQW80bDZTQ3h6SEd0bDhEVVBRclZFWHJTblM0a0NBMnRIZE9DeDVJWWhPZFlPZHJadmJkY2oxMEJuXzYzY293LVExUTA0NDhqd0llc1BvZVhtck530gGfAUFVX3lxTE9wWnJWVzZaenRLRWlGY181UDVyaHpoYVl6aGVqLXdHbVVYWEVHVkJhMWRRa3hWS3BrSkRicGtBaUxaRnpQZnhzVXNwaVIzRmZ1OUNuM3RlQ3NpLUFtc2RlSDBFelR1LWJNYXo2YTdYYXNIY3h6bllTNE9MUnk2dk51Ry1ZdVVOUDJLZUpiczh2T1k3MUpCQWhiRGlYMDNCWQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-18T10:07:28Z"
   },
   {
    "k": "news",
@@ -723,7 +767,7 @@
    "av": "",
    "followers": 0,
    "cap": "Hampir Nangis, Justin Timberlake Akui Dilecehkan di Daycare Saat Usia 3 Tahun",
-   "snip": "Hampir Nangis, Justin Timberlake Akui Dilecehkan di Daycare Saat Usia 3 Tahun Wolipop Justin Timberlake Ungkap Pernah Dilecehkan saat Masih Kecil IDN Times Justin Timberlake Ungkap Pernah Jadi Korban Pelecehan Seksual Saat Masih Belia Medco",
+   "snip": "Hampir Nangis, Justin Timberlake Akui Dilecehkan di Daycare Saat Usia 3 Tahun Wolipop Justin Timberlake Mengaku Alami Pelecehan saat Balita CNN Indonesia Justin Timberlake Ungkap Pernah Jadi Korban Pelecehan Seksual Saat Masih Belia Medcom.",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1026,28 +1070,6 @@
   },
   {
    "k": "news",
-   "u": "Popbela.com",
-   "name": "Popbela.com",
-   "av": "",
-   "followers": 0,
-   "cap": "7 Bedak Padat Terbaik 2026, Makeup Flawless Tahan Lama",
-   "snip": "7 Bedak Padat Terbaik 2026, Makeup Flawless Tahan Lama Popbela.com Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObklnTjl5WjNLS1Rnb1FGbkxwUmx5ZFNTR1h4QktrdEE4WnR1M0hPV1BlMXV6UFJYdGs2OFpvMUhlZ0ZyaUpobkxMWElDYkl1S3Jtb3d2SkkySzlGeGpPY1ItcmNTNENZenZ1RFNLT2NObFQzZHRDbkV3V0lOTTdBYl9Zc0pCdzVxalBlcGRB0gGTAUFVX3lxTE1JUk0zd3lYRTctWjV6SmJ4anRHQjBhVGxMSUtFanZRc0kwNi04emp5dXd1Uk9SMzhUemF3a1ZPSHZZU0RDU1ZXb0FuYWVpT2NMT3RmdnE3ZF9WdnJUZEFJbjl5UF9Ra3dpUmNtSkV5VENXbG81SnRZeHJhWEZkcG1Wd0RvUEZzSkRxQ2ZFWDFzUTZiMA?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Popbela.com"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T04:25:00Z"
-  },
-  {
-   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -1136,28 +1158,6 @@
   },
   {
    "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026",
-   "snip": "4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026 Kompas.com Cek Ramalan Shio 18 Desember 2026, Simak Peruntunganmu! detikcom Hari Keseimbangan Kelinci Api, 4 Shio Ini Diprediksi Lebih Bahagia dan Tenang Pontianak Post Ramalan ",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMzd5ZW51M2xyOWxPTTNzaW5kcmdoT29rSWo5STRpdEEwTjg5c3BlRkdkT2RBZFB6RTZTdW1FSkJtdVVqaXpyYTFSSnFlLUxFYTJjTE51MFBkX2VnR3pfMVdBTk8zNkhuVWlFdWdhR1VveE4wZ3JGclVzZTh4d1JzRGJsbGJPS1U4NG1xLXRIdTV3OEdFYmZkbk42ZEdpNGhPTzZkTlNua050c3RzWUR5UC0xT2pJWURERWZLVUlyNWpnb21T?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T03:30:00Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -1177,6 +1177,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-18T03:20:10Z"
+  },
+  {
+   "k": "news",
+   "u": "MerahPutih",
+   "name": "MerahPutih",
+   "av": "",
+   "followers": 0,
+   "cap": "Ramalan Shio 19 Desember 2026 dan Keberuntungan 2027",
+   "snip": "Ramalan Shio 19 Desember 2026 dan Keberuntungan 2027 MerahPutih 4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026 Kompas.com Cek Ramalan Shio 18 Desember 2026, Simak Peruntunganmu! detikcom Hari Keseimbangan Kelinci Api, 4 Shio",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84VU5td05mOUx4QnRBem50Z1V5RFYyd05MOUpEMkZTbGNLaDM3aWRsUEZpdWxBYzB5eXJmVU9VU0lHdmgzdkRBN3VSclZZd3ZJWjZSMF9jQWlVQkF3LWVtSi1NOXI0X1l3OFhLUVlaY00xaWlk0gFzQVVfeXFMT2lhNldWaFJHLXlpQWt3aTZDdUl0ek94YS13dXFJU29DY0xETWdiVTBiSEEtU1AwNWRkaTVZS2RTRlo5VXNPekhsWllvQ1FMVUg1TThrVjFrdi1XYVFPZDdQMklMVlpDRDcwSzVveFowdXRCMA?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "MerahPutih"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-18T03:06:31Z"
   },
   {
    "k": "news",
@@ -1229,7 +1251,7 @@
    "av": "",
    "followers": 0,
    "cap": "Kisah Haru Wanita 22 Tahun Nikahi Diri Sendiri Sebelum Meninggal",
-   "snip": "Kisah Haru Wanita 22 Tahun Nikahi Diri Sendiri Sebelum Meninggal Wolipop Wanita Taiwan berusia 22 tahun itu mengatur sendiri pernikahan dan pemakamannya saat ia masih hidup. Vietnam.vn Mengidap Kanker Langka, Perempuan 22 Tahun di Tiongkok ",
+   "snip": "Kisah Haru Wanita 22 Tahun Nikahi Diri Sendiri Sebelum Meninggal Wolipop Mengidap Kanker Langka, Perempuan 22 Tahun di Tiongkok Gelar Pernikahan dan Pemakaman Sendiri Media Indonesia Kisah Haru Gadis 22 Tahun Menikahi Diri Sendiri sebelum W",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1351,7 +1373,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-17T22:00:40Z"
   },
   {
@@ -1360,12 +1382,12 @@
    "name": "UNTIRTA | Universitas Sultan Ageng Tirtayasa",
    "av": "",
    "followers": 0,
-   "cap": "Perbedaan Sistem Pengacakan dan Algoritma Prediktif dalam Kasino Digital dari Sudut Pandang Literasi Teknologi",
-   "snip": "Perbedaan Sistem Pengacakan dan Algoritma Prediktif dalam Kasino Digital dari Sudut Pandang Literasi Teknologi UNTIRTA | Universitas Sultan Ageng Tirtayasa",
+   "cap": "Gates of Olympus 1000: Menelusuri Fenomena Petir antara Kepercayaan Mitologis dan Penjelasan Ilmu Fisika",
+   "snip": "Gates of Olympus 1000: Menelusuri Fenomena Petir antara Kepercayaan Mitologis dan Penjelasan Ilmu Fisika UNTIRTA | Universitas Sultan Ageng Tirtayasa",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSmctU2RQNFhWRVN1UnpVOGxlYTF2bFhkWFpzOU1nS3BWdTFGRHFodVQ2R18zTERLMGdUNi1JMGtvQmhXdjhLbGswZkFRdDZYVU9XUVRDQnA0all4YkJOTXRBSFBtcTVESjExVTFIeWFfUkNOWTdHWTJZaWJBQmNnUGRxeVJoMmh4VThVMnZQSnp1ZWVYQm9WdHVfY1Y0LVNTTWdPcXFZN2wwc1FTNHhma2xMeDJUOF9zTjdMdkM2ek04MlotOVVvZ2hpU0lDYTdSd2tkclVRUWRONzRVcW5MOUk4eF9LTGc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZHl3R0gwb2xmN21RR2RaX3NLWGlkaFlfMEhDSnFKMnVQVWY4VXRvT3dnS1VTQS1xY0FwVGowMXFTNklReTlPZGpFaG5xN3REcXBSQ1VfMEQyTmkwNGdhbFpWMHpCZHhiQnNoUFlfNFdVeXNiRlRfRUVRRmhnLWg5eXA5eTZ4c3FJRGJxZmJESVdheWxEVlpxZTlDWlRoSUhOYVBuZUJ6bVBVWHRxRXRZUmdFWU9MTlptcVRZZUdBU05ZNmEwTGpjV1lZNkpMVFdnVHpRekVfZDNMUENUYTRLTGVPYlJhZw?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1373,8 +1395,8 @@
     "UNTIRTA | Universitas Sultan Ageng Tirtayasa"
    ],
    "hot": [],
-   "sc": 40,
-   "ts": "2026-12-17T18:53:58Z"
+   "sc": 30,
+   "ts": "2026-12-17T18:57:58Z"
   },
   {
    "k": "news",
@@ -1383,7 +1405,7 @@
    "av": "",
    "followers": 0,
    "cap": "Mengenal Stark Solutions di Marvel, Perusahaan Tony Stark yang Jarang Dibahas",
-   "snip": "Mengenal Stark Solutions di Marvel, Perusahaan Tony Stark yang Jarang Dibahas UpStation Media",
+   "snip": "Mengenal Stark Solutions di Marvel, Perusahaan Tony Stark yang Jarang Dibahas UpStation Media Mengenal Stark Solutions, Perusahaan Konsultan Teknologi Milik Tony Stark Media Indonesia Siapa Itu Stark Solutions di Marvel? Perusahaan Milik To",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1405,7 +1427,7 @@
    "av": "",
    "followers": 0,
    "cap": "Daftar Lagu yang Jadi OST Avengers: Doomsday, AC/DC hingga Sienna Spiro",
-   "snip": "Daftar Lagu yang Jadi OST Avengers: Doomsday, AC/DC hingga Sienna Spiro IDN Times Pengalaman Penonton Nonton Avengers: Doomsday Jam 6 Pagi Kompas.com Robert Downey Jr. Jadi Doctor Doom, Tanda MCU Mulai Putus Asa? IDN Times \"Avengers: Doomsd",
+   "snip": "Daftar Lagu yang Jadi OST Avengers: Doomsday, AC/DC hingga Sienna Spiro IDN Times Adiwira Menguasai Layar Bioskop KONTAN Pengalaman Penonton Nonton Avengers: Doomsday Jam 6 Pagi Kompas.com Robert Downey Jr. Jadi Doctor Doom, Tanda MCU Mulai",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1463,6 +1485,28 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-17T15:04:09Z"
+  },
+  {
+   "k": "news",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
+   "av": "",
+   "followers": 0,
+   "cap": "Kris Dayanti Kenang Nur Afni Octaviai: Pribadi yang Baik dan Lembut",
+   "snip": "Kris Dayanti Kenang Nur Afni Octaviai: Pribadi yang Baik dan Lembut Kompas.com Kronologi Nur Afni Octavia Meninggal dan Rencana Natal yang Pupus detikHOT Profil Penyanyi Legendaris Nur Afni Octavia yang Meninggal 15 Desember CNBC Indonesia ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWlNHZDZ5c3d4SS1USmV0TzNBdDFVRldrSDd6WWJGaXJEakhZQ01wV3JzOTdxMU11MXF4UTA3UTR1VjhDV0YwRmluUC1rUGw2dWRncVdSU2VnSFh5enlseWlZSVNLVGpTZjlQUUpuUV9DMGJWdlJWZTV2X3hIZ2hudkpGcFFYWDlzWlhOc0YzUmZvR25weVpfcUtGY2ZLcUFMVzN5b2dwYWZQM2U1QlhWazVxX2xaQ1hoRXhvQg?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Kompas.com"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-17T14:37:00Z"
   },
   {
    "k": "news",
@@ -1576,28 +1620,6 @@
   },
   {
    "k": "news",
-   "u": "Wolipop",
-   "name": "Wolipop",
-   "av": "",
-   "followers": 0,
-   "cap": "Justin Timberlake Ngaku Menyesal Punya Anak, Netizen Desak Jessica Biel Cerai",
-   "snip": "Justin Timberlake Ngaku Menyesal Punya Anak, Netizen Desak Jessica Biel Cerai Wolipop Justin Timberlake Akui Sempat Menyesal Memiliki Anak cwibc.co.id Justin Timberlake Akui Sempat Kewalahan selama Lima Tahun setelah Jadi Ayah Media Indones",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZURtNklJR1VsTF9fNlN5aGpjbk92d2JILUpjOE8yeFg3ZWlmQjNDb2hLWkk4bWVaVTR1ckg1OVc2dkVVY1lVaDlPN3VRUXZOc0p2RVpWeGpLTWg3M1ZZRGpLVlM3ai1YWDVKTzZuZDhIX3VYWWllalU5MU5zYmtaV202bEFXT3ZlenBQbkFkZm5SOTlyWHpZZ3dNN3BRZHRUcElYSDF4Y1NQbVB3c2NXV0g5LVlPTThBTjhkT2VZaXVZUzJBOHRKNFk1a9IB0AFBVV95cUxNdG15RWV2Vm9ZUU5mWUdmenA0Q3lXNlpkRFZEeXRCQi0wS1F0d3V3eEpQSjM4WGpLbEoxalUzZGZwRkhZU0sydTR6NWJwRXNia0NxQklVSGJTOF9xM05peFYwa0tRRUwwekdHdEthX05YX3VhZHZ2R1ZzNEVaZ0hjMk9EM0N5YUNGR2JHOVN4ZTBZWGRpWFhRWmJEUFoyQ3oyc3pXejZLQkY0SmhiMXZqNGFndzU0V0Eya09PSExtTkN2aWFrNE8xRHhHUlFrdjBn?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Wolipop"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-17T09:08:49Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -1620,47 +1642,25 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
+   "u": "Goal.com",
+   "name": "Goal.com",
    "av": "",
    "followers": 0,
-   "cap": "Tak Diterima di Acara Natal Kerajaan, Harry-Meghan Liburan ke AS",
-   "snip": "Harry dan Meghan Markle disebut akan menghabiskan momen liburan Natal dan Tahun Baru di California, Amerika Serikat, meski saat ini sudah kembali ke Inggris.",
-   "img": "https://akcdn.detik.net.id/visual/2026/09/02/pangeran-harry-dan-meghan-markle-1788332004933_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261214205153-234-1438830/tak-diterima-di-acara-natal-kerajaan-harry-meghan-liburan-ke-as",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-17T07:00:14Z"
-  },
-  {
-   "k": "news",
-   "u": "KapanLagi.com",
-   "name": "KapanLagi.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Henry Siahaan Ungkap Kronologi Meninggalnya Nur Afni Octavia, Sempat Jalani Operasi Bypass",
-   "snip": "Henry Siahaan Ungkap Kronologi Meninggalnya Nur Afni Octavia, Sempat Jalani Operasi Bypass KapanLagi.com Kris Dayanti Kenang Nur Afni Octaviai: Pribadi yang Baik dan Lembut Kompas.com Kronologi Nur Afni Octavia Meninggal dan Rencana Natal y",
+   "cap": "Kecintaan Timothee Chalamet pada sepak bola: Kisah di balik obsesi bintang Dune",
+   "snip": "Kecintaan Timothee Chalamet pada sepak bola: Kisah di balik obsesi bintang Dune Goal.com Doomsday Raup Rp1,84 Triliun di Hari Pertama dari 28 Negara CNN Indonesia Tayang Bersamaan, Dune: Part Three Lebih Dipuji, Avengers: Doomsday Justru Tu",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYW85ZlpEbTlJY3RaZHdEN05aMlh4cUVnR3NVaU5VSHRHNGY4RTBJRDl4RXRCRjhPSnZQQkZHTlY5UEthUnhUUzMyZ0ZFbHRDdVd3Mzlka2FmS2p1SjlBYUxkbUc3QVp6b0ZnbkNpYVZwc0w0c3M3clZ4WjdxYmtfNVI4emI2ek1lWmdpNzk3ZXBVNGM4RGxzODVnYVhqSkZ5SXdPZi1CRElNQUdmOEYzWWVaTHpDQ1NkOUNtekJ3eEFEWkVGZGZWWE1NNWlfTzQ2N1J2RHBuSTFxVEtiYmlLT9IB5gFBVV95cUxOeE9iZWNsYm0zY1dnQXFDR2FVekYxNDVzazBMZF9CMzFkTWh4U1RFNUJacDJCY0JUdnA4UEpuZHVLWUl0MkRfVjJWdXNVZHNjckVqMTBMM1lWUFplV0Ribk1TMmtBQlFaTlpJYkFKNkViT0JaU0tiU05Gc1VaS0h3RVh5UzdqT0lQcXlKQ1NtVDZVWUdQTEtjQ1V2RGdtb0EtZHVTUE9ndm04MGJvYTdmMnA3QnhzbUt3TEFBQVhwNU45Rm9uSnhuTEZXMmc2WEt2Z29kSkFfcHJlZlZrdWNuVkxfeHd1UQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFhpaGpNVV83aHNBam1UN1NxWGc0MzdTZkRNdnIxTnh6M3JOV1Z4X0RkMm5qLTNqXzlSMlBOMVA3MEo0TnRaWFRJUEdkdEhEcl9iTlNwNHFRdVRYS0xJWF9PZmtzd1FyRWd5R0pidFhNd1JSdU1YdlR0ZzlrajFxbTVKOHdadGJHLTNoZ2p5bkpjNFJnZ09qekhoRDFyUGx0LTVvY2Q1Ujc1eGFWOHE3NEt0M2g0Z3g0QzlJdXZzcVg3WDhyaHFOYzlOdw?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "KapanLagi.com"
+    "Goal.com"
    ],
    "hot": [],
    "sc": 30,
-   "ts": "2026-12-17T06:54:11Z"
+   "ts": "2026-12-17T07:00:00Z"
   },
   {
    "k": "news",
@@ -1735,7 +1735,7 @@
    "av": "",
    "followers": 0,
    "cap": "Profil Cynthia Simamora Istri Sah Muhammad Fardhana, Bukan Orang Sembarangan!",
-   "snip": "Profil Cynthia Simamora Istri Sah Muhammad Fardhana, Bukan Orang Sembarangan! iNews.ID Ramai Ayu Ting Ting Skakmat Netizen yang Singgung Ayah Ojak soal Mahar, Buntut Pernikahan Muhammad Fardhana - disway.id Disway Sosok Cynthia Paramitha Si",
+   "snip": "Profil Cynthia Simamora Istri Sah Muhammad Fardhana, Bukan Orang Sembarangan! iNews.ID Profil Cynthia Simamora, CEO Lulusan Belanda yang Dinikahi Mantan Ayu Ting Ting, Sepak Terjangnya Disorot Grid.ID Menikah! Ini Profil Biodata Cynthia Sim",
    "img": "",
    "vid": false,
    "vt": "NEWS",
