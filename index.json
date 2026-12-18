@@ -1,8 +1,8 @@
 {
  "topics": [
   {
-   "t": "Braga Vs Egnatia",
-   "q": "braga vs egnatia",
+   "t": "Greta Gerwig",
+   "q": "greta gerwig",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
@@ -11,31 +11,15 @@
    ],
    "src": [
     "Google Trends",
-    "Goal.com",
-    "Cyrustimes.com",
-    "gadget.qoo10.co.id"
+    "Tempo.co English",
+    "The Guardian",
+    "Reuters Connect"
    ],
    "d": "2026-12-18",
-   "url": "https://www.goal.com/id/berita/saksikan-braga-vs-egnatia-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-live-streaming/blt752de99c7f865619",
-   "n": "Saksikan Braga vs Egnatia hari ini: Siapa yang menyiarkan pertandingan di TV dan live streaming?",
-   "vol": 100,
+   "url": "https://en.tempo.co/read/2125875/why-greta-gerwig-cast-meryl-streep-as-aslan-in-new-narnia-film",
+   "n": "Why Greta Gerwig Cast Meryl Streep as Aslan in New 'Narnia' Film",
+   "vol": 200,
    "vu": "pencarian"
-  },
-  {
-   "t": "Greta Gerwig Bela Meryl Streep Isi Suara Aslan di Narnia",
-   "q": "Greta Gerwig Bela Meryl Streep Isi Suara Aslan di Narnia",
-   "cat": "Selebriti",
-   "reg": "ID",
-   "ch": [
-    "Portal Berita"
-   ],
-   "src": [
-    "CNN Indonesia",
-    "Liputan6 Showbiz"
-   ],
-   "d": "2026-12-17",
-   "url": "https://www.cnnindonesia.com/hiburan/20261217200239-220-1440198/greta-gerwig-bela-meryl-streep-isi-suara-aslan-di-narnia",
-   "n": ""
   },
   {
    "t": "Nia Daniaty Kenang Kedekatan dengan Nur Afni Octavia, Bersahabat Sejak Masih Gadis",
@@ -90,9 +74,35 @@
     "CNN Indonesia",
     "Liputan6 Showbiz"
    ],
-   "hot": [],
-   "sc": 58,
+   "hot": [
+    "Greta Gerwig"
+   ],
+   "sc": 83,
    "ts": "2026-12-17T13:08:04Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Film Narnia Greta Gerwig Tayang 10 Februari 2027 di Indonesia",
+   "snip": "Narnia: The Magician's Nephew akan tayang di bioskop Indonesia 10 Februari 2027 sebelum rilis di layanan streaming pada 2 April 2027.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/17/film-narnia-the-magicians-nephew-2027-1797479965929_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261217105800-220-1439937/narnia-the-magicians-nephew-tayang-10-februari-2027-di-bioskop",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [
+    "Greta Gerwig"
+   ],
+   "sc": 65,
+   "ts": "2026-12-17T08:00:04Z"
   },
   {
    "k": "news",
@@ -142,25 +152,91 @@
   },
   {
    "k": "news",
-   "u": "Antara",
-   "name": "Antara",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Taman Budaya Sumbar gelar Festival Sastra Marah Roesli",
-   "snip": "ANTARA - Dinas Kebudayaan Sumatera Barat melalui Unit Pelaksana Teknis Daerah (UPTD) Taman Budaya Sumatera Barat ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/AB_TAMAN-BUDAYA-SUMBAR-GELAR-FESTIVAL-SASTRA-MARAH-ROESLI.jpg",
+   "cap": "Sebastian Stan Goda Robert Pattinson Susul ke Jagat Marvel",
+   "snip": "Sebastian Stan guyon Robert Pattinson cocok untuk mulai gabung MCU setelah Batman, Dune, dan James Bond.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/17/sebastian-stan-dan-robert-pattinson-1797474594712_169.jpeg?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.antaranews.com/video/5926541/taman-budaya-sumbar-gelar-festival-sastra-marah-roesli",
+   "url": "https://www.cnnindonesia.com/hiburan/20261217090018-220-1439877/sebastian-stan-guyon-robert-pattinson-cocok-gabung-mcu",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Antara"
+    "CNN Indonesia"
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2026-12-17T20:22:29Z"
+   "ts": "2026-12-17T23:20:06Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Rating Avengers: Doomsday Nyungsep, Terkecil Sepanjang Sejarah Film MCU",
+   "snip": "Rating Avengers: Doomsday Nyungsep, Terkecil Sepanjang Sejarah Film MCU detikcom MR.D.I.Y. Buka Akses Merchandise Resmi Avengers: Doomsday di Indonesia Kompas.com 15 Serial Marvel yang Perlu Ditonton Sebelum Avengers: Doomsday CNBC Indonesi",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUUzd3ZmeWJkYlp1Rk1FdFZKVDRiNnpWcXY0MXkwclZ0Y3ZVOTF1azlfbGZZc0YxOXZxNjk0VlNnN1pvQTJCV1dQVURxX1BySXVSX0hyWWZiY2I5a2FWbGdBMWNlOFBFOXJsMmdSdTFsYmg1aldlMHVaQ191ZVFUSlRGRnFtRy1GcTl0YzRJZFVLLVdxSUljY3lYNWR2emM4RDR6bTZzYmI2dTFVbkdmN9IBtgFBVV95cUxQWnhIM3JtbVhlbnpHNDI1VnFVUWlseDVCclQtN3UzWEV1c1BZT1Y0U2x4OWtaekFvd0hiZjhmTjQ0TmR3dmRxSFIzMG1pYmM5Ulh5TDZiaUIwZ3FBaWtfOFFKV3ZaRzVpdngydmRVdW1SMW0zRk5zU04yeVlscFRrUDUtMG5WQTE2WGF2WTZ5dnNFWWZCbjZZQ1Q3NTRzellyTXNDRXhhS2JWSnZvQnhFSjM1dGsyUQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-17T22:20:08Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Ruben Onsu 8 Bulan Gak Ketemu Anak, Jonathan Frizzy-Ririn Dwi Arianti Tunangan?",
+   "snip": "Ruben Onsu 8 Bulan Gak Ketemu Anak, Jonathan Frizzy-Ririn Dwi Arianti Tunangan? detikHOT Hampir 8 Bulan Tak Bertemu Anak, Ruben Onsu Pantau Anak Lewat Sekolah Grid.ID Saksi Ahli Ruben Onsu Tegaskan Perceraian Tak Boleh Putus Ikatan Anak dan",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXJUblFEV2t3QXFXTmNQQm5yR29VeldfYzRtUzRkMlVxNHprUnpkX1ROWUJlZzJnWEoxWnduTldzajB3S0NPZEx2WHF5elhGa0FBVFJOYzEzZEd6R0NudkxiYXR0azZrRHlnVEd4MGxUMHZCNnRucjVpSmJUUDJ0TjBkWDZEaEM3dGVNblZrYVVTZkF3S3owV1JWZnhLMnFfRmQ2d3NLU0RWQWJ2U2VVcm94N00wUdIBuwFBVV95cUxOcTdLd2ZINER3Zk9EM3gwbkNtLS1fTU8wNjJTQ1Y4Z1BZcEpnb2E5N2RYVUJUd3BOZGRzb1Juek9UUEp1VjFHV3hQcl80TVVjT1VhQVVvR05UY1RMVnN3UzNTR1VudHpYRzNDREV2RGhZYjVEX2c2NDA1M1ZDc2NxM2hHTHBFTW4ybW1nTjhaUkdONm5ZdEZVWi1FQ1p2T2w2b0xMdUZfZE1XMHJFUmZlbUVIcFZ5SlhTWk5n?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-17T22:14:29Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Denis Villeneuve: Tugas Saya Hanyalah Bikin Film James Bond yang Hebat",
+   "snip": "Meski kini bertugas untuk menggarap film era baru James Bond, sutradara trilogi Dune ini justru merasa tidak terbebani.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/10/premiere-dune-3-1796882719401_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261214203532-220-1438825/denis-villeneuve-tugas-saya-hanyalah-bikin-film-james-bond-yang-hebat",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-17T22:00:40Z"
   },
   {
    "k": "news",
@@ -203,7 +279,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-17T16:00:23Z"
   },
   {
@@ -225,7 +301,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-17T15:50:47Z"
   },
   {
@@ -235,7 +311,7 @@
    "av": "",
    "followers": 0,
    "cap": "Eks Mertua Bereaksi Usai Adly Fairuz Ditahan, Anisa Bahar Cerai",
-   "snip": "Eks Mertua Bereaksi Usai Adly Fairuz Ditahan, Anisa Bahar Cerai detikHOT Anisa Bahar dan Firmansyah Salambela Diduga Cerai? Ini Faktanya! iNews.ID Pisah Rumah dari Suami, Anisa Bahar: Konsumsi Alkohol dan Kekerasan BeritaSatu.com Anisa Baha",
+   "snip": "Eks Mertua Bereaksi Usai Adly Fairuz Ditahan, Anisa Bahar Cerai detikHOT Anisa Bahar Ngaku Cerai dari Suami Berondong detikHOT Anisa Bahar dan Firmansyah Salambela Diduga Cerai? Ini Faktanya! iNews.ID Pisah Rumah dari Suami, Anisa Bahar: Ko",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -247,7 +323,7 @@
     "detikHOT"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-17T15:04:09Z"
   },
   {
@@ -538,28 +614,6 @@
   },
   {
    "k": "news",
-   "u": "Liputan6",
-   "name": "Liputan6",
-   "av": "",
-   "followers": 0,
-   "cap": "Pramono Mengaku ARMY Gadungan, Siap Nonton Konser BTS",
-   "snip": "ARMY merupakan sebutan untuk para penggemar (fandom) dari BTS.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/3EeGUGdjtXjnyx-gD4b2oLFUWHc=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9410281/original/072607200_1796136898-296779.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/news/read/8356028/pramono-mengaku-army-gadungan-siap-nonton-konser-bts",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-17T09:32:42Z"
-  },
-  {
-   "k": "news",
    "u": "detikcom",
    "name": "detikcom",
    "av": "",
@@ -587,7 +641,7 @@
    "av": "",
    "followers": 0,
    "cap": "Justin Timberlake Ngaku Menyesal Punya Anak, Netizen Desak Jessica Biel Cerai",
-   "snip": "Justin Timberlake Ngaku Menyesal Punya Anak, Netizen Desak Jessica Biel Cerai Wolipop Lihat judul & perspektif lainnya di Google Berita",
+   "snip": "Justin Timberlake Ngaku Menyesal Punya Anak, Netizen Desak Jessica Biel Cerai Wolipop Justin Timberlake Akui Sempat Menyesal Memiliki Anak cwibc.co.id Justin Timberlake Akui Sempat Kewalahan selama Lima Tahun setelah Jadi Ayah Media Indones",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -667,28 +721,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-17T08:49:51Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Film Narnia Greta Gerwig Tayang 10 Februari 2027 di Indonesia",
-   "snip": "Narnia: The Magician's Nephew akan tayang di bioskop Indonesia 10 Februari 2027 sebelum rilis di layanan streaming pada 2 April 2027.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/17/film-narnia-the-magicians-nephew-2027-1797479965929_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261217105800-220-1439937/narnia-the-magicians-nephew-tayang-10-februari-2027-di-bioskop",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-17T08:00:04Z"
   },
   {
    "k": "news",
@@ -807,7 +839,7 @@
    "av": "",
    "followers": 0,
    "cap": "Sutradara Bongkar Alasan Utama Pilih Robert Pattinson Jadi James Bond",
-   "snip": "Sutradara Bongkar Alasan Utama Pilih Robert Pattinson Jadi James Bond detikcom Dune (Part Three): Akhir Kisah Sang Raja detikcom Daftar Bioskop IMAX di Indonesia Lengkap, Cocok untuk Nonton Dune: Part Three Popbela.com Dunesday: Mothering y",
+   "snip": "Sutradara Bongkar Alasan Utama Pilih Robert Pattinson Jadi James Bond detikcom Denis Villeneuve: Tugas Saya Hanyalah Bikin Film James Bond yang Hebat CNN Indonesia Dune (Part Three): Akhir Kisah Sang Raja detikcom Daftar Bioskop IMAX di Ind",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1022,28 +1054,6 @@
   },
   {
    "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Jonathan Frizzy dan Ririn Dwi Arianti Pakai Couple Ring, Udah Tunangan?",
-   "snip": "Jonathan Frizzy dan Ririn Dwi Arianti Pakai Couple Ring, Udah Tunangan? detikHOT Jonathan Frizzy Spill Kebiasaan Ririn Dwi Ariyanti yang Membuatnya Jatuh Hati, Ijonk: Nular ke Aku TribunStyle.com Jonathan Frizzy Tegaskan Cincin Couple denga",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS3hmVnFmMlZDZGdIWVpURnVYdFpJZXA5TThkby1hdUZqS1p3ajlTb0U4eG9IczdFZklidlp2VkgzSUNSRUU1Tm5sUDg3cTY1UUc2anlSNUVOTkp5am80X2NySTRYSnRvOTUtcDdnbHRCcWdHQ1I0RXdTY0hzUGJGYXctcG5fVi02c0pFc2xwc01LV3FwaTFucUMwYkFIVXFXS3pCUU1DNkE2MnfSAbABQVVfeXFMTm1QclBoRXZCRXBNYXBiakQzaGhiZU5HQXVMZkFXVjgyNDJ1bWpjUEk3RWdCWVZMU204OWZNRmthTTdESDFRdnJKcFlMX3U4eVdIM3JKaTlNSWtaaVU2NmViQXJ2cjJfVWY5VklBNWppNnk3VjlYaFZPMVliSDFSNjdlWUliblo4WldzR0ZoUjZQRFlGQk53WXJxMFcxbm5VTllmenA1MGtsLXhXblJjVE0?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-17T04:33:42Z"
-  },
-  {
-   "k": "news",
    "u": "Wolipop",
    "name": "Wolipop",
    "av": "",
@@ -1071,7 +1081,7 @@
    "av": "",
    "followers": 0,
    "cap": "Chris Evans Curhat Lebih Susah Bentuk Badan di Avengers: Doomsday",
-   "snip": "Chris Evans Curhat Lebih Susah Bentuk Badan di Avengers: Doomsday detikHealth Chris Evans akui bentuk tubuh jadi tantangan di “Avengers: Doomsday ANTARA News Steve Rogers Kembali di Avengers: Doomsday, Kenapa Sosoknya Justru Disebut Egois o",
+   "snip": "Chris Evans Curhat Lebih Susah Bentuk Badan di Avengers: Doomsday detikHealth Chris Evans akui bentuk tubuh jadi tantangan di “Avengers: Doomsday ANTARA News Menilik Isu Fatherhood dari Film Avengers: Doomsday, Steve Rogers hingga Doctor Do",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1114,6 +1124,28 @@
    "name": "detikHOT",
    "av": "",
    "followers": 0,
+   "cap": "Momen Pertemuan Angelina Sondakh dengan Nikita Mirzani di Rutan Pondok Bambu",
+   "snip": "Momen Pertemuan Angelina Sondakh dengan Nikita Mirzani di Rutan Pondok Bambu detikHOT Berkunjung ke Rutan Pondok Bambu, Angelina Sondakh Disambut Pelukan Hangat Nikita Mirzani NTVNews.id Viral Angelina Sondakh Spill Kondisi Nikita Mirzani d",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM1VWdGtNUkhtNFBnOU1xanVVMy16cmVRWVdBSHR5Qi1GYzc4cHkyN1ZvZnNBNzA1OElPTG9MLTJRbklzN00yalUtYnN1QlR1R3d2TnVPV2pROUdySm5abVpqS0ZJQUM2bWRDZkI2OFpvQXBNOFlJdkEwM3JLM2JiRkQ1c0ZjNWVydnkxOWdrU0ZTWE5WSzhLU3I1WUJvRFlLN2d4NFBvUWkxbl9adktFNkJxT1bSAboBQVVfeXFMTXNuMFY3THBFRzdROVkxSXJwN2VLbkF6TjZiRDdvNTlPRkNlVEdidV9yTDR3U295Rm12NzZVNXVHVGlRY0ZNcms5R0c0MDgyejdhVVRwWS1UWlJfVGZTcUNiQk81QXdvT0poQWZxS21lOGhFNkdoTVBmRWlVVHY3RWE3aE1GZW1UYUFZZHNGNnFTTmtnUlRPNklyRDJXVEtQdWFralBUeEUweUV6aGM1MmJyOXVid1BYVUZn?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-17T03:07:38Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
    "cap": "Cara Dewi Perssik Hilangkan 'Kumat' Ingin Nikah",
    "snip": "Cara Dewi Perssik Hilangkan 'Kumat' Ingin Nikah detikHOT Dewi Perssik Asyik Kulineran hingga Ikut Tantangan Makan Seru! detikFood Dewi Perssik Bongkar Rahasia Hilangkan Rasa Pengin Nikah, sang Pedangdut: Jadi Saya Enggak Kumat Grid.ID Dewi ",
    "img": "",
@@ -1129,28 +1161,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-17T02:09:11Z"
-  },
-  {
-   "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Penggemar Iseng Hitung Nilai Avengers Tower, Hampir Semahal Burj Khalifa",
-   "snip": "Penggemar Iseng Hitung Nilai Avengers Tower, Hampir Semahal Burj Khalifa detikcom Investor Perkirakan Nilai Avengers Tower Tembus US$ 1 Miliar Demokratis.co.id Berapa Nilai Avengers Tower di Dunia Nyata? Ini Hitungan Investor detikcom Inves",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMEl5T0ZjNDlXd2otTnpFVXU1UWFpbHVRano2Xy02ekxHbUtSYWFDdXIwQVFCbFJ3U2hCdkR5bzd3UFduVE5ZeXVvS3hGZXFFc0FKS2diazdJM1RfdkR1MG1GSE5qeG1RekRNcFFmUUVVYTZHRHNhd1AyUl9FZmIyaGxYM0VCOHR4RXZ2aFNxeWJYbUNXY0RjeDlTUHVjUFhhSDF0dG9HU3VkbHExRkpyNVVmcG9jaG41dkk00gHAAUFVX3lxTFByNmV6eDkyaEo5Q01US3hZTzNyQVNiYlhnekQ2Y2JvV0NiZVItdXF1YjBmMXRyTE4tcTl1b3dKT2Z3ZzVBX3RQejI3dVdHWmJ4U1l0bGhNb3ZfVW53QjR6dmJabGhOZEltQXFjcVBNaHlSV3NHOWlhUC0xUGg5SDU5MW9YRlZMV2M4YWJqY3o3dHp6U1JqMzRPZk8xSDBORUFaLWlUeEFsUG1MREtiUl81bjJKWk0wcjdiZGNSQXBVZg?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-17T01:04:31Z"
   },
   {
    "k": "news",
@@ -1171,7 +1181,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-16T23:20:06Z"
   },
   {
@@ -1193,7 +1203,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-16T22:00:05Z"
   },
   {
@@ -1239,28 +1249,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-16T15:33:54Z"
-  },
-  {
-   "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Ini Lagu Pertama Linkin Park di Era Emily Armstrong, Tembus 1 Miliar Streaming!",
-   "snip": "Ini Lagu Pertama Linkin Park di Era Emily Armstrong, Tembus 1 Miliar Streaming! detikcom The Emptiness Machine Tembus 1 Miliar Streaming Spotify MediaKompeten 'The Emptiness Machine' Jadi Lagu Pertama Linkin Park di Era Emily Armstrong yang",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3pWU2JzbExQYXJsWEJmWnV0VTBXeWVWb1k4d0NmZHEyTFY3RUVKVWhVRkxlZkloNWRybW1qeWl0alN4bjViWlBMSlByemFlbkZSQkk0TmE4WVpycm5iX0NTcHIxNmdCU3hodnpKVFpIRDFOUGY2LTJUVnhXMy0zT0YzRTZxM1VyLVZiR3NXOTdtb2lDdi1uVXpKZlBjTFp1UTg4NE4tNC1vZk5XeHdCc3VaNDcxLWw1Njlv0gHAAUFVX3lxTFBUU3laV3UzVWZJSEN2S0hQZjFCWXB4b2tyejhNMUQ2Nncyd3VicTNkMVZmMHVEOXQwaU5HUnRnS2x5YUhNVnlsdnNTUDFmQnkxdl9hYnYtanJHQ01zbWVtRGhjQ0drS1VJSjNqalNuMnp3YnBzTjQ5TVNiMzJSclJRMzA5S1lITGl3QnFRSGR3b3hlVHZzRmMwT1owSWdtdnN5VUFnc0ZDUjJHVGVKRmluelNqMTRmbm1NMlJXWEhqOQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-16T15:03:17Z"
   },
   {
    "k": "news",
@@ -1418,28 +1406,6 @@
   },
   {
    "k": "news",
-   "u": "SINDOnews Lifestyle",
-   "name": "SINDOnews Lifestyle",
-   "av": "",
-   "followers": 0,
-   "cap": "Avengers: Doomsday Dikritik karena Cerita Terlalu Padat, Robert Downey Jr. Jadi Sorotan",
-   "snip": "Avengers: Doomsday Dikritik karena Cerita Terlalu Padat, Robert Downey Jr. Jadi Sorotan SINDOnews Lifestyle Instalasi Avengers: Doomsday, The Reign of Doom di Taman Literasi Blok M Kompas.com 15 Serial Marvel yang Perlu Ditonton Sebelum Ave",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0V4cllCR1ltaFNiUlM1Q3F4bG5Sd2RtbG1qNWVDUGoyU2w1QkZaUDN2UE9KNy0xYm9fdGFfbU9jd003TVBSTkJMV3dUd1IwMW9tRGJjZzhSVE9CaTFCMjJ1M21hbFFwTzJxQ0FEUFVfX1h5OEJPYk9wZjVSdFpTOXhRSVdMU1JrTmlpd1NqWjhWUFA0SmdEUDUwenJVMXlURWpDcF9FTFBtRzZDRlhLVkdxTTlyWVRTYldKU1FRa05fOXlqTDZtM1NXaGtlaGthUTdnMlJncEpPbXRrTE5R0gHiAUFVX3lxTE9tU3FBSWQwRGRWMkR5b1lXMWFjY3A1Q29yaG1MVWNLbGlxZG51S1h0THNjZUw5N1F4MFlaSW9jdUlTOE55VkliODJiNU85WGZKN1pyS0VCR1hrUTNuaVRMcXlucnpnUWpWVjVnRUV0N3AwVVprZ1VIc3JlT0ZkdUZFTnRBY1A2N1hnU0x5U3c4R01VT2xuUzJwei1Vdi1XUmliQ1R2ZXJvUDBUbUl2OFR2emVEa1ZHRlR1aGNIcjE5S0laNm1WT3NkNFhnbzU3SnJfeUxUZldsV3JBYWZpUXVFSEE?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "SINDOnews Lifestyle"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-16T07:05:00Z"
-  },
-  {
-   "k": "news",
    "u": "Beautynesia",
    "name": "Beautynesia",
    "av": "",
@@ -1459,6 +1425,28 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-16T06:30:08Z"
+  },
+  {
+   "k": "news",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
+   "av": "",
+   "followers": 0,
+   "cap": "Kris Dayanti Kenang Mendiang Ibunya: Manajer dan Makeup Artist Pertama",
+   "snip": "Kris Dayanti Kenang Mendiang Ibunya: Manajer dan Makeup Artist Pertama Kompas.com Terungkap Kondisi Krisdayanti Usai 7 Hari Wafatnya Sang Ibunda, Aurel Hermansyah Ungkap Hal Ini: Mimi Harus Ikhlas Grid.ID Tujuh Hari Kepergian Sang Ibu, Yuni",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQemMwSG1vNnF6cEF4ckJicE02RUJIOV9iazIzVktmZEVveDkyeUhjenRKMHRtaE5TQk1FdFh2Zy15TXJHbXVnT2pmNUt5TWFiRDUyMUdjWHFEUU1Ea2IxTEJzUEU0WnFzR0gzUUVIOEtDT0UwOWVMcVJpUzFmeDBCaURzckhQYm5DU2pieUwzQWgxMkRRbmlnME95VWk2TW16WW8wNDZ6NkRYbXJSOFhwaTNneTdVcTJZaTJfV1BtYUc?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Kompas.com"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-16T05:46:00Z"
   },
   {
    "k": "news",
