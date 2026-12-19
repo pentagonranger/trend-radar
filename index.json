@@ -1,128 +1,304 @@
 {
  "topics": [
   {
-   "t": "Daftar Karakter yang Tewas dan Selamat di Avengers: Doomsday",
-   "q": "Daftar Karakter yang Tewas dan Selamat di Avengers: Doomsday",
-   "cat": "Selebriti",
+   "t": "Justin Timberlake Akhirnya Buka Suara soal Aborsi Britney Spears di Serial Dokumenter",
+   "q": "Justin Timberlake Akhirnya Buka Suara soal Aborsi Britney Spears di Serial Dokum",
+   "cat": "Film & Series",
    "reg": "ID",
    "ch": [
     "Portal Berita"
    ],
    "src": [
-    "detikcom",
-    "IDN Times"
-   ],
-   "d": "2026-12-19",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNlVxMnRpR3JWTXpJdWtnRVY5b1BDUzRpYjM0ZUM2WjNXUGNUU1l1a29uSDhSRlJpNWJQbTNudkdKVlZfZ1dNR0lnYkFTaWdHM0o0YUlxaG00dDNXcnRYNEV2WlRvWEd4cDN2eV9qMzJtODJyamFIY0RPaFIwaDlNUkFPVHdQaG90RXdoS1hNdXhqOUU1VktaWWJpSG5VUnhTN1Zj0gGoAUFVX3lxTE55VTM3blhsV282R2hhdEtCT0s5OEJXOFd1a2dpU01kckVSR1c5YVcyaS1vY0tZY1hvNGx4a012Q2dnakdfRWJ3a3hWTE9jMnJOU3NKdTJPX0ZsM3J2MTZQaENkOTJJeFB4WGpTR1I4cUlEUEpLU19zbkhMa2hWWXhhSGhlazlMejZYZnNmZ0lZemE0ZWM1dGpiOWRPSzNUMVBHUThxNDF3VA?oc=5",
-   "n": ""
-  },
-  {
-   "t": "Selebgram Aa Juju Ditangkap Terkait Narkoba",
-   "q": "Selebgram Aa Juju Ditangkap Terkait Narkoba",
-   "cat": "Selebriti",
-   "reg": "ID",
-   "ch": [
-    "Portal Berita"
-   ],
-   "src": [
-    "Liputan6",
+    "Liputan6 Showbiz",
     "CNN Indonesia"
    ],
    "d": "2026-12-19",
-   "url": "https://www.liputan6.com/news/read/8356892/selebgram-aa-juju-ditangkap-terkait-narkoba",
+   "url": "https://www.liputan6.com/showbiz/read/8356988/justin-timberlake-akhirnya-buka-suara-soal-aborsi-britney-spears-di-serial-dokumenter",
+   "n": ""
+  },
+  {
+   "t": "Arti dan Asal-usul Meme Sule Freekitiew yang Viral di Medsos",
+   "q": "Arti dan Asal-usul Meme Sule Freekitiew yang Viral di Medsos",
+   "cat": "Selebriti",
+   "reg": "ID",
+   "ch": [
+    "Portal Berita"
+   ],
+   "src": [
+    "CNN Indonesia",
+    "detikFood"
+   ],
+   "d": "2026-12-19",
+   "url": "https://www.cnnindonesia.com/hiburan/20261219112502-241-1440802/awal-meme-sule-freekitiew-dari-mana",
    "n": ""
   }
  ],
  "posts": [
   {
    "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
    "av": "",
    "followers": 0,
-   "cap": "Daftar Karakter yang Tewas dan Selamat di Avengers: Doomsday",
-   "snip": "Daftar Karakter yang Tewas dan Selamat di Avengers: Doomsday detikcom Fan Art Tampilkan Doctor Doom Memutus Lengan Thor Limapagi Pada Akhirnya, Apakah Loki Benar-Benar Bebas? JurnalPost Apa Peran Loki di Avengers: Doomsday? Ini Beberapa Teo",
-   "img": "",
+   "cap": "Justin Timberlake Akhirnya Buka Suara soal Aborsi Britney Spears di Serial Dokumenter",
+   "snip": "Dalam dokumenter Timberlake, Justin Timberlake mengklaim tetap mendampingi Britney Spears saat hamil, bahkan mengaku hubungan mereka menjadi lebih dekat.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/-5nCjsUvBjP4uLCyvH2Yi5rSDJ0=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422632/original/066020100_1797656918-Timberlake_102_F10144F_f.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNlVxMnRpR3JWTXpJdWtnRVY5b1BDUzRpYjM0ZUM2WjNXUGNUU1l1a29uSDhSRlJpNWJQbTNudkdKVlZfZ1dNR0lnYkFTaWdHM0o0YUlxaG00dDNXcnRYNEV2WlRvWEd4cDN2eV9qMzJtODJyamFIY0RPaFIwaDlNUkFPVHdQaG90RXdoS1hNdXhqOUU1VktaWWJpSG5VUnhTN1Zj0gGoAUFVX3lxTE55VTM3blhsV282R2hhdEtCT0s5OEJXOFd1a2dpU01kckVSR1c5YVcyaS1vY0tZY1hvNGx4a012Q2dnakdfRWJ3a3hWTE9jMnJOU3NKdTJPX0ZsM3J2MTZQaENkOTJJeFB4WGpTR1I4cUlEUEpLU19zbkhMa2hWWXhhSGhlazlMejZYZnNmZ0lZemE0ZWM1dGpiOWRPSzNUMVBHUThxNDF3VA?oc=5",
+   "url": "https://www.liputan6.com/showbiz/read/8356988/justin-timberlake-akhirnya-buka-suara-soal-aborsi-britney-spears-di-serial-dokumenter",
    "likes": null,
    "com": 0,
    "m": 2,
    "src": [
-    "detikcom",
-    "IDN Times"
-   ],
-   "hot": [],
-   "sc": 68,
-   "ts": "2026-12-18T22:35:52Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6",
-   "name": "Liputan6",
-   "av": "",
-   "followers": 0,
-   "cap": "Selebgram Aa Juju Ditangkap Terkait Narkoba",
-   "snip": "Selebgram Aa Juju ditangkap di salah satu kamar Apartemen Kalibata City, kawasan Pancoran, Jakarta Selatan.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/Tn-mcoMUzgp398DQAFyX8sod5nk=/0x283:1066x884/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422517/original/077238100_1797615441-200736.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/news/read/8356892/selebgram-aa-juju-ditangkap-terkait-narkoba",
-   "likes": null,
-   "com": 0,
-   "m": 2,
-   "src": [
-    "Liputan6",
+    "Liputan6 Showbiz",
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 58,
-   "ts": "2026-12-18T17:38:36Z"
+   "sc": 68,
+   "ts": "2026-12-19T06:09:50Z"
   },
   {
    "k": "news",
-   "u": "Antara",
-   "name": "Antara",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Kemarin, amplop nikah disetor ke bupati hingga tersangka baru makar",
-   "snip": "Berbagai peristiwa hukum kemarin yang menjadi sorotan, di antaranya pejabat di Sukoharjo mengaku pakai uang sumbangan ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/17/polri-pecat-mantan-kadiv-propam-ak-2932199.jpg",
+   "cap": "Arti dan Asal-usul Meme Sule Freekitiew yang Viral di Medsos",
+   "snip": "Asal-usul meme Sule freekitiew hingga respons sang pelawak setelah wajahnya viral lagi di media sosial.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/19/meme-sule-1797653781294_169.png?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5928455/kemarin-amplop-nikah-disetor-ke-bupati-hingga-tersangka-baru-makar",
+   "url": "https://www.cnnindonesia.com/hiburan/20261219112502-241-1440802/awal-meme-sule-freekitiew-dari-mana",
+   "likes": null,
+   "com": 0,
+   "m": 2,
+   "src": [
+    "CNN Indonesia",
+    "detikFood"
+   ],
+   "hot": [],
+   "sc": 68,
+   "ts": "2026-12-19T04:55:11Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "INFOGRAFIS: Suara Hati Penonton Konser di Indonesia",
+   "snip": "Indonesia sejatinya tidak kekurangan pasar penonton untuk konser, yang memungkinkan potensi music tourism sangat besar. Namun ada banyak catatan.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/17/infografis-suara-hati-penonton-konser-di-indonesia-1797487728175_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261217133332-230-1440013/infografis-suara-hati-penonton-konser-di-indonesia",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Antara"
+    "CNN Indonesia"
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2026-12-19T01:14:29Z"
+   "ts": "2026-12-19T07:20:14Z"
   },
   {
    "k": "news",
-   "u": "Antara",
-   "name": "Antara",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Rekomendasi kegiatan akhir pekan, JSSE hingga Festival Rumah Kaca",
-   "snip": "Kota Jakarta menyajikan beragam fasilitas lengkap dan terbaru untuk menarik wisatawan. Maka, tak salah jika Anda ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/18/Jakarta-Student-Sustainability-Expo-2026-181226-sth-05.jpg",
+   "cap": "Polemik Kostum Timothee Chalamet Bayangi Rilis Dune 3 di China",
+   "snip": "Sejumlah bioskop di China mendadak menarik jadwal preview atau penayangan awal film Dune: Part Three pada Sabtu (19/12).",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/10/film-dune-part-three-2026-1796892154157_169.png?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5928443/rekomendasi-kegiatan-akhir-pekan-jssehingga-festival-rumah-kaca",
+   "url": "https://www.cnnindonesia.com/hiburan/20261219123143-220-1440823/china-mendadak-tarik-jadwal-preview-dune-part-three-dari-bioskop",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Antara"
+    "CNN Indonesia"
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2026-12-19T00:53:17Z"
+   "ts": "2026-12-19T06:10:13Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Patricia Gouw Spill Terduga Pencuri Barang-Dollar, Ternyata Fashion Stylist",
+   "snip": "Patricia Gouw Spill Terduga Pencuri Barang-Dollar, Ternyata Fashion Stylist detikHOT Patricia Gouw Ungkap Kronologi Dugaan Pencurian di Rumah, Bukti Muncul dari Brand Liputan6.com Patricia Gouw Syok Barang Mewah dan Uang Dollar Dicuri Orang",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGZ3NkJ5cVBjVDN5cGtwc1pTWVMtSnF0VVViTHE3Q3Y2YlNLNXBZM3AzSm5HMC0xb1h0TDhVRDFTa3MwcHRIRHVBMnJFNWRsNzNscVBNTi1wWk1uRTJ1aDdjaGoteWxkLVRhclpRLVN2OWdEeThlelRfcnpDVWpmeUZzTk9uVmdubW0zQ1QzRFN0Njd5VGFaUnh2anFRNWtneC1EU1ZiYnZoS1RiazBGZlhB0gG3AUFVX3lxTE9HS3hTRXBqelgwSkJYb0FieW9NUFVNUXUxNFJNV2RUQjZCQnpFay1kazUyNzdidW0xN3VwN0lTQWZuVFlpRXpUOFRFMnp0R1l2enNxazM5ODIwNENaRlYzN0k2U2xWSXhXWV91ZmJXZGlmZVhWTjI1RUctWDdCVWZrcVo5TDJ3UUt0ZzlDTGVEQWR3ZDJkYjZaZ1NyTXNVcTJBdEltUG8tQ0Y2UF9xUjlQUVJwSHE1OA?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-19T05:11:43Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Survei: Pasar Konser Indonesia Ramai, tapi Terhimpit Harga dan Pajak",
+   "snip": "Perjalanan penonton konser di Indonesia yang mestinya membawa kesan puas dan kebahagiaan serta berdampak ekonomi sering kali ternodai oleh berbagai aspek.",
+   "img": "https://akcdn.detik.net.id/visual/2026/06/11/war-tiket-konser-bts-di-jakarta-1781160824564_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261218124937-227-1440429/survei-pasar-konser-indonesia-ramai-tapi-terhimpit-harga-dan-pajak",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-19T03:45:10Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Jeremie Moeremans Ceritakan Chemistry dengan Vonzy yang Terbangun Sejak Reading dalam Series Agaskar",
+   "snip": "Jeremie Moeremans sebut suasana selama reading membuat hubungan di antara para pemain terasa dekat tanpa harus dipaksakan. Selengkapnya di sini.",
+   "img": "https://cdn0-production-images-kly.akamaized.net/3CnRn0eg4QI-ireGXabjkHwlbhU=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422593/original/037725800_1797650641-IMG-20261218-WA0014.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8356948/jeremie-moeremans-ceritakan-chemistry-dengan-vonzy-yang-terbangun-sejak-reading-dalam-series-agaskar",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-19T03:24:01Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Film Beneran Horor Siap Ramaikan Liburan Akhir Tahun, Angkat Realita Kru Film Berbudget Minim",
+   "snip": "Perjuangan para pekerja kreatif menghadapi tekanan menjadi benang merah film Beneran Horor.",
+   "img": "https://cdn0-production-images-kly.akamaized.net/OLjZkBxQpAbM8kXGjGlSCUdJSbQ=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422508/original/002086600_1797611631-862543552_17910760554590405_4075964759036697644_n.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8356909/film-beneran-horor-siap-ramaikan-liburan-akhir-tahun-angkat-realita-kru-film-berbudget-minim",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-19T03:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Jakarta Rasa 'Canggu' dan Mimpi Besar Music Tourism Indonesia",
+   "snip": "Apakah memang music tourism adalah solusi yang selama ini dicari untuk bisa mengembangkan dampak ekonomi kreatif dari pertunjukan musik?",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/17/ilustrasi-bule-di-jakarta-1797489139595_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261217131027-227-1440003/jakarta-rasa-canggu-dan-mimpi-besar-music-tourism-indonesia",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-19T02:25:09Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Reza Rahadian Antusias Bintangi Film Paus, Jatuh Cinta Sejak Membaca Skenario",
+   "snip": "Reza Rahadian mengaku langsung jatuh cinta setelah membaca skenario film Paus.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/EqAo0FA7ymqn7Y00X_obZzd_qQc=/601x627:3543x2285/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422053/original/003727100_1797570823-WhatsApp_Image_2026-12-18_at_11.54.09.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8356511/reza-rahadian-antusias-bintangi-film-paus-jatuh-cinta-sejak-membaca-skenario",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-19T02:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Jasad Pria di Rumah Enji Baskoro, Polisi Periksa Enam Orang",
+   "snip": "Meski sudah memeriksa sejumlah saksi, polisi belum mengamankan siapa pun terkait kematian pria di rumah Enji Baskoro tersebut.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/nLBj6kazHWLH_d55kKEisfbKkh8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422552/original/054766000_1797645128-L6g_2015_08_24_r_enji-20150824-004-busan.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8356922/jasad-pria-di-rumah-enji-baskoro-polisi-periksa-enam-orang",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-19T01:52:08Z"
+  },
+  {
+   "k": "news",
+   "u": "detikInet",
+   "name": "detikInet",
+   "av": "",
+   "followers": 0,
+   "cap": "Awas Jebakan Nonton Avengers: Doomsday Gratis di IndoXXI dan LK21",
+   "snip": "Awas Jebakan Nonton Avengers: Doomsday Gratis di IndoXXI dan LK21 detikInet Biaya Langganan Nonton Film Legal Termurah, Bukan di LK21 dan Indoxxi Kabar24 Cara Download Film Sub Indo di Netflix dan Disney+ Tanpa LK21 Harian Jogja 21 Situs No",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzViV3BwYXZtdXQwYm13dDhCbDgtRUVrYU9Oekd0NG1xT3NSZGNBOXR6ay1VMFZpWjRMRmp3X1RwV1JiYUhic1lOa1V0ZW5mMm9IS1RTSE93SFFhRnBSS01tUGhqRm9yM0N6azA5UlgzSGNkNHV2SWYyemFnSzBoRElzeFFkLUxscTd1UnlGbmFWWV9vaGVDTndmMEVtRUI4cHBzenhmNzE5eEXSAbABQVVfeXFMT1U2NjdTRzRLVzRPVGVPaUxIWVRFaEsyN212V0ZubFI4Q0oyeEhLTFJHSFd1djJYWXJxUlRiVVhoem5OSmJvcndkYUhScjIxT1FtaWdKRnpKLVMyV0JWU3FmMlpVZFc1Tm9SQWU5MEtkUERzMU5TU3ZYY1pTdl9ZVzM2NlgyX296ZGFVMnByMWdTZ0tqTGRXZFRrUzRGVTIxLWlWUS1TNW9DM1l2eXJMZWE?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikInet"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-19T00:30:10Z"
   },
   {
    "k": "news",
@@ -143,30 +319,8 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-19T00:00:00Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Justin Timberlake Sakit Hati soal Pengakuan Aborsi Britney Spears",
-   "snip": "Justin Timberlake mengisahkan cerita yang agak berbeda dari pengakuan Britney Spears dalam buku The Woman in Me soal aborsi anak mereka.",
-   "img": "https://akcdn.detik.net.id/visual/2023/10/22/britney-spears-dan-justin-timberlake_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261218203422-234-1440683/justin-timberlake-sakit-hati-soal-pengakuan-aborsi-britney-spears",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-18T23:20:20Z"
   },
   {
    "k": "news",
@@ -187,7 +341,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T23:00:00Z"
   },
   {
@@ -209,8 +363,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-18T22:15:05Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6",
+   "name": "Liputan6",
+   "av": "",
+   "followers": 0,
+   "cap": "Selebgram Aa Juju Ditangkap Terkait Narkoba",
+   "snip": "Selebgram Aa Juju ditangkap di salah satu kamar Apartemen Kalibata City, kawasan Pancoran, Jakarta Selatan.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/Tn-mcoMUzgp398DQAFyX8sod5nk=/0x283:1066x884/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422517/original/077238100_1797615441-200736.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/news/read/8356892/selebgram-aa-juju-ditangkap-terkait-narkoba",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-18T17:38:36Z"
   },
   {
    "k": "news",
@@ -233,28 +409,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-18T16:00:23Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Polisi Sita Sabu hingga Kotak Disney Princess dari Aa Juju Makanlurrr",
-   "snip": "Polisi menangkap selebgram Aa Juju di Apartemen Kalibata City terkait dugaan penyalahgunaan narkoba. Barang bukti sabu dan alat pakai disita.",
-   "img": "https://akcdn.detik.net.id/visual/2023/08/09/ilustrasi-sabu-2_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/nasional/20261218213939-12-1440706/polisi-sita-sabu-hingga-kotak-disney-princess-dari-aa-juju-makanlurrr",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T14:50:39Z"
   },
   {
    "k": "news",
@@ -311,7 +465,7 @@
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEM0RCX0l6LUo3eEVSUzJGc1VDcnR1a0VBRGxFcVNVb0drblZvTWpJZF83TzFYOGhPMVJjWllMazVMUGhJOC1sWlFaWHMtQ3FVZFV6Z3ZyVGRoRVZjOUljckNpc3ZVMkRoNFJlS3hVNGHSAXZBVV95cUxQVWFOSHhrMnlZTXpVT3VQVHkzLTREaHphN3R4ZTFYdXJTVk96THNUQUtsSUFUVlJMc1luZExIRmxEd2thQ0MxRjJTS05xNE1xcTVDdjQyVW5NeGdSbm53WjBDc3QydGtzTDNNZXJLY251WGtST3Rn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEM0RCX0l6LUo3eEVSUzJGc1VDcnR1a0VBRGxFcVNVb0drblZvTWpJZF83TzFYOGhPMVJjWllMazVMUGhJOC1sWlFaWHMtQ3FVZFV6Z3ZyVGRoRVZjOUljckNpc3ZVMkRoNFJlS3hVNGE?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -343,28 +497,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-18T14:00:21Z"
-  },
-  {
-   "k": "news",
-   "u": "detikFood",
-   "name": "detikFood",
-   "av": "",
-   "followers": 0,
-   "cap": "Viral Jadi Meme di Medsos, Ini Potret Sule saat Asyik Kulineran",
-   "snip": "Viral Jadi Meme di Medsos, Ini Potret Sule saat Asyik Kulineran detikFood Viral Meme Freekitiew, Sule Tambah Stok Foto Kocak untuk Netizen IDN Times Meme Wajahnya Prikitiw Viral, Sule: Gara-gara Kalian Saya Jadi Terkenal Kompas.com Meme Sul",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2VKaXJXcU5nbTl0OGZGVVRfWExFMFRjWndFb3BIZTVueGV6OG52Z0hrM0REWXdEY183UmFPaUlSVWNuTlFFQ1pkVEtyZ0VBaEk0eE1TYWYxZGI3dGI5S0NKZDM0dHY5Rldtb3RSNEFMQ0dENHdQUGIzUjlTUF8zRXoyU3loV2ppT3ZLcGJIWTBkZmh0N3pjN2JzejdnRnpxTll0bXJ5V205R1NB0gGyAUFVX3lxTE1oWXloUnoxcjlSVWNBNTd2cnA5NUx6RC01amxRSkVSR3lRdmlvTVF5djljNTFNODJ5VVFxQ1Y3U2lZcnZjZ1EyWmp6YW8xTzNOLTdfY2FjaEhPTEd2ZnhZZnZzSkxIdVJCeEZJVWlZUGZiQmNmZnBlb1JjZmRLaTdheS1HMTZ5UW1lXzhOSWpnaFUwQW9oWTFnU2o1SndqeDdWX0Zjai1acjhYbXpGY2NNMnc?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikFood"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T14:00:05Z"
   },
   {
    "k": "news",
@@ -409,6 +541,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-18T13:45:43Z"
+  },
+  {
+   "k": "news",
+   "u": "Hybrid.co.id",
+   "name": "Hybrid.co.id",
+   "av": "",
+   "followers": 0,
+   "cap": "Samsung Siapkan Aktivitas Interaktif Galaxy S26 Ultra untuk Penonton Konser BTS 'ARIRANG' di GBK",
+   "snip": "Samsung Siapkan Aktivitas Interaktif Galaxy S26 Ultra untuk Penonton Konser BTS 'ARIRANG' di GBK Hybrid.co.id Hasil Foto Konser Gelap? HP Samsung Punya AI untuk Memperbaikinya Kompas.com Galaxy S26 Ultra Rekam Penampilan 5SOS dari Tribun In",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUtUeEFodUlTZlpLVEY1eHBVb0xVQTZaVzdhbWhsYmxvLUVST0w5ZFl3alFTb3ZWdjBUbDEtTndfV280N2Z2Z2RET0duRUZqa242SEg1SVZiT19rRU5vY0ROeDhOd21sX2UzR3JGXzhxSWRHZWxRSjVvVjhlSDJjMEFoRlh0bUhVVHc1S1VzWkk2LS1UekhkTG5UekVXMWVPcHpBV0N2SkxpaVkwQ2c5Zk1TX1QzcnlyOXpaLTFn?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Hybrid.co.id"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-18T13:31:09Z"
   },
   {
    "k": "news",
@@ -500,28 +654,6 @@
   },
   {
    "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "Spotify Lets Users Upload Their Own Audio and Stream It Across Devices",
-   "snip": "Spotify users can now stream personal recordings across all devices, with upload limits of 10 hours for free accounts and 100 for Premium subscribers.",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2125945/spotify-lets-users-upload-their-own-audio-and-stream-it-across-devices",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T11:40:44Z"
-  },
-  {
-   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -610,6 +742,28 @@
   },
   {
    "k": "news",
+   "u": "IDN Times",
+   "name": "IDN Times",
+   "av": "",
+   "followers": 0,
+   "cap": "6 Drakor 2026 yang Tayang dengan 16 Episode, Ada Good Partner 2",
+   "snip": "6 Drakor 2026 yang Tayang dengan 16 Episode, Ada Good Partner 2 IDN Times 15 Drama Korea Terbaru 2026, Lengkap Sinopsis, Pemain dan Platform Nonton detikcom 5 Drakor Akhir Pekan 19–20 Desember 2026, Ada Comeback Kim Woo-bin hingga Ahn Bo-hy",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORjFBa2RQUkpyMzkzaHpvcHFEM0lNLTRDZ1NOWkZTWFotc0FoLU5PeURuczN0UTZQNU1GS0lDajNzdHozeWtfRWpienNSYWlzZG9vSWc1aEczY1pZRmFFQnRHbHkzTTBIUHNmLWZadTYtNl9COHhWU3RRWTlUM3YzWVdCa2tqWU9TRllCbktpNWFmYUpYNnZMYzBteC1PUWZJV1HSAacBQVVfeXFMTXV3NUc1bGtRNzFtVnltZU8yS0VnWnNNS256eXBCcTNYcXBsOUhkUEs4ZmwxUTVfV0JMWG80SWhpWW5zZWpJbVJBSjFqZV9WMkIwQjdlcDZpek1WX3cxSU5QdFE2T1VObzVqVTJndWNsWC10dDI5dzEtQzNvNHBaQV9QZEppLWtQQldUdnB5VFNPVnJLZFJiWVVKdWtkU05NaXB6Y2ZCOGs?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "IDN Times"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-18T11:06:00Z"
+  },
+  {
+   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -629,28 +783,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-18T11:00:03Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Model Momo Moriska Curi Hati Warga Lewat Konten Olahraga",
-   "snip": "Model Momo Moriska Curi Hati Warga Lewat Konten Olahraga detikHOT",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORWRlb0JGVThXT3U0b25XdW4wOVpoOEJCdWlWVnpLVHgydnJOOEdIN1hnMjNTV2t6eUlOdHVoOXg5TEFOMUIzQW80bDZTQ3h6SEd0bDhEVVBRclZFWHJTblM0a0NBMnRIZE9DeDVJWWhPZFlPZHJadmJkY2oxMEJuXzYzY293LVExUTA0NDhqd0llc1BvZVhtck530gGfAUFVX3lxTE9wWnJWVzZaenRLRWlGY181UDVyaHpoYVl6aGVqLXdHbVVYWEVHVkJhMWRRa3hWS3BrSkRicGtBaUxaRnpQZnhzVXNwaVIzRmZ1OUNuM3RlQ3NpLUFtc2RlSDBFelR1LWJNYXo2YTdYYXNIY3h6bllTNE9MUnk2dk51Ry1ZdVVOUDJLZUpiczh2T1k3MUpCQWhiRGlYMDNCWQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T10:07:28Z"
   },
   {
    "k": "news",
@@ -717,28 +849,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-18T09:02:05Z"
-  },
-  {
-   "k": "news",
-   "u": "Grid.ID",
-   "name": "Grid.ID",
-   "av": "",
-   "followers": 0,
-   "cap": "Sosok dan Perjalanan Cinta Henry Siahaan, Pengusaha yang Pernah Nikahi Nur Afni Octavia dan Yuni Shara",
-   "snip": "Sosok dan Perjalanan Cinta Henry Siahaan, Pengusaha yang Pernah Nikahi Nur Afni Octavia dan Yuni Shara Grid.ID",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYXlpSmprZmV5aFFUWkZ1RDA1ZjhQRHFJR1RrcGtBZGp0UkgyOVNxWkdJWXJlLU1mNUdEV0FYT1BJeEpoVnN0WkJ1ZWFEdGN3ekowQ25maE9sSjJ5Z09JY2MtZ2ZuNGxMN21wV1V3TVZfN2ZpNkF3QVdWcXhpOER2ZUZLa2hBemNtNnRwODRmSVRpNmR4NnRPRXRrd2k5OGdsTHRLUWlaYnFxRDdGQVplenVSVUdGcWxXWkxpUG45a1hndzdJbWozcGE5SVU5bXV0TzNhRHRFdnhqT3lLb3c?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Grid.ID"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T08:30:00Z"
   },
   {
    "k": "news",
@@ -813,7 +923,7 @@
    "av": "",
    "followers": 0,
    "cap": "Mpok Atiek Kenang Beli Rumah 36 Tahun Lalu, Harganya Rp 58 Juta",
-   "snip": "Mpok Atiek Kenang Beli Rumah 36 Tahun Lalu, Harganya Rp 58 Juta detikcom Cerita Mpok Atiek Beli Rumah Rp 58 Juta hingga Ditipu Kontraktor Pas Renovasi detikcom Mpok Atiek Kenang Perjuangan Membeli Rumah Seharga Rp 58 Juta Demokratis.co.id M",
+   "snip": "Mpok Atiek Kenang Beli Rumah 36 Tahun Lalu, Harganya Rp 58 Juta detikcom Mpok Atiek Ceritakan Kontraktor Kabur Usai Terima Uang Renovasi Rumah gadget.qoo10.co.id Mpok Atiek Ungkap Rumah Jakarta dan Kisah Ditipu Kontraktor Demokratis.co.id I",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -852,50 +962,6 @@
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "KROWN YEAR SIX – IN HER ERA, Ajang Pencarian Talenta Muda Indonesia Siap Lahirkan Bintang Baru",
-   "snip": "KROWN YEAR SIX – IN HER ERA menghadirkan finalis Miss Teen Beauty Indonesia dan Indonesian Stars Search Junior 2026.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/M-vsIVayF8_jWgTI3uKiREzsS8o=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422199/original/036486300_1797578822-krownyearsix.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356568/krown-year-six-in-her-era-ajang-pencarian-talenta-muda-indonesia-siap-lahirkan-bintang-baru",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T07:27:02Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Jihan Fahira Ungkap Rahasia Jalani Rumah Tangga dengan Primus Yustisio",
-   "snip": "Puluhan tahun menikah, Jihan Fahira mengungkap rahasia keharmonisan rumah tangganya dengan Primus Yustisio. Baca di sini yuk.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/Azld3itLUeohKCj56Bp_YlGHZJk=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9421930/original/019540400_1797565026-L6g_2025_01_21_r_jihan_fahira-20250121-003-non_fotografer_kly.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356561/jihan-fahira-ungkap-rahasia-jalani-rumah-tangga-dengan-primus-yustisio",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T07:22:36Z"
-  },
-  {
-   "k": "news",
    "u": "detikHOT",
    "name": "detikHOT",
    "av": "",
@@ -913,7 +979,7 @@
     "detikHOT"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-18T07:02:44Z"
   },
   {
@@ -935,30 +1001,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-18T07:00:14Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Patricia Gouw Ungkap Kronologi Dugaan Pencurian di Rumah, Bukti Muncul dari Brand",
-   "snip": "Patricia Gouw menceritakan dugaan pencurian barang di rumahnya. Ia menyebut seorang yang bekerja dengannya dan mengungkap peran brand dalam penelusuran.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/nrnYKjmB5nr7o9c9r4aY7uJGyVE=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422094/original/029079100_1797573853-L6g_2025_06_20_r_patricia_gouw-20250620-001-busan.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356497/patricia-gouw-ungkap-kronologi-dugaan-pencurian-di-rumah-bukti-muncul-dari-brand",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T06:04:14Z"
   },
   {
    "k": "news",
@@ -979,52 +1023,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-18T05:50:12Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Jihan Fahira Tetap Antar Anak Sekolah di Tengah Kesibukan sebagai Anggota DPD",
-   "snip": "Jihan Fahira cerita cara membagi waktu antara tugas sebagai anggota DPD dan tanggung jawab mengurus anak. Intip kebiasaannya mengantar anak sekolah hingga kesib",
-   "img": "https://cdn1-production-images-kly.akamaized.net/p2r95wM42EwfVwORrmBF74A53fc=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422065/original/076633400_1797571711-_SN_8343.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356473/jihan-fahira-tetap-antar-anak-sekolah-di-tengah-kesibukan-sebagai-anggota-dpd",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T05:28:30Z"
-  },
-  {
-   "k": "news",
-   "u": "Bloomberg Technoz",
-   "name": "Bloomberg Technoz",
-   "av": "",
-   "followers": 0,
-   "cap": "21 Situs Nonton Film Online Full Legal, IndoXXI - LK21 Ilegal",
-   "snip": "21 Situs Nonton Film Online Full Legal, IndoXXI - LK21 Ilegal Bloomberg Technoz Awas Jebakan Nonton Avengers: Doomsday Gratis di IndoXXI dan LK21 detikInet Biaya Langganan Nonton Film Legal Termurah, Bukan di LK21 dan Indoxxi Kabar24 Cara D",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc001Zi1JblBnRWZ1UVcyR2E4SlM0bTR3TUo3QU4xdFlmWElrUEM4eFRNbkc4NXpBTUVtMFVHMENqeWZnc1ZRb29Rd3p5VGNHT1FGQjdORUc0ei1WVktRMHZOOGJObzBYMkF0SmVXVnZDNHEzUFhlR2hJZVZqUGFCVTNJSkFXUUwzbVpqOV9jN1hKNDBQaEVPLXlpQ05UMVU3eTRqNGVVWDdjNTVqRS1n?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Bloomberg Technoz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T05:13:45Z"
   },
   {
    "k": "news",
@@ -1045,30 +1045,8 @@
     "Wolipop"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-18T05:00:48Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Alisia Rininta Bicara Sulitnya Membagi Waktu sebagai Ibu, Istri, dan Aktris",
-   "snip": "Alisia Rininta cerita tantangan membagi waktu sebagai ibu, istri, dan aktris di tengah kesibukan syuting Cahaya Bidadari. Simak prinsip hidup Alisia hingga kesa",
-   "img": "https://cdn0-production-images-kly.akamaized.net/Z0o8wALcriKX3M_bZSUoVnKIQ4k=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4299319/original/016812200_1674443402-q22.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356452/alisia-rininta-bicara-sulitnya-membagi-waktu-sebagai-ibu-istri-dan-aktris",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T04:51:52Z"
   },
   {
    "k": "news",
@@ -1089,52 +1067,52 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-18T04:40:11Z"
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
+   "u": "detikHOT",
+   "name": "detikHOT",
    "av": "",
    "followers": 0,
-   "cap": "Nonton Duluan Roh Halu dengan Vidio Express",
-   "snip": "Nonton Roh Halu lebih awal melalui Vidio Express mulai 19 Desember 2026. Simak sinopsis, cara menonton, dan jadwal tayang series komedi horor ini.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/_GNg4209B6VmUrv7xbeOFAUaDJI=/695x1095:3436x2639/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9404498/original/065959300_1795502906-IMG_7173.jpeg",
+   "cap": "Anisa Bahar Akui Salah Pilih Suami: Trauma, Kini Menyesal Menikah Lagi",
+   "snip": "Anisa Bahar Akui Salah Pilih Suami: Trauma, Kini Menyesal Menikah Lagi detikHOT Anisa Bahar Akui Menyesal Menikahi Firmansyah Salambela Usai Bercerai Meski Sempat Berdoa Khusus Di Makkah https://janalokajournal.id/ Anisa Bahar Ungkap Alasan",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356439/nonton-duluan-roh-halu-dengan-vidio-express",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORC1iSk1RX2V2WWYxT0JJVjZLZjFxTTkwWWJxdlBXd1RfR19oeGQ1NWlHUHpNTUJzLWZzQmhGUFJIX0IxcFN1Y0N3TDEwTmRubmdNWnFDQzN6ckEzbnVvbGxLTElIaFRfeElFb2I2YTdfM0JaMjcxaWprTlZPR0M1TklRRUZaNU50LWFUYUp3eWVDbXo4TzdoX3NSNXhrZ3lDa0FPLVlPM0xud9IBrwFBVV95cUxNbWhmaHB5Z2xRdFBzaGREbG1hQk5JNnVKS0V6RExJam5RcFI5WG1naGZXTnNuRTlGQ1ZZNE9IOGtyZDBDM3JqQlMtV21CY04wUHFDLXVWb0F5M2tRZ3p5a2pKeEtwVnJTSFBNWkE0YkN2RDlkeERiMUNSd3lUQVlhSkotNTJfdWdWYVFON0ZwWnVrOU9MUWdjVlVmQlgtOFVPdmdkVHFfcjhQR3FkbERB?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Liputan6 Showbiz"
+    "detikHOT"
    ],
    "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T04:36:09Z"
+   "sc": 30,
+   "ts": "2026-12-18T04:25:46Z"
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
+   "u": "Popbela.com",
+   "name": "Popbela.com",
    "av": "",
    "followers": 0,
-   "cap": "Sinopsis Bad Guys 2 Episode 2, Penculikan Elias hingga Rizki Ternyata Saling Berkaitan",
-   "snip": "Sinopsis Bad Guys 2 episode 2 mengungkap hubungan penculikan Elias, Ferry, dan Rizki. Sekar, Anton, dan Haidar menemukan petunjuk dari Oki.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/qGVHQa_ldvrDdAogJdKm-_ng-z4=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9421989/original/037004200_1797568165-ep-2-agenda-pribadi-91cf98.webp",
+   "cap": "7 Bedak Padat Terbaik 2026, Makeup Flawless Tahan Lama",
+   "snip": "7 Bedak Padat Terbaik 2026, Makeup Flawless Tahan Lama Popbela.com 7 Bedak Padat untuk Makeup Tahan Lama dari Rp50 Ribuan hingga Rp1,4 Juta gadget.qoo10.co.id Popbela Ulas 7 Bedak Padat Pilihan untuk Makeup Tahan Lama Limapagi Popbela Meran",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8356429/sinopsis-bad-guys-2-episode-2-penculikan-elias-hingga-rizki-ternyata-saling-berkaitan",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObklnTjl5WjNLS1Rnb1FGbkxwUmx5ZFNTR1h4QktrdEE4WnR1M0hPV1BlMXV6UFJYdGs2OFpvMUhlZ0ZyaUpobkxMWElDYkl1S3Jtb3d2SkkySzlGeGpPY1ItcmNTNENZenZ1RFNLT2NObFQzZHRDbkV3V0lOTTdBYl9Zc0pCdzVxalBlcGRB0gGTAUFVX3lxTE1JUk0zd3lYRTctWjV6SmJ4anRHQjBhVGxMSUtFanZRc0kwNi04emp5dXd1Uk9SMzhUemF3a1ZPSHZZU0RDU1ZXb0FuYWVpT2NMT3RmdnE3ZF9WdnJUZEFJbjl5UF9Ra3dpUmNtSkV5VENXbG81SnRZeHJhWEZkcG1Wd0RvUEZzSkRxQ2ZFWDFzUTZiMA?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Liputan6 Showbiz"
+    "Popbela.com"
    ],
    "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T04:29:25Z"
+   "sc": 30,
+   "ts": "2026-12-18T04:25:00Z"
   },
   {
    "k": "news",
@@ -1155,7 +1133,7 @@
     "detikHOT"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-18T04:04:46Z"
   },
   {
@@ -1177,8 +1155,30 @@
     "Wolipop"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-18T03:30:11Z"
+  },
+  {
+   "k": "news",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
+   "av": "",
+   "followers": 0,
+   "cap": "4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026",
+   "snip": "4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026 Kompas.com Ramalan Shio 19 Desember, Simak Prediksi Karier hingga Asmara Hari Ini detikcom Hari Keseimbangan Kelinci Api, 4 Shio Ini Diprediksi Lebih Bahagia dan Tenang Pontiana",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMzd5ZW51M2xyOWxPTTNzaW5kcmdoT29rSWo5STRpdEEwTjg5c3BlRkdkT2RBZFB6RTZTdW1FSkJtdVVqaXpyYTFSSnFlLUxFYTJjTE51MFBkX2VnR3pfMVdBTk8zNkhuVWlFdWdhR1VveE4wZ3JGclVzZTh4d1JzRGJsbGJPS1U4NG1xLXRIdTV3OEdFYmZkbk42ZEdpNGhPTzZkTlNua050c3RzWUR5UC0xT2pJWURERWZLVUlyNWpnb21T?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Kompas.com"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-18T03:30:00Z"
   },
   {
    "k": "news",
@@ -1199,30 +1199,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-18T03:20:10Z"
-  },
-  {
-   "k": "news",
-   "u": "MerahPutih",
-   "name": "MerahPutih",
-   "av": "",
-   "followers": 0,
-   "cap": "Ramalan Shio 19 Desember 2026 dan Keberuntungan 2027",
-   "snip": "Ramalan Shio 19 Desember 2026 dan Keberuntungan 2027 MerahPutih 4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026 Kompas.com Ramalan Shio 19 Desember, Simak Prediksi Karier hingga Asmara Hari Ini detikcom Hari Keseimbangan Keli",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84VU5td05mOUx4QnRBem50Z1V5RFYyd05MOUpEMkZTbGNLaDM3aWRsUEZpdWxBYzB5eXJmVU9VU0lHdmgzdkRBN3VSclZZd3ZJWjZSMF9jQWlVQkF3LWVtSi1NOXI0X1l3OFhLUVlaY00xaWlk0gFzQVVfeXFMT2lhNldWaFJHLXlpQWt3aTZDdUl0ek94YS13dXFJU29DY0xETWdiVTBiSEEtU1AwNWRkaTVZS2RTRlo5VXNPekhsWllvQ1FMVUg1TThrVjFrdi1XYVFPZDdQMklMVlpDRDcwSzVveFowdXRCMA?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "MerahPutih"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T03:06:31Z"
   },
   {
    "k": "news",
@@ -1230,12 +1208,12 @@
    "name": "detikHOT",
    "av": "",
    "followers": 0,
-   "cap": "Kondisi Kesehatan Putri Patricia Mulai Pulih Usai Operasi Tumor Rahim",
-   "snip": "Kondisi Kesehatan Putri Patricia Mulai Pulih Usai Operasi Tumor Rahim detikHOT Putri Patricia Ungkap Kondisi Usai Operasi Tumor di Dinding Rahim SINDOnews Lifestyle Putri Patricia Ungkap Kondisi Usai Idap Tumor Dinding Rahim: Untung Gak Men",
+   "cap": "Kronologi Nur Afni Octavia Meninggal dan Rencana Natal yang Pupus",
+   "snip": "Kronologi Nur Afni Octavia Meninggal dan Rencana Natal yang Pupus detikHOT Kris Dayanti Kenang Nur Afni Octaviai: Pribadi yang Baik dan Lembut Kompas.com Profil Penyanyi Legendaris Nur Afni Octavia yang Meninggal 15 Desember CNBC Indonesia ",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmk1Ull0VU11LVhoZFNGNHlQME0wcnctMEFPM2NsM1piX3hKQkw5anE1RmZTNDItd1R5aEM4cDVlVUNxWHpnT0VEZmxqdW9icWhqd3NNMlgxdUdfd0J3SkJBT294ZGp1cm1oMUhrV1V0SGl5V0dwZnJWLXM3OWthQXhmOWFQNFFPZmVkdmROMmR1Zm9YZzJ3SHdOazhzRTd3WnBFZ1lxM2JLRjjSAbABQVVfeXFMUFY3dUR4WndKVDItZ0VwdTFMN0VkRGhLVWwwRTltcGRKaUgxNERvbW9zZXJlNjVoZDl0ZDlSNzhLZUk4NmRfLW9xTkVad1hBcmdTTWRudjFYcVhuZDVISEdOSjhTenY1MkpZRzlqSEg4dmFSSGVuZ0I3UUlxVThtc3ZMallvRTlSS20zczJucTdfZ1VjSk56aVduLUc2eU8zOUxub1ZhbXZYck9LaV9walU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVBRYjU3LVdtTFQwNDVfdkxXN05ZSFRyOVVraWs0QUY5YV9RTjF6QzE4X3lKRjNOT1hIZkVWWXFaN0hQVVFFX2MydWJBekcwdEQyNXU1cW56Z2wtaHFLdEM2aG5feldsV3pjQVVDUTU3MUtfTWJVdER5YUV1OE9HRGg2Wm90Z0tfVWx2bk9hbzE5ZlVUSmZKVjRFZi1mNVluLXNNTUxR0gGrAUFVX3lxTE94X2lEWHhDNzZJdXJuMjBSN3NSLVZRTF9sTGJGd3h2TWpYT1pFMHl4bk5XcVF1eXc4Nk5fenZGOVlNeVN0aUYtbmVwaG81Z2VDYmNsLWZtaEtmVUttcGxKMl9yZkNQY0FFak1nWDN5YlZNaXR2NjROR0sySUJVa2Zxajh0Y3RNanZHYWNFVk5MZ3liME5tU3BmbU13QlRHTmx6Znh4YXJIZVd5dw?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1243,8 +1221,8 @@
     "detikHOT"
    ],
    "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T03:04:21Z"
+   "sc": 30,
+   "ts": "2026-12-18T02:09:23Z"
   },
   {
    "k": "news",
@@ -1265,7 +1243,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-18T02:00:09Z"
   },
   {
@@ -1407,7 +1385,7 @@
    "av": "",
    "followers": 0,
    "cap": "Mengenal Stark Solutions di Marvel, Perusahaan Tony Stark yang Jarang Dibahas",
-   "snip": "Mengenal Stark Solutions di Marvel, Perusahaan Tony Stark yang Jarang Dibahas UpStation Media Mengenal Stark Solutions, Perusahaan Konsultan Teknologi Milik Tony Stark Media Indonesia Siapa Itu Stark Solutions di Marvel? Perusahaan Milik To",
+   "snip": "Mengenal Stark Solutions di Marvel, Perusahaan Tony Stark yang Jarang Dibahas UpStation Media Mengenal Stark Solutions, Perusahaan Konsultan Teknologi Milik Tony Stark Media Indonesia Bukan Stark Industries, Ini Asal-usul Stark Solutions ya",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1421,6 +1399,28 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-17T16:12:02Z"
+  },
+  {
+   "k": "news",
+   "u": "IDN Times",
+   "name": "IDN Times",
+   "av": "",
+   "followers": 0,
+   "cap": "Daftar Lagu yang Jadi OST Avengers: Doomsday, AC/DC hingga Sienna Spiro",
+   "snip": "Daftar Lagu yang Jadi OST Avengers: Doomsday, AC/DC hingga Sienna Spiro IDN Times ”Avengers: Doomsday”, Kiamat Nostalgia nan Hampa Kompas.id Adiwira Menguasai Layar Bioskop KONTAN Pengalaman Penonton Nonton Avengers: Doomsday Jam 6 Pagi Kom",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVnVkSU1rTlpfT1R5MC1xbHhtZ0trVHhYWmxUblNHYlVBaVhmSG9sNW5fNWNtWmRpalBfNDdfLUVYWmdpX0phc0VWNHllQ0I3RFpyaC0xOWxnVDdkNmlZc2hReFJSMkJxTkt3OENXWTRGRmE4YzRnWlMwYmM1VE84LUVZZk50WjNpZS01QU9NbGZoUXNLMWd6N09heXdpMG00RFY2RjM0MVpYQ1gtU0xZ0gG0AUFVX3lxTFBkSDItdVBvak82NVM5ZlZqT1kzQ2ZqU3dEeWRiSG4za3NZd0oxRjFlaEFMdkR5RGVpWXFQNWVCQmczS0F5MFR6YzhoeFZ6TnVzT1hIVjhVTUlQVjN0VXAtXzNacTRiaHRFR0phUnBOUFY4U3J5ZktEbDBMdWJZdk0tR041NDJTUVlkNnNCUnByWk81eHhQSDR2WkVaU2hVNUpUazJ1VGVTOElLLVBHeTJ3WEk0UA?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "IDN Times"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-17T16:03:50Z"
   },
   {
    "k": "news",
@@ -1446,50 +1446,6 @@
   },
   {
    "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Eks Mertua Bereaksi Usai Adly Fairuz Ditahan, Anisa Bahar Cerai",
-   "snip": "Eks Mertua Bereaksi Usai Adly Fairuz Ditahan, Anisa Bahar Cerai detikHOT Anisa Bahar Akui Salah Pilih Suami: Trauma, Kini Menyesal Menikah Lagi detikHOT Anisa Bahar Akui Menyesal Menikahi Firmansyah Salambela Usai Bercerai Meski Sempat Berd",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0NTVmlFVWRHaW1FY3dLLUs0eW5QUGJYVlV4R0NLUjl4NEV1M0hFQ0JVeS14aGxzNTU5bW5fT01nV0JDMmVzS3BhUV9EQ3A1N0FWb21qRGJZdVFrS0Z3c1pid3pEZWNjUzhrRFhGbjNFS2dJOTAxanUxczhJa0piZzdBYW84eENxZ2Z2cEt0MFFGRjR1VTVQeXgwOFV0MkllQXfSAacBQVVfeXFMUGZ5ZDR4SGp0aVVyZWowVGRTNVhVS3o3a3M0SjZOUWNiekpkbThrekNpb0JkY2dnY3ZKblJfekJsQTJyWjJ4ZXpsUTZCejNKNzJPYndXSEpkb3lUaTZFUjNfRktXN0pVUHpfR3VudjVHRjdJYnVJWjNGdDl4T0Zkb3NDV1Qyend6Rmo5NmVIRTBLQUk0M0Q5THpydmRpbUpSOTFTOWd0TkU?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-17T15:04:09Z"
-  },
-  {
-   "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Kris Dayanti Kenang Nur Afni Octaviai: Pribadi yang Baik dan Lembut",
-   "snip": "Kris Dayanti Kenang Nur Afni Octaviai: Pribadi yang Baik dan Lembut Kompas.com Kronologi Nur Afni Octavia Meninggal dan Rencana Natal yang Pupus detikHOT Profil Penyanyi Legendaris Nur Afni Octavia yang Meninggal 15 Desember CNBC Indonesia ",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWlNHZDZ5c3d4SS1USmV0TzNBdDFVRldrSDd6WWJGaXJEakhZQ01wV3JzOTdxMU11MXF4UTA3UTR1VjhDV0YwRmluUC1rUGw2dWRncVdSU2VnSFh5enlseWlZSVNLVGpTZjlQUUpuUV9DMGJWdlJWZTV2X3hIZ2hudkpGcFFYWDlzWlhOc0YzUmZvR25weVpfcUtGY2ZLcUFMVzN5b2dwYWZQM2U1QlhWazVxX2xaQ1hoRXhvQg?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-17T14:37:00Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -1512,69 +1468,25 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
    "av": "",
    "followers": 0,
-   "cap": "Greta Gerwig Bela Meryl Streep Isi Suara Aslan di Narnia",
-   "snip": "Greta Gerwig buka suara setelah trailer Narnia: The Magician's Nephew menuai kecaman karena suara Aslan diisi suaranya oleh Meryl Streep.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/17/film-narnia-the-magicians-nephew-2027-1797479965929_169.png?w=360&q=90",
+   "cap": "Saksikan Sinetron Kisah Nyata Siang, Sabtu 19 Desember Pukul 13.30 WIB di Indosiar",
+   "snip": "Saksikan Sinetron Kisah Nyata Siang, Sabtu 19 Desember Pukul 13.30 WIB di Indosiar.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261217200239-220-1440198/greta-gerwig-bela-meryl-streep-isi-suara-aslan-di-narnia",
+   "url": "https://www.liputan6.com/showbiz/read/8355867/saksikan-sinetron-kisah-nyata-siang-sabtu-19-desember-pukul-1330-wib-di-indosiar",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "CNN Indonesia"
+    "Liputan6 Showbiz"
    ],
    "hot": [],
    "sc": 30,
-   "ts": "2026-12-17T13:08:04Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "FOTO: Gemerlap Dunia Sihir Serial Harry Potter Kala Premier",
-   "snip": "Para pemeran serial terbaru HBO, Harry Potter and the Philosopher's Stone, menghadiri pemutaran perdana dunia di London, Inggris, Rabu (16/12).",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/17/harry-potter-premiere-1797497665782_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261217160030-222-1440111/foto-gemerlap-dunia-sihir-serial-harry-potter-kala-premier",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-17T12:00:46Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Member *NSYNC Kecewa Justin Timberlake Tak Tepati Janji untuk Reuni",
-   "snip": "Member grup *NSYNC disebut kecewa terhadap Justin Timberlake yang pernah menjanjikan mereka bisa kembali reuni.",
-   "img": "https://akcdn.detik.net.id/visual/2023/09/13/nsync-1_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261215223904-227-1439314/member-nsync-kecewa-justin-timberlake-tak-tepati-janji-untuk-reuni",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-17T10:00:17Z"
+   "ts": "2026-12-17T09:28:41Z"
   },
   {
    "k": "news",
@@ -1595,30 +1507,30 @@
     "Goal.com"
    ],
    "hot": [],
-   "sc": 30,
+   "sc": 20,
    "ts": "2026-12-17T07:00:00Z"
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
+   "u": "radartvnews",
+   "name": "radartvnews",
    "av": "",
    "followers": 0,
-   "cap": "Saksikan Sinetron Kisah Nyata Siang, Jumat 18 Desember Pukul 13.30 WIB di Indosiar",
-   "snip": "Saksikan sinetron Kisah Nyata Siang, Jumat 18 Desember pukul 13.30 WIB di Indosiar.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
+   "cap": "Luna Maya dan Pemain Film Gak Masuk Akal Bakal Hadir di Lampung, Ajak Penonton Nonton Lebih Awal -",
+   "snip": "Luna Maya dan Pemain Film Gak Masuk Akal Bakal Hadir di Lampung, Ajak Penonton Nonton Lebih Awal - radartvnews Kamal Rasyid Masuk Rumah Sakit Dua Kali Saat Syuting Film Gak Masuk Akal Media Indonesia Luna Maya Hadiri Pemutaran Awal Gak Masu",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8354429/saksikan-sinetron-kisah-nyata-siang-jumat-18-desember-pukul-1330-wib-di-indosiar",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMjNLdDVWRmxzU0oxcG9hcGEtTjEycHJiSFdRYV9hOXoxTkFSTk9hdjI1QW1RcTNMcDZTa3NwczdJSktJdmJhN2ZOVDRGVXNWTGxVS3MtZlBLd1lnbW9iRHMxLS1SM2o4X3REWFVIX2h0bzdzb1hTYXZMLWdSTUZrRTRabURDcXRTY0RwQTRLZGs4N2FoQVRNMFc1VjdIU3puSXViN3pjUUpRUVY3UndJZndrNlh0alNycWdVQ2RWYjJjdlN5NmdsdjU3SdIB0AFBVV95cUxPNkY1aFVTTGV5XzNXR3B6NlFsc2NtVFpjTHgzS0xQSGZKdHl4TUlfMTJ0TlZtMkVLaFdyQzdOQjh4ajVKc2ZjV1hpX2JWZDA1b2lNY0U3U2hvSlpSdHltRTgzRUNxVWdMUmk3TXRoVkswajk5eV9xUjdYTTdRdUhoQUdXMEIzR3lyWWZJRUVfb2JaZ2Z4MzlDUEJHOWQ3bFYyUnotNjloSEZlcFRRWHZreGxSekxnaUdVTlpIMlYyZUs3NUtQcGRzNlp6LUJDRG5T?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Liputan6 Showbiz"
+    "radartvnews"
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-15T11:47:46Z"
+   "ts": "2026-12-15T08:47:08Z"
   },
   {
    "k": "news",
@@ -1649,7 +1561,7 @@
    "av": "",
    "followers": 0,
    "cap": "4 Shio yang Diprediksi Paling Beruntung di Tahun Kambing Api 2027",
-   "snip": "4 Shio yang Diprediksi Paling Beruntung di Tahun Kambing Api 2027 Beautynesia Ramalan Asmara Tahun 2027, Shio Kambing Cocok dengan Siapa? Kompas.com Tahun Kambing Api 2027, Lima Shio Ini Diprediksi Mengalami Kemajuan Karier Pontianak Post 5",
+   "snip": "4 Shio yang Diprediksi Paling Beruntung di Tahun Kambing Api 2027 Beautynesia 5 Shio Diprediksi Lepas dari Kesulitan Keuangan dan Pekerjaan di Tahun Kambing Api 2027 Suara.com Ramalan Asmara Tahun 2027, Shio Kambing Cocok dengan Siapa? Komp",
    "img": "",
    "vid": false,
    "vt": "NEWS",
