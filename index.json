@@ -1,46 +1,20 @@
 {
  "topics": [
   {
-   "t": "Ac Milan",
-   "q": "ac milan",
+   "t": "Urutan Skor Rotten Tomatoes Film Avengers: Doomsday Terburuk!",
+   "q": "Urutan Skor Rotten Tomatoes Film Avengers: Doomsday Terburuk!",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
-    "Google Trends",
     "Portal Berita"
    ],
    "src": [
-    "Google Trends",
-    "Vidio",
-    "Goal.com",
-    "Kompas.com"
+    "detikcom",
+    "CNN Indonesia"
    ],
-   "d": "2026-12-20",
-   "url": "https://www.vidio.com/blog/ac-milan-vs-como-serie-a-2026-27/",
-   "n": "Tempat Nonton AC Milan vs Como – Serie A 2026/27: Duel Papan Atas di San Siro pada Pekan ke-16",
-   "vol": 2000,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Klasemen Leeds Vs Fulham",
-   "q": "klasemen leeds vs fulham",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "Goal.com",
-    "Pontianak Post",
-    "懂球帝"
-   ],
-   "d": "2026-12-20",
-   "url": "https://www.goal.com/id/berita/tonton-leeds-united-vs-fulham-langsung-hari-ini-siapa-yang-menyiarkan-laga-di-tv-dan-melalui-streaming/blt917df69c1cbd166c",
-   "n": "Tonton Leeds United vs Fulham langsung hari ini: Siapa yang menyiarkan laga di TV dan melalui streaming?",
-   "vol": 1000,
-   "vu": "pencarian"
+   "d": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnBsa3NCSXh2RnNINHdycVpSSXNEVVA1UF9MNTJTUUNrREQteGhXaThFOHdTM3lwUXJEaThuREFEMFdKajdyOVR3NlVkbjNWenBRT0xmRklrajBUaXV2amRvMHZPSFg2MzdtbkJQU3p0U1BtSzFxYmVwLXpXY2VkdUJoNFRiZmhTWVBhRE9sWWI0Tlp1V2hMaTU2bUROeUNMY0pV0gGoAUFVX3lxTFAyRS1JYzBvY1Y1RU5BMVhvTXdXS3hVbjZsY3k5WXBsbUYxRDVWSGVaQWZMSkYzRW9RUzBCa2h3cGY4RWMwa3JCV0g5YXM2NUNOOU9oanktM1hqRG5qanQzNDVrSmlzaFM2eVltTXVzek5XbFlvWFFLUnJPSk1fTzRnSEZXZXAxYUIwaThsZ3NOMEM0YTMtMmRBUGtoOUw3ODYzM0hBYWRHWg?oc=5",
+   "n": ""
   },
   {
    "t": "Rumah Katon Bagaskara Kebanjiran Lagi: Hujan Reda tapi Air Malah Naik",
@@ -234,6 +208,50 @@
   },
   {
    "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Kena Skandal, Nama Rong Zishan Dihapus dari Proyek dan Situs Kampus",
+   "snip": "Nama Rong Zishan mulai dihapus dari sejumlah proyek hiburan hingga situs resmi kampusnya usai terseret skandal dugaan pemerkosaan.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/19/rong-zishan-1797665900629_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261219143358-234-1440876/kena-skandal-nama-rong-zishan-dihapus-dari-proyek-dan-situs-kampus",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-19T21:20:21Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "BTS Berduka atas Liang Jiecai: Kami Berdiri Bersama yang Berduka",
+   "snip": "BTS turut berduka atas kematian Liang Jiecai alias Jacky, koki China yang tewas usai dipukuli di New York, AS.",
+   "img": "https://akcdn.detik.net.id/visual/2026/03/20/bts-2026-1773974231620_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261219155758-234-1440898/bts-berduka-atas-liang-jiecai-kami-berdiri-bersama-yang-berduka",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-19T19:00:44Z"
+  },
+  {
+   "k": "news",
    "u": "Antara",
    "name": "Antara",
    "av": "",
@@ -256,157 +274,26 @@
   },
   {
    "k": "news",
-   "u": "Antara",
-   "name": "Antara",
-   "av": "",
-   "followers": 0,
-   "cap": "Memandang ragam ikan hias cantik di Bogor Ornamental Fish Festival",
-   "snip": "ANTARA - Puluhan jenis ikan hias dengan warna dan corak yang memikat meramaikan ajang Bogor Ornamental Fish Festival ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/MEMANDANG-RAGAM-IKAN-HIAS-CANTIK-DI-BOGOR-ORNAMENTAL-FISH-FESTIVAL.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.antaranews.com/video/5929262/memandang-ragam-ikan-hias-cantik-di-bogor-ornamental-fish-festival",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Antara"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-19T15:26:58Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Alisia Rininta dan Harris Vriza Punya Pengalaman Tak Terlupakan Syuting di Pulau Seribu",
-   "snip": "Alisia Rininta dan Harris Vriza syuting sinetron Cahaya Bidadari di banyak kota. Ini nih pengalaman serunya!",
-   "img": "https://cdn0-production-images-kly.akamaized.net/LSaz108fWgVeWTqFKUKGRhaIkK4=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422877/original/096753100_1797690507-photo__1_.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8357190/alisia-rininta-dan-harris-vriza-punya-pengalaman-tak-terlupakan-syuting-di-pulau-seribu",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-19T14:28:27Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Strategi Kemenpar Dorong Music Tourism Sambut Konser BTS Jakarta",
-   "snip": "Konser BTS bertajuk ARIRANG World Tour itu dijadwalkan digelar pada 26, 27, dan 29 Desember 2026 di Stadion Utama Gelora Bung Karno (SUGBK) Jakarta.",
-   "img": "https://akcdn.detik.net.id/visual/2026/04/10/tur-dunia-bts-arirang-dimulai-1775790822569_169.jpeg?w=360&q=90",
+   "cap": "Review Film: Avengers: Doomsday",
+   "snip": "Review film: Avengers: Doomsday memang bukan film Avengers terbaik dalam riwayat, tetapi ia adalah pilihan terbaik MCU di tengah keruntuhan multiverse.",
+   "img": "https://akcdn.detik.net.id/visual/2026/09/10/avengers-doomsday-1788996799509_169.jpeg?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261219164857-227-1440904/strategi-kemenpar-dorong-music-tourism-sambut-konser-bts-jakarta",
+   "url": "https://www.cnnindonesia.com/hiburan/20261218094150-220-1440337/review-film-avengers-doomsday",
    "likes": null,
    "com": 0,
-   "m": 1,
+   "m": 2,
    "src": [
+    "detikcom",
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
-   "ts": "2026-12-19T14:00:21Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Alisia Rininta Sebut Rio Dewanto Sosok yang Kalem",
-   "snip": "Alisia Rininta punya kesan sendiri dengan lawan mainnya, Rio Dewanto, walaupun mereka baru satu proyek bareng, Cahaya Bidadari,",
-   "img": "https://cdn0-production-images-kly.akamaized.net/OkWQup8pEOmlPasRcLz7hnwfnbY=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422863/original/066863400_1797686377-photo.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8357177/alisia-rininta-sebut-rio-dewanto-sosok-yang-kalem",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-19T13:19:37Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "China Cancels Dune: Part Three Premiere Amid Dalai Lama Costume Furore",
-   "snip": "The planned Beijing screening was called off, with reports linking the decision to Timothe Chalamet's Dalai Lama-inspired costume in the film there.",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2125989/china-cancels-dune-part-three-premiere-amid-dalai-lama-costume-furore",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-19T13:00:00Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Review Dune 3",
-   "snip": "Review Dune Part Three: Penutup trilogi Villeneuve tetap istimewa dengan skala, visual, dan audio megah, walau kedodoran dari cerita.",
-   "img": "https://akcdn.detik.net.id/visual/2026/04/08/film-dune-part-three-2026-1775634389949_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261218140847-220-1440492/review-film-dune-part-three",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-19T12:50:19Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "5 Negara yang Sukses dengan Music Tourism",
-   "snip": "Lewat konser, bukan hanya ada penonton, tetapi juga wisatawan dan perputaran ekonomi yang menyertainya.",
-   "img": "https://akcdn.detik.net.id/visual/2026/03/22/army-larut-emosi-menyambut-konser-comeback-bts-1774153277895_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261219141213-227-1440872/5-negara-yang-sukses-dengan-music-tourism",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-19T12:15:19Z"
+   "sc": 48,
+   "ts": "2026-12-18T13:00:20Z"
   },
   {
    "k": "news",
@@ -453,6 +340,160 @@
    "hot": [],
    "sc": 48,
    "ts": "2026-12-18T10:00:23Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Eks Suami Bantah Bersikap Barbar, Ngaku Gak Diizinkan Kerja oleh Anisa Bahar",
+   "snip": "Eks Suami Bantah Bersikap Barbar, Ngaku Gak Diizinkan Kerja oleh Anisa Bahar detikHOT Anisa Bahar Akui Salah Pilih Suami: Trauma, Kini Menyesal Menikah Lagi detikHOT Anisa Bahar Ungkap Alasan Gugat Cerai, Mental Terganggu akibat Sikap Suami",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGZwZDNOclBxaHFYbGQxbmhlQi1CcE0xaWZWcFhjeV9GUkkza0JhQ0RFZ1RsY0RWdkpXZzBXcHdiOFdlYi12ZHRGdkZZZF9Fd3RfYWpmMWdKYnZ5c21pMC1YUS0wMzE1VngxS1ZITFhGZ1JISlJHUW9YZjBFTXQxV1hPWndnNTlkYklvaWUyNlMzX1g4ekl0LVJpMmlmRTJFTkVldVhEWVEzT2t2VTlDVHhtONIBuAFBVV95cUxNbmhGR3BWc05VVHZ2TnZHdlJ6cXRkaGFwOWtlOGN0SGY0c0ZWaFNBRHl5ZUU3a3V6QURlMGtRTk1CYkVabXJncFJWQjd2Mlk4RWtrY2tCVGE2aThGTGtNQXlQaWpYT2lieGpFNl92M0F4V3BkMWpTeThFaUs5Skw3cG5nOVJ5VTRXYlVWRFBObzlXNDF6SE1sb2NLZDlGU1k3VW44TmdEby1SNThqMklrRjZiaXEwMHcy?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-19T15:00:08Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Alisia Rininta dan Harris Vriza Punya Pengalaman Tak Terlupakan Syuting di Pulau Seribu",
+   "snip": "Alisia Rininta dan Harris Vriza syuting sinetron Cahaya Bidadari di banyak kota. Ini nih pengalaman serunya!",
+   "img": "https://cdn0-production-images-kly.akamaized.net/LSaz108fWgVeWTqFKUKGRhaIkK4=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422877/original/096753100_1797690507-photo__1_.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8357190/alisia-rininta-dan-harris-vriza-punya-pengalaman-tak-terlupakan-syuting-di-pulau-seribu",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-19T14:28:27Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Strategi Kemenpar Dorong Music Tourism Sambut Konser BTS Jakarta",
+   "snip": "Konser BTS bertajuk ARIRANG World Tour itu dijadwalkan digelar pada 26, 27, dan 29 Desember 2026 di Stadion Utama Gelora Bung Karno (SUGBK) Jakarta.",
+   "img": "https://akcdn.detik.net.id/visual/2026/04/10/tur-dunia-bts-arirang-dimulai-1775790822569_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261219164857-227-1440904/strategi-kemenpar-dorong-music-tourism-sambut-konser-bts-jakarta",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-19T14:00:21Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Alisia Rininta Sebut Rio Dewanto Sosok yang Kalem",
+   "snip": "Alisia Rininta punya kesan sendiri dengan lawan mainnya, Rio Dewanto, walaupun mereka baru satu proyek bareng, Cahaya Bidadari,",
+   "img": "https://cdn0-production-images-kly.akamaized.net/OkWQup8pEOmlPasRcLz7hnwfnbY=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422863/original/066863400_1797686377-photo.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8357177/alisia-rininta-sebut-rio-dewanto-sosok-yang-kalem",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-19T13:19:37Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "China Cancels Dune: Part Three Premiere Amid Dalai Lama Costume Furore",
+   "snip": "The planned Beijing screening was called off, with reports linking the decision to Timothe Chalamet's Dalai Lama-inspired costume in the film there.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2125989/china-cancels-dune-part-three-premiere-amid-dalai-lama-costume-furore",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-19T13:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Review Dune 3",
+   "snip": "Review Dune Part Three: Penutup trilogi Villeneuve tetap istimewa dengan skala, visual, dan audio megah, walau kedodoran dari cerita.",
+   "img": "https://akcdn.detik.net.id/visual/2026/04/08/film-dune-part-three-2026-1775634389949_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261218140847-220-1440492/review-film-dune-part-three",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-19T12:50:19Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "5 Negara yang Sukses dengan Music Tourism",
+   "snip": "Lewat konser, bukan hanya ada penonton, tetapi juga wisatawan dan perputaran ekonomi yang menyertainya.",
+   "img": "https://akcdn.detik.net.id/visual/2026/03/22/army-larut-emosi-menyambut-konser-comeback-bts-1774153277895_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261219141213-227-1440872/5-negara-yang-sukses-dengan-music-tourism",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-19T12:15:19Z"
   },
   {
    "k": "news",
@@ -695,28 +736,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-19T08:20:15Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Mantan Suami Akui Pisah, Bantah Tuduhan Negatif Anisa Bahar",
-   "snip": "Mantan Suami Akui Pisah, Bantah Tuduhan Negatif Anisa Bahar detikHOT Anisa Bahar Akui Salah Pilih Suami: Trauma, Kini Menyesal Menikah Lagi detikHOT Anisa Bahar Ungkap Alasan Gugat Cerai, Mental Terganggu akibat Sikap Suami SINDOnews Lifest",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGJZUE4tYXN4M3JLZ1N4aU9CRjFMZnMtaFFIOEMteWxWVEc4T1hKT21YeGh5YjdtaDhEOC1QNmxLWU9OTEh5R1ZwUzhLV0loSkgyQmpSbUZIS0hFLXJjOTVWejdqNG10RVd5SjJvdVo3WVNxUUVOelVaU1VLdDZVM3M4LTBnYVpPMmxRRDZzUkRVR1BoSGJtb19EaGnSAaIBQVVfeXFMT0FKNWVRSWc1RXhMYW9ES1lReVlyZE5PZWNVa0I4LURhM0FMbHRtZXVMaUtSQjZSTDdxbUZhdGFtdGpvQldRSUo2c1VpWWlSYmhidlIxOE5qeWJVSm1XMXVzb3kxa3dpYXZQMWxHekJqRmNlbG5jdjg3Vm5lUnJRamNmWjVfVzFIeHdpZDY4WXNyX0hYZ0hUQUVTd0g5U29jMDJn?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-19T08:07:02Z"
   },
   {
    "k": "news",
@@ -989,7 +1008,7 @@
    "av": "",
    "followers": 0,
    "cap": "Awas Jebakan Nonton Avengers: Doomsday Gratis di IndoXXI dan LK21",
-   "snip": "Awas Jebakan Nonton Avengers: Doomsday Gratis di IndoXXI dan LK21 detikInet Biaya Langganan Nonton Film Legal Termurah, Bukan di LK21 dan Indoxxi Kabar24 Waspada Link Streaming Palsu Avengers: Doomsday, Ancaman Malware Mengintai Media Indon",
+   "snip": "Awas Jebakan Nonton Avengers: Doomsday Gratis di IndoXXI dan LK21 detikInet Avengers Doomsday Dicatut dalam Tautan Streaming Palsu JournalArta",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1047,28 +1066,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-18T23:00:00Z"
-  },
-  {
-   "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Daftar Karakter yang Tewas dan Selamat di Avengers: Doomsday",
-   "snip": "Daftar Karakter yang Tewas dan Selamat di Avengers: Doomsday detikcom ”Avengers: Doomsday”, Kiamat Nostalgia nan Hampa Kompas.id Adiwira Menguasai Layar Bioskop KONTAN Pengalaman Penonton Nonton Avengers: Doomsday Jam 6 Pagi Kompas.com 5 Lo",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNlVxMnRpR3JWTXpJdWtnRVY5b1BDUzRpYjM0ZUM2WjNXUGNUU1l1a29uSDhSRlJpNWJQbTNudkdKVlZfZ1dNR0lnYkFTaWdHM0o0YUlxaG00dDNXcnRYNEV2WlRvWEd4cDN2eV9qMzJtODJyamFIY0RPaFIwaDlNUkFPVHdQaG90RXdoS1hNdXhqOUU1VktaWWJpSG5VUnhTN1Zj0gGoAUFVX3lxTE55VTM3blhsV282R2hhdEtCT0s5OEJXOFd1a2dpU01kckVSR1c5YVcyaS1vY0tZY1hvNGx4a012Q2dnakdfRWJ3a3hWTE9jMnJOU3NKdTJPX0ZsM3J2MTZQaENkOTJJeFB4WGpTR1I4cUlEUEpLU19zbkhMa2hWWXhhSGhlazlMejZYZnNmZ0lZemE0ZWM1dGpiOWRPSzNUMVBHUThxNDF3VA?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-18T22:35:52Z"
   },
   {
    "k": "news",
@@ -1230,28 +1227,6 @@
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Review Film: Avengers: Doomsday",
-   "snip": "Review film: Avengers: Doomsday memang bukan film Avengers terbaik dalam riwayat, tetapi ia adalah pilihan terbaik MCU di tengah keruntuhan multiverse.",
-   "img": "https://akcdn.detik.net.id/visual/2026/09/10/avengers-doomsday-1788996799509_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261218094150-220-1440337/review-film-avengers-doomsday",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-18T13:00:20Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
    "cap": "Letitia Wright Akui Adegan Pertarungannya di Doomsday Banyak Dibuang",
    "snip": "Letitia Wright mengakui adegan pertarungannya di Avengers: Doomsday banyak dibuang.",
    "img": "https://akcdn.detik.net.id/visual/2021/11/11/letitia-wright_169.jpeg?w=360&q=90",
@@ -1311,50 +1286,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-18T11:06:00Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Drama Dylan Wang dan Li Qin Terancam Ditunda Imbas Kasus Rong Zishan",
-   "snip": "Skandal yang menyeret nama Rong Zishan membuat drama baru Dylan Wang dan Li Qin, Live Long and Prosper terancam ditunda.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/18/rong-zishan-1797573928290_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261218130730-220-1440437/skandal-rong-zishan-ancam-drama-live-long-and-prosper-dylan-wang",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-18T09:02:05Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Usai Suzume, Makoto Shinkai Siapkan Window Between Us Tayang 2027",
-   "snip": "Makoto Shinkai siapkan Window Between Us, film anime baru setelah Suzume, untuk tayang 2027 di bioskop.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/18/film-anime-window-between-us-1797568526191_169.webp?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261218113638-220-1440398/usai-suzume-makoto-shinkai-siapkan-window-between-us-tayang-2027",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-18T08:00:15Z"
   },
   {
    "k": "news",
@@ -1507,7 +1438,7 @@
     "UNTIRTA | Universitas Sultan Ageng Tirtayasa"
    ],
    "hot": [],
-   "sc": 30,
+   "sc": 20,
    "ts": "2026-12-17T18:57:58Z"
   },
   {
@@ -1534,28 +1465,6 @@
   },
   {
    "k": "news",
-   "u": "Link Sumsel",
-   "name": "Link Sumsel",
-   "av": "",
-   "followers": 0,
-   "cap": "Ribuan Warga Keban I Muba Tumpah Ruah Saksikan Raja Dangdut Rhoma Irama & Soneta di Hajatan H.Sapri Manap",
-   "snip": "Ribuan Warga Keban I Muba Tumpah Ruah Saksikan Raja Dangdut Rhoma Irama & Soneta di Hajatan H.Sapri Manap Link Sumsel Raja Dangdut H Rhoma Irama & Soneta Tampil di Hajatan H.Sapri Manap di Keban I Muba SumselPost Warga Desa Keban 1 Tak Meny",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcWlSQ2hHMHdpQ29nNjVOZ3BGdkRteWVlR2g3clJkQzVDMWw1UU1Zd1dKZFRfODUtb0VTSHBIRE13RldpcHh3YW83SVlGekRZaWduTjhfWDlubkVBUlJlTy1mVWdYMGpkMnJLM3AwX1cwZ2xpaVRVcTc3OW9DWmZORUxuWGJMQmRSN2IxeXRKT1dpQW4yTk51LUFHLUh1WVFWUWNDWk5tX3ptVGVWRHk0S2FOakRXdlczd0xFUUsyU2huQ3JvS2c?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Link Sumsel"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-17T13:01:31Z"
-  },
-  {
-   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -1575,6 +1484,28 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-12-17T09:28:41Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "7 Artis Pilih Jalur Karier Baru Demi Bertahan Hidup",
+   "snip": "7 Artis Pilih Jalur Karier Baru Demi Bertahan Hidup detikHOT",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXhIRGFlTG5hUGdRX2ZVZnZKM3dDT1lGZHg5T1BKdmpzRkF5b1oxVE54R2hZSktqWjM3UlZ0Q29PMzZRVG50aWNpV2pmeVdILXd4LUJISGJCQjJlYXBkaEdNcXRVcnJpdzZmcmh2TDhydFUyR0ppRktqRGlmV0wyS0EwM1RXdVc0dnBiM0RIcGVBeGPSAZgBQVVfeXFMTndLTTl4bGpPdno2X1llWE8tMV9BVkhSRjlycnpFQ2NaUDM2WlVnYmFPdUxLYWNLM3pDQXhDT1FabnVoY1JzTzJObm1OeVlqOGlKZmU2TUFQR0VZeThsMEJ4T2ZPVE1ZZGU3b0s2VEJIcl9iSFJmOVVOd0hqa3ptbGhwM2JrX0MxTWhsSDlmNldFOXZWaERHT00?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-16T02:09:01Z"
   },
   {
    "k": "news",
