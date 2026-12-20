@@ -1,8 +1,8 @@
 {
  "topics": [
   {
-   "t": "Genoa Vs",
-   "q": "genoa vs",
+   "t": "Pierre-Emerick Aubameyang",
+   "q": "pierre-emerick aubameyang",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
@@ -11,19 +11,19 @@
    ],
    "src": [
     "Google Trends",
+    "Kompas.com",
     "Goal.com",
-    "Tribunjambi.com",
-    "Jawa Pos"
+    "BeritaSatu.com"
    ],
-   "d": "2026-12-20",
-   "url": "https://www.goal.com/id/berita/saksikan-genoa-vs-udinese-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-live-streaming/bltde635aaa2ed7b052",
-   "n": "Saksikan Genoa vs Udinese hari ini: siapa yang menyiarkan pertandingan di TV dan live streaming?",
-   "vol": 2000,
+   "d": "2026-12-21",
+   "url": "https://bola.kompas.com/read/2026/12/20/15131438/prediksi-skor-dan-line-up-deportivo-a-coruna-vs-real-madrid-di-liga-spanyol?page=all",
+   "n": "Prediksi Skor dan Line Up Deportivo A Coruna Vs Real Madrid di Liga Spanyol",
+   "vol": 500,
    "vu": "pencarian"
   },
   {
-   "t": "Panathinaikos",
-   "q": "panathinaikos",
+   "t": "Napoli Vs Atalanta",
+   "q": "napoli vs atalanta",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
@@ -32,52 +32,15 @@
    ],
    "src": [
     "Google Trends",
-    "BeritaJejaring.co.id",
-    "www.paobc.gr",
-    "skweek.com"
+    "Virgilio",
+    "Inter.it",
+    "Goal.com"
    ],
-   "d": "2026-12-20",
-   "url": "https://beritajejaring.co.id/panathinaikos-bangkit-munich-zvezda",
-   "n": "Panathinaikos Bangkit di Munich Usai Takluk dari Zvezda",
+   "d": "2026-12-21",
+   "url": "https://www.virgilio.it/sport/inter-chivu-sorride-in-attacco-ma-la-difesa-resta-un-rebus-prima-della-supercoppa-985116",
+   "n": "Inter-Lecce 5-1: attacco travolgente, ma dietro è ancora allarme verso la Lazio",
    "vol": 200,
    "vu": "pencarian"
-  },
-  {
-   "t": "Klasemen Sunderland Vs Crystal Palace",
-   "q": "klasemen sunderland vs crystal palace",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "Goal.com",
-    "Pontianak Post",
-    "IDN Times"
-   ],
-   "d": "2026-12-20",
-   "url": "https://www.goal.com/id/berita/saksikan-sunderland-vs-crystal-palace-secara-langsung-hari-ini-di-mana-laga-disiarkan-di-tv-dan-melalui-streaming/blt7fd979c4f3bf25f9",
-   "n": "Saksikan Sunderland vs Crystal Palace secara langsung hari ini: Di mana laga disiarkan di TV dan melalui streaming?",
-   "vol": 5000,
-   "vu": "pencarian"
-  },
-  {
-   "t": "DKI siapkan rekayasa cuaca jelang konser BTS",
-   "q": "DKI siapkan rekayasa cuaca jelang konser BTS",
-   "cat": "Musik",
-   "reg": "ID",
-   "ch": [
-    "Portal Berita"
-   ],
-   "src": [
-    "Antara",
-    "Liputan6"
-   ],
-   "d": "2026-12-20",
-   "url": "https://www.antaranews.com/berita/5930009/dki-siapkan-rekayasa-cuaca-jelang-konser-bts",
-   "n": ""
   },
   {
    "t": "Djalu Anak Irfan Hakim Jatuh dan Tertimpa Kuda Saat Kejurnas Equestrian 2026, Jalani Operasi",
@@ -131,29 +94,6 @@
  "posts": [
   {
    "k": "news",
-   "u": "Antara",
-   "name": "Antara",
-   "av": "",
-   "followers": 0,
-   "cap": "DKI siapkan rekayasa cuaca jelang konser BTS",
-   "snip": "Pemerintah Provinsi (Pemprov) DKI Jakarta menyiapkan rekayasa cuaca atau operasi modifikasi cuaca (OMC) menjelang ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/02/07/BTS.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5930009/dki-siapkan-rekayasa-cuaca-jelang-konser-bts",
-   "likes": null,
-   "com": 0,
-   "m": 2,
-   "src": [
-    "Antara",
-    "Liputan6"
-   ],
-   "hot": [],
-   "sc": 68,
-   "ts": "2026-12-20T15:45:17Z"
-  },
-  {
-   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -174,6 +114,28 @@
    "hot": [],
    "sc": 58,
    "ts": "2026-12-20T05:37:32Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Ini Kata Penonton Pertama Serial Harry Potter",
+   "snip": "Review penonton awal serial Harry Potter banyak yang positif, walau ada yang menilai mubazir.",
+   "img": "https://akcdn.detik.net.id/visual/2026/03/26/serial-harry-potter-and-the-philosophers-stone-1774498969706_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261218063337-220-1440265/reaksi-awal-penonton-serial-harry-potter-positif-meski-ada-ragu",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-20T19:00:22Z"
   },
   {
    "k": "news",
@@ -226,7 +188,7 @@
    "av": "",
    "followers": 0,
    "cap": "Polemik soal Dalai Lama hingga Film Dune Ditarik Tayang dari China",
-   "snip": "Polemik soal Dalai Lama hingga Film Dune Ditarik Tayang dari China detikNews Promosi Dune: Part Three di China Dibatalkan, Diduga Terkait Kontroversi IDN Times Singgung Dalai Lama, Dune: Part Three di China Batal Tayang Perdana CNBC Indones",
+   "snip": "Polemik soal Dalai Lama hingga Film Dune Ditarik Tayang dari China detikNews Kontroversi Film Dune di China, Ini Sikap Beijing soal Dalai Lama detikNews Singgung Dalai Lama, Dune: Part Three di China Batal Tayang Perdana CNBC Indonesia Prom",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -262,116 +224,6 @@
    "hot": [],
    "sc": 50,
    "ts": "2026-12-20T14:30:11Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Alasan Haru di Balik Keputusan Uus Jalani Vasektomi",
-   "snip": "Alasan Haru di Balik Keputusan Uus Jalani Vasektomi detikHOT Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUldjZW9qVUdIX0phMHY3Uk53RWZHQzVRa3E3ZDNURlAzMnFEZndoblBybjM3MmZLdWFSTG0zMHl6elM2RDRBRVRZTUNrVGpWM0RLREYyRkVGUjlIejE1TnZXLXNkUEJGSDVqNHBxQ1pkd2ZUWExLbWstQ0s1bHFRUXpRcDB2ZHJzQm85STluNTJySnPSAZgBQVVfeXFMUExHRS03R1BiVE9DNEREUjNFZWRZaDkyNUNjNmtGelEwUlRrWXIzUnNxcWxidHp0bTg0MnJ6NVlaR1ZPZGFSUUhfN2p1WXRMWmU3TUFTZkIxb01yc3RFM0djelY5RXIwX1lrbnJybEkzcWlOU1NOT0dOM2RqZG92Vkd4LS0tazhuNzZ5N3F6MFk5bjZEOTk4NDU?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-20T13:02:45Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Tanah Diduga Dijual Diam-diam, Farel Prayoga Ambil Sikap soal Keluarga",
-   "snip": "Penyanyi Farel Prayoga dikabarkan membatasi komunikasi dengan keluarganya menyusul mencuatnya dugaan penjualan sejumlah aset miliknya tanpa izin.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/11/farel-prayoga-1796963015378_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261220190637-234-1441158/tanah-diduga-dijual-diam-diam-farel-prayoga-ambil-sikap-soal-keluarga",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-20T12:32:53Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6",
-   "name": "Liputan6",
-   "av": "",
-   "followers": 0,
-   "cap": "Pohon Natal Daur Ulang Hiasi Festival Jakarta 500 Tree of Lights",
-   "snip": "Festival Jakarta 500: Tree of Lights digelar di Taman Lapangan Banteng, Jakarta Pusat, Minggu (20/12/2026). Kegiatan ini dimeriahkan dengan kompetisi merangkai pohon Natal dari bahan daur ulang yang diikuti sekitar 50 tim komunitas. Para pe",
-   "img": "https://cdn1-production-images-kly.akamaized.net/-jSrL_kVTrBC-txdjceW9_S6S_Q=/0x0:3000x2000/673x379/filters:quality(75):strip_icc():format(webp):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,573,20,0)/kly-media-production/medias/9423232/original/065006900_1797769018-0L5A1178.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/photo/read/8357479/pohon-natal-daur-ulang-hiasi-festival-jakarta-500-tree-of-lights",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-20T12:17:18Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Sinopsis Amazing Spider-Man 2, Bioskop Trans TV 20 Desember 2026",
-   "snip": "Jadwal Bioskop Trans TV hari ini (20 Desember) The Amazing Spider-Man 2, Berikut sinopsis The Amazing Spider-Man 2 Andrew Garfield.",
-   "img": "https://akcdn.detik.net.id/visual/2022/12/12/film-the-amazing-spider-man-2-2014-2_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261218090702-220-1440310/sinopsis-amazing-spider-man-2-bioskop-trans-tv-20-desember-2026",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-20T11:00:36Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Rating Kritikus Nyungsep, Avengers Doomsday Tetap Disuka Fans",
-   "snip": "Avengers: Doomsday mendapat respons bertolak belakang antara kritikus dan penonton.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/11/doctor-doom-1796975705330_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261219170553-220-1440907/rating-kritikus-nyungsep-avengers-doomsday-tetap-disuka-fans",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-20T11:00:05Z"
   },
   {
    "k": "news",
@@ -418,6 +270,116 @@
    "hot": [],
    "sc": 48,
    "ts": "2026-12-19T06:09:50Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Alasan Haru di Balik Keputusan Uus Jalani Vasektomi",
+   "snip": "Alasan Haru di Balik Keputusan Uus Jalani Vasektomi detikHOT Lihat judul & perspektif lainnya di Google Berita",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUldjZW9qVUdIX0phMHY3Uk53RWZHQzVRa3E3ZDNURlAzMnFEZndoblBybjM3MmZLdWFSTG0zMHl6elM2RDRBRVRZTUNrVGpWM0RLREYyRkVGUjlIejE1TnZXLXNkUEJGSDVqNHBxQ1pkd2ZUWExLbWstQ0s1bHFRUXpRcDB2ZHJzQm85STluNTJySnPSAZgBQVVfeXFMUExHRS03R1BiVE9DNEREUjNFZWRZaDkyNUNjNmtGelEwUlRrWXIzUnNxcWxidHp0bTg0MnJ6NVlaR1ZPZGFSUUhfN2p1WXRMWmU3TUFTZkIxb01yc3RFM0djelY5RXIwX1lrbnJybEkzcWlOU1NOT0dOM2RqZG92Vkd4LS0tazhuNzZ5N3F6MFk5bjZEOTk4NDU?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-20T13:02:45Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Tanah Diduga Dijual Diam-diam, Farel Prayoga Ambil Sikap soal Keluarga",
+   "snip": "Penyanyi Farel Prayoga dikabarkan membatasi komunikasi dengan keluarganya menyusul mencuatnya dugaan penjualan sejumlah aset miliknya tanpa izin.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/11/farel-prayoga-1796963015378_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261220190637-234-1441158/tanah-diduga-dijual-diam-diam-farel-prayoga-ambil-sikap-soal-keluarga",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-20T12:32:53Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6",
+   "name": "Liputan6",
+   "av": "",
+   "followers": 0,
+   "cap": "Pohon Natal Daur Ulang Hiasi Festival Jakarta 500 Tree of Lights",
+   "snip": "Festival Jakarta 500: Tree of Lights digelar di Taman Lapangan Banteng, Jakarta Pusat, Minggu (20/12/2026). Kegiatan ini dimeriahkan dengan kompetisi merangkai pohon Natal dari bahan daur ulang yang diikuti sekitar 50 tim komunitas. Para pe",
+   "img": "https://cdn1-production-images-kly.akamaized.net/-jSrL_kVTrBC-txdjceW9_S6S_Q=/0x0:3000x2000/673x379/filters:quality(75):strip_icc():format(webp):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,573,20,0)/kly-media-production/medias/9423232/original/065006900_1797769018-0L5A1178.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/photo/read/8357479/pohon-natal-daur-ulang-hiasi-festival-jakarta-500-tree-of-lights",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-20T12:17:18Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Sinopsis Amazing Spider-Man 2, Bioskop Trans TV 20 Desember 2026",
+   "snip": "Jadwal Bioskop Trans TV hari ini (20 Desember) The Amazing Spider-Man 2, Berikut sinopsis The Amazing Spider-Man 2 Andrew Garfield.",
+   "img": "https://akcdn.detik.net.id/visual/2022/12/12/film-the-amazing-spider-man-2-2014-2_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261218090702-220-1440310/sinopsis-amazing-spider-man-2-bioskop-trans-tv-20-desember-2026",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-20T11:00:36Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Rating Kritikus Nyungsep, Avengers Doomsday Tetap Disuka Fans",
+   "snip": "Avengers: Doomsday mendapat respons bertolak belakang antara kritikus dan penonton.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/11/doctor-doom-1796975705330_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261219170553-220-1440907/rating-kritikus-nyungsep-avengers-doomsday-tetap-disuka-fans",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-20T11:00:05Z"
   },
   {
    "k": "news",
@@ -484,6 +446,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-20T09:52:03Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6",
+   "name": "Liputan6",
+   "av": "",
+   "followers": 0,
+   "cap": "Antisipasi Hujan Saat Konser BTS, Pramono Siapkan Modifikasi Cuaca",
+   "snip": "Konser BTS akan digelar di GBK pada 26, 27, dan 29 Desember 2026.",
+   "img": "https://cdn0-production-images-kly.akamaized.net/gpPiJDrfxyurG-7-6UdLLHNyl-8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9408991/original/022822100_1796022350-IMG_4924.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/news/read/8357438/antisipasi-hujan-saat-konser-bts-pramono-siapkan-modifikasi-cuaca",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-20T09:46:50Z"
   },
   {
    "k": "news",
@@ -668,7 +652,7 @@
    "av": "",
    "followers": 0,
    "cap": "Avengers: Doomsday Libas Dune: Part Three Hampir 4 Kali Lipat",
-   "snip": "Avengers: Doomsday Libas Dune: Part Three Hampir 4 Kali Lipat detikcom Avengers: Doomsday Geser Rekor Pendapatan Hari Pertama Spider-Man: Brand New Day Kompas.com Kecintaan Timothee Chalamet pada sepak bola: Kisah di balik obsesi bintang Du",
+   "snip": "Avengers: Doomsday Libas Dune: Part Three Hampir 4 Kali Lipat detikcom Avengers: Doomsday Geser Rekor Pendapatan Hari Pertama Spider-Man: Brand New Day Kompas.com Review Film: Dune: Part Three CNN Indonesia Avengers: Doomsday Raup Rp 1,32 T",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -726,28 +710,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-20T02:09:02Z"
-  },
-  {
-   "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Calo Tiket Konser K-Pop Wara-wiri di Indonesia, Membership Gak Mempan",
-   "snip": "Calo Tiket Konser K-Pop Wara-wiri di Indonesia, Membership Gak Mempan detikcom Calo Pasang Harga Selangit! Tiket Konser BTS Rp 30 Juta, Coldplay Rp 60 Juta! detikcom Sejarah Praktik Calo Tiket Konser di Dunia detikcom",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUDNoVWlkX3Qta3ZjcVRXbC1OZldVY0hBUTB0dllzSVhGb056d3o3eTZ4SG9ua2dtVWN2enpYNkRwakxadDNndVNFMVdZN2trTExzNjhORW1VZHBkVGVyeGtpai1PWUp6Wi15UnF5M0VsbENrQnVrSHhCVEp0VE9uYVNSNWF2QWswSU9hcUpPbl9rU21lUHI0LU0zeWxOTjRMbFBiTDk4bGpyVHJ6Wk05dGNReEIyM1nSAbwBQVVfeXFMUDd0ZkoyTkVFQ1dTUHRSTi1vUU9GVFcybEozYnpXZGJkdFJROGliRTU1NlBuOWhPZGU0TVowZDh0M2I5b0xXbXk2d0FLVnMzTkxKMzhTcXptRzBkTk1xaTJDd3RmMVRscVRqU3NsWURhWE1FOHBBRnRRUjhZcnhXVGJVN3UzbVVGbzFWUzRubWt5dnRmS1dqNU9LN0puNVJMQUhHLU5vaC1pdFVRMVNONkotVkdMa2k5ZXRYVlk?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-20T02:01:23Z"
   },
   {
    "k": "news",
@@ -888,7 +850,7 @@
    "av": "",
    "followers": 0,
    "cap": "Laguku - Erie Suzan",
-   "snip": "Laguku - Erie Suzan Trans TV Kejora Show Hadirkan Panggung Musik Lintas Genre cwibc.co.id Kejora Show Hadirkan Lesti Kejora dan Rizky Billar Limapagi Kejora Show Hadirkan Kolaborasi Musik Lintas Genre Peradaban.id Kejora Show Hadirkan Kolab",
+   "snip": "Laguku - Erie Suzan Trans TV Kejora Show Hadirkan Panggung Musik Lintas Genre cwibc.co.id Kejora Show Hadirkan Lesti Kejora dan Rizky Billar Limapagi Kejora Show Hadirkan Musik Lintas Genre untuk Keluarga Demokratis.co.id Kejora Show Hadirk",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -944,8 +906,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-19T19:00:44Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Urutan Skor Rotten Tomatoes Film Avengers: Doomsday Terburuk!",
+   "snip": "Urutan Skor Rotten Tomatoes Film Avengers: Doomsday Terburuk! detikcom Penjelasan Ending dan Post-Credits Scene Avengers: Doomsday CNN Indonesia Adiwira Menguasai Layar Bioskop KONTAN 5 Fakta Doctor Doom, Villain Marvel yang Kecerdasannya B",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnBsa3NCSXh2RnNINHdycVpSSXNEVVA1UF9MNTJTUUNrREQteGhXaThFOHdTM3lwUXJEaThuREFEMFdKajdyOVR3NlVkbjNWenBRT0xmRklrajBUaXV2amRvMHZPSFg2MzdtbkJQU3p0U1BtSzFxYmVwLXpXY2VkdUJoNFRiZmhTWVBhRE9sWWI0Tlp1V2hMaTU2bUROeUNMY0pV0gGoAUFVX3lxTFAyRS1JYzBvY1Y1RU5BMVhvTXdXS3hVbjZsY3k5WXBsbUYxRDVWSGVaQWZMSkYzRW9RUzBCa2h3cGY4RWMwa3JCV0g5YXM2NUNOOU9oanktM1hqRG5qanQzNDVrSmlzaFM2eVltTXVzek5XbFlvWFFLUnJPSk1fTzRnSEZXZXAxYUIwaThsZ3NOMEM0YTMtMmRBUGtoOUw3ODYzM0hBYWRHWg?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-19T15:01:26Z"
   },
   {
    "k": "news",
@@ -968,6 +952,28 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-19T14:28:27Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Jill Gladys Gugat Harta Gana-gini dari Billy Soelaiman?",
+   "snip": "Jill Gladys Gugat Harta Gana-gini dari Billy Soelaiman? detikHOT Jill Gladys Gugat Cerai Suami Setelah 7 Tahun Menikah detikHOT Masuk Tahap Mediasi, Begini Perkembangan Gugatan Cerai Jill Gladys SINDOnews Lifestyle Tujuh Tahun Menikah, Jill",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3hnbkN1N3VUUzVOM3ZwcTZ5Mjl2Yno4SjdMc2RYMzlsOWRITTNxalljRDFsdllBck5CTjB2U0VFS21TMVFzTWNGTWFyRTdDelZEc0MwWG1jdzNMd1RFMFZEZDF0amFRMXpLbGlqQVAtYjlTZ21IWXhXcmlRSU5ick9obGFvUDdOazlGaUk4X1BVem9tRVQ00gGcAUFVX3lxTE55ckRCeXpPdDluVm9EUm1fV2lzazVSM3VERDcwOEFaZVkxbnhUSzZkMGNoQ2NURnJXbG4tNVh5ei1pS1NnR1M0Q3ZwNEYtWmFidXltOWVfbnlkU01sRVFITFhfbDdiSmM3SG95V0lBUmdpVTcyMW1LQmRsaE5lWHZfNnY1NHFkTzhKRndnTlpCb0dVbnJydlY5bWdFRA?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-19T14:05:15Z"
   },
   {
    "k": "news",
@@ -1147,28 +1153,6 @@
   },
   {
    "k": "news",
-   "u": "Wolipop",
-   "name": "Wolipop",
-   "av": "",
-   "followers": 0,
-   "cap": "Jason Statham Susul Tunangan Rosie Huntington-Whiteley Jadi Model Burberry",
-   "snip": "Jason Statham Susul Tunangan Rosie Huntington-Whiteley Jadi Model Burberry Wolipop",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS1gxV2ZBajhpcEg5bDF2N2s3akxjbGJfWC11QmNuX2JSZ0Zid0ZLNG13MFlFWlRGWXc2YVFONGs3ZXc0Q3FoWHFpdk5jTTV4YTNCR0NQeEwyb3ktR09rdHRNWWNMejZabnZTTFBmeUVjVHVqTFVpZUhJUmhwejdlRnhCNDNoTEZvUFYzd3lCLXBUX3NuRFRGT2QtOEcxNExSTHBoa1VlRTFpRTdfRDB3ajhRNUtqYjhIX1BuaG5LdHPSAcYBQVVfeXFMUFRXa1pNVkd6aFcxWHJuTThFc1BYUEJWRlM2YWJBeXhPcUR6ek5yZmlzYWtiNEFBbWRnaUJDLXBvQ1RnMERkNWJYQ1prT3Y3cDRmeEhJTmFrcVMtdWNoeEQxbHFaNEs1eHEzSGNxd0NTZzI5ZEpSLXN5UDlYMFFNeEZWLW53SFpXdVJRZkV2ZWdmN2N0ZnpuYzNfTW9mRzVOWlVnaUpDenNNbXBjcHZGU0lVNDhrMEdrbG1WaTlCR25GaTRFNTJB?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Wolipop"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-19T10:30:37Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -1232,28 +1216,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-19T08:50:15Z"
-  },
-  {
-   "k": "news",
-   "u": "Wolipop",
-   "name": "Wolipop",
-   "av": "",
-   "followers": 0,
-   "cap": "Profil Greta Gerwig, Sutradara di Balik Kontroversi Aslan dalam Film Narnia",
-   "snip": "Profil Greta Gerwig, Sutradara di Balik Kontroversi Aslan dalam Film Narnia Wolipop Profil Meryl Streep, Pengisi Suara Aslan di Film Terbaru Narnia IDN Times Penampilan Aslan dalam Narnia Reboot Dirujak Netizen TIMES Indonesia Bukan di Netf",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRVZfV0s0eGJMVDAzVkRPY01SRTU2ZDdNbDduY0VxZ1JPZjY0QlFJZzZpUkU4dTJzNXdRazlxRWNMTDBrSWNpeVVXd0JfQU5Qa0tjdDJZMUpJekZGbmw5MmZlVkJ3ZzdFaWZrMEh3RENMQS1ZbGs2R0ZCZXZPVmUxakVJZXVIdDY2Y2gyemk5QVg4UUttcWtGNjRRZTIycTZEZ2U4MkxKajNNM1FWVnpFVVRQM01Kdklnd2k1d0QxTVlqc3ZRTnRKS9IBzgFBVV95cUxPRmc3V0hNbS0tNHFNbmRUUTdsRHNUd3VGbWxjNWQyd1FCaUs1YUkyUEw1alBlcUZDUnVnVTdoOWp5UXNOMl9ULVVIS2t6aEpDU1psWXJjV1BPaXA0UGZ6LVdQSjJmdFIxaEFFbHJNZ3pES1hiTzhxakhmUEItdkpZajBmRWJkeWdSSE9oaWw4cXZaOVhQdmR1azlCSHhtb1ZfcXU3a1pUVzBEbGIxcXVpSGtqVGdpRTNVVHdxdnhnNG1jdWdpMExmdDB2bFFiQQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Wolipop"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-19T08:39:01Z"
   },
   {
    "k": "news",
@@ -1521,25 +1483,25 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
+   "u": "IDN Times",
+   "name": "IDN Times",
    "av": "",
    "followers": 0,
-   "cap": "6 Kasus Mistis Liao Zhai, Pertemukan Zhang Miaoyi dan Chang Huasen",
-   "snip": "Sinopsis Liao Zhai tentang perjalanan siluman rubah Xi Yue dan pemburu iblis Xia Feixue melewati enam kasus supranatural.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/14/drama-china-liao-zhai-2026-1797241262391_169.jpeg?w=360&q=90",
+   "cap": "Drama Korea JTBC Tayang 2027, Ada Gold Digger hingga Human X Gumiho",
+   "snip": "Drama Korea JTBC Tayang 2027, Ada Gold Digger hingga Human X Gumiho IDN Times 8 Drakor Januari 2027 Paling Dinanti: Comeback Kim Seon Ho hingga Suzy Medcom.id 7 Idol KPop Ini Comeback Akting di Drakor Januari 2027, Ada Suzy IDN Times JTBC U",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261214163824-220-1438727/sinopsis-liao-zhai-kisah-cinta-siluman-rubah-dan-pemburu-iblis",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNG5pR2c3TDFRX25kRGp2Y081ZkttM0F6OEFXcnlxZkc3aU1relcwekhqRjd4WWIyb2VudW05YXdrTExzSDdVUk1hUWt4SFhTNW16TktVRW0tdzFqR1pkOTNNRG9Pcl9UajJsV0hjRG55ZGZzRGkwT05lSENleW5mOWlIRmRKTnBOZmpuNXJXZHhyd28xZms1ZGhYZ3I3N2Z0eVN3Z1h6WF9qWHZ2T3NTVXBBYjBxYlZPRGV0MtIBwgFBVV95cUxQd01iTkoyWXNrTHpMd1Bhc1IwcVhoSjZhT2ZVSFBOdDZ1bTc2VDg1azlyLTZZRTVLS1Q2QXR5S1JKRTBURmFnNEwxSzVORFVLcUhKYmxpWHNRMWxVWkpiOFBOVjNTR0VtelR6b1pObnVacWhHM1A1S2Q4cHJjVzlZeXNiYUdCSVVYMTI4NEpFa2NLSVhoV0F3WjVQazZkNEpjMnhMN1IxSWY0YzBLVkpkazh3UHpzSW9nSEhFU1ZnVEpIZw?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "CNN Indonesia"
+    "IDN Times"
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-18T16:00:23Z"
+   "ts": "2026-12-18T14:59:27Z"
   },
   {
    "k": "news",
@@ -1650,6 +1612,28 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-12-16T06:30:08Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "7 Artis Pilih Jalur Karier Baru Demi Bertahan Hidup",
+   "snip": "7 Artis Pilih Jalur Karier Baru Demi Bertahan Hidup detikHOT",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXhIRGFlTG5hUGdRX2ZVZnZKM3dDT1lGZHg5T1BKdmpzRkF5b1oxVE54R2hZSktqWjM3UlZ0Q29PMzZRVG50aWNpV2pmeVdILXd4LUJISGJCQjJlYXBkaEdNcXRVcnJpdzZmcmh2TDhydFUyR0ppRktqRGlmV0wyS0EwM1RXdVc0dnBiM0RIcGVBeGPSAZgBQVVfeXFMTndLTTl4bGpPdno2X1llWE8tMV9BVkhSRjlycnpFQ2NaUDM2WlVnYmFPdUxLYWNLM3pDQXhDT1FabnVoY1JzTzJObm1OeVlqOGlKZmU2TUFQR0VZeThsMEJ4T2ZPVE1ZZGU3b0s2VEJIcl9iSFJmOVVOd0hqa3ptbGhwM2JrX0MxTWhsSDlmNldFOXZWaERHT00?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-16T02:09:01Z"
   }
  ]
 }
