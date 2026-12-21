@@ -1,50 +1,8 @@
 {
  "topics": [
   {
-   "t": "Ollie Watkins",
-   "q": "ollie watkins",
-   "cat": "Musik",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "TEAMtalk",
-    "FootballTransfers.com",
-    "Goal.com"
-   ],
-   "d": "2026-12-21",
-   "url": "https://www.teamtalk.com/manchester-united/ian-wright-jean-philippe-mateta-transfer-save-man-utd-relegation-abyss",
-   "n": "Ian Wright names single signing who can save Man Utd from relegation abyss as HORROR stat emerges",
-   "vol": 100,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Tom Holland",
-   "q": "tom holland",
-   "cat": "Selebriti",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "Heart Radio",
-    "NewsBreak: Local News & Alerts",
-    "Yahoo"
-   ],
-   "d": "2026-12-21",
-   "url": "https://www.heart.co.uk/showbiz/zendaya-tom-holland-reveal-simple-plans-for-first-christmas-married/",
-   "n": "Zendaya and Tom Holland's surprisingly simple plans for first Christmas as newlyweds",
-   "vol": 100,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Timothee Chalamet",
-   "q": "timothee chalamet",
+   "t": "22 Desember",
+   "q": "22 desember",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
@@ -53,14 +11,14 @@
    ],
    "src": [
     "Google Trends",
-    "Tempo.co English",
-    "TechCrunch",
-    "Bullying Sin Fronteras"
+    "BMKG - Badan Meteorologi, Klimatologi, dan Geofisika",
+    "detikNews",
+    "Kompas.com"
    ],
-   "d": "2026-12-21",
-   "url": "https://en.tempo.co/read/2126083/timothee-chalamet-raises-ai-concerns-during-snl-christmas-episode",
-   "n": "Timothee Chalamet Raises AI Concerns During SNL Christmas Episode",
-   "vol": 200,
+   "d": "2026-12-22",
+   "url": "https://www.bmkg.go.id/cuaca/potensi-hujan-sepekan/prakiraan-cuaca-indonesia-sepekan-periode-18-24-desember-2026-menjelang-libur-nataru-waspadai-peningkatan-potensi-hujan-lebat-di-sejumlah-wilayah-indonesia",
+   "n": "Prakiraan Cuaca Indonesia Sepekan Periode 18–24 Desember 2026: Menjelang Libur Nataru, Waspadai Peningkatan Potensi Hujan Lebat di Sejumlah Wilayah Indonesia",
+   "vol": 100000,
    "vu": "pencarian"
   },
   {
@@ -97,6 +55,23 @@
    "n": ""
   },
   {
+   "t": "Daftar Lengkap Rekor dan Pencapaian Avengers: Doomsday",
+   "q": "Daftar Lengkap Rekor dan Pencapaian Avengers: Doomsday",
+   "cat": "Selebriti",
+   "reg": "ID",
+   "ch": [
+    "Portal Berita"
+   ],
+   "src": [
+    "detikcom",
+    "Liputan6 Showbiz",
+    "CNN Indonesia"
+   ],
+   "d": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM1B3UVNqa1VZSFZRWms0aVhjTmd6Z0lMc1g3dkVtcE1nMjBsRm5lc0EtWHRhWkRlQXNtZE1iTjBNZU4xT09YbXVFS3R6WW9iV24zTExGOVU3YklmRE91Ujlka09DdkNVeldRS3lpZmt1cXBLNGhYSUkyQzVRUlFVSC1kNHptMmE2UHdZX1RGV1NtX1phbERWWE90Y9IBoAFBVV95cUxQQlhUU1BkTlFma0JFaFFIanVpTHRaWm5BcnFydWhFV0ZJVmtEeEZfRThRazB5N1FjQXFlTHpQbmhzVzFUOWRmZkxwLTRjU1AyM2Ewd2kyVUJFeThfXzFwNS1YX0JNYmJUVWk1SHVuMDA1VnlkbW9iLTM4T29yWGVJYmJXc2xLeWRtSlZScnlJWUpjcEhUbFF0THdZMGFyRmJC?oc=5",
+   "n": ""
+  },
+  {
    "t": "Jatuh dan Tertimpa Kuda saat Kejurnas, Anak Irfan Hakim Alami Patah Tulang",
    "q": "Jatuh dan Tertimpa Kuda saat Kejurnas, Anak Irfan Hakim Alami Patah Tulang",
    "cat": "Selebriti",
@@ -110,23 +85,6 @@
    ],
    "d": "2026-12-21",
    "url": "https://www.liputan6.com/showbiz/read/8357962/jatuh-dan-tertimpa-kuda-saat-kejurnas-anak-irfan-hakim-alami-patah-tulang",
-   "n": ""
-  },
-  {
-   "t": "'AVENGERS: DOOMSDAY' Cetak Rekor Baru di Box Office, Kalahkan 'SPIDER-MAN: BRAND NEW DAY'",
-   "q": "'AVENGERS: DOOMSDAY' Cetak Rekor Baru di Box Office, Kalahkan 'SPIDER-MAN: BRAND",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Portal Berita"
-   ],
-   "src": [
-    "Liputan6 Showbiz",
-    "CNN Indonesia",
-    "kontan.co.id"
-   ],
-   "d": "2026-12-21",
-   "url": "https://www.liputan6.com/showbiz/read/8357845/avengers-doomsday-cetak-rekor-baru-di-box-office-kalahkan-spider-man-brand-new-day",
    "n": ""
   }
  ],
@@ -171,13 +129,37 @@
    "com": 0,
    "m": 3,
    "src": [
+    "detikcom",
     "Liputan6 Showbiz",
-    "CNN Indonesia",
-    "kontan.co.id"
+    "CNN Indonesia"
    ],
    "hot": [],
    "sc": 76,
    "ts": "2026-12-21T07:54:44Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Saksikan Sinetron Kisah Nyata Pagi, Selasa 22 Desember Pukul 07.00 WIB di Indosiar",
+   "snip": "Saksikan sinetron Kisah Nyata Pagi, Selasa 22 Desember pukul 07.00 WIB di Indosiar.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8357657/saksikan-sinetron-kisah-nyata-pagi-selasa-22-desember-pukul-0700-wib-di-indosiar",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [
+    "22 Desember"
+   ],
+   "sc": 65,
+   "ts": "2026-12-21T15:00:00Z"
   },
   {
    "k": "news",
@@ -199,32 +181,8 @@
     "Liputan6"
    ],
    "hot": [],
-   "sc": 68,
+   "sc": 58,
    "ts": "2026-12-21T13:49:58Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Zendaya Ungkap Rencana Liburan Pertama Bersama Tom Holland sebagai Suami Istri",
-   "snip": "Zendaya dan Tom Holland tak berencana bepergian di liburan pertama sebagai suami istri. Ini pernyataan sang aktris di Good Morning America.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/lYhKNLCg5qAAncfF7USnv2xzvQ0=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9348763/original/012172000_1789456978-2d.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8357778/zendaya-ungkap-rencana-liburan-pertama-bersama-tom-holland-sebagai-suami-istri",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [
-    "Tom Holland"
-   ],
-   "sc": 65,
-   "ts": "2026-12-21T05:55:48Z"
   },
   {
    "k": "news",
@@ -255,6 +213,28 @@
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
+   "cap": "Kronologi Dune 3 Batal Premiere hingga Teguran Terbuka Kemlu China",
+   "snip": "Berikut kronologi isu kostum Paul mirip Dalai Lama berujung pembatalan premiere Dune: Part Three di China.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/10/film-dune-part-three-2026-1796892153902_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261221202347-220-1441582/kronologi-isu-kostum-hingga-dune-3-batal-premiere-di-china",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-21T22:00:05Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
    "cap": "Tencent Music Akuisisi 4,3 Persen Saham YG Entertainment",
    "snip": "Tencent Music Entertainment resmi mengakuisisi 4,3 persen saham agensi K-pop YG Entertainment.",
    "img": "https://akcdn.detik.net.id/visual/2026/12/21/kolase-foto-tencent-music-entertainment-dan-yg-entertainment-1797847028455_169.png?w=360&q=90",
@@ -268,7 +248,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T16:00:23Z"
   },
   {
@@ -290,52 +270,8 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T15:51:02Z"
-  },
-  {
-   "k": "news",
-   "u": "Antara",
-   "name": "Antara",
-   "av": "",
-   "followers": 0,
-   "cap": "Kamal Rasyid debut jadi pemeran utama dalam film \"Gak Masuk Akal\"",
-   "snip": "Penyiar radio sekaligus komedian Kamal Rasyid debut sebagai pemeran utama dalam film horor komedi \"Gak Masuk ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/21/c76a7354-190d-4cab-9be2-2ac549149819.jpeg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5931812/kamal-rasyid-debut-jadi-pemeran-utama-dalam-film-gak-masuk-akal",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Antara"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-21T15:49:47Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Saksikan Sinetron Kisah Nyata Pagi, Selasa 22 Desember Pukul 07.00 WIB di Indosiar",
-   "snip": "Saksikan sinetron Kisah Nyata Pagi, Selasa 22 Desember pukul 07.00 WIB di Indosiar.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8357657/saksikan-sinetron-kisah-nyata-pagi-selasa-22-desember-pukul-0700-wib-di-indosiar",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-21T15:00:00Z"
   },
   {
    "k": "news",
@@ -356,8 +292,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T14:00:21Z"
+  },
+  {
+   "k": "news",
+   "u": "Lintas Gayo",
+   "name": "Lintas Gayo",
+   "av": "",
+   "followers": 0,
+   "cap": "Tengku Puteh Tegas Tolak Konser FMTI, Ancam Bubarkan Jika Izin Terbit",
+   "snip": "Tengku Puteh Tegas Tolak Konser FMTI, Ancam Bubarkan Jika Izin Terbit Lintas Gayo Libur Akhir Tahun ke Takengon? Jangan Lewatkan FMTI Aceh, Ada Rafly, Cut Zuhra, Hingga Ervan Ceh Kul Serambinews.com FMTI 2026 Hadir di Enam Daerah, Musik Tra",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaXNnclV6dXdaLUlNN09kSG93SjdMaVBrU2tuSGF3eGE2SkxZek1ab1ZUNG9yaFdGdzREeUJWdzF1OURiSXZoTnc1dEI1UzdZcF8td2s4dnUwZ3RTNjlsSERPMkpyRnE2UktNb2RiX1dHMUVGRUdLdXRobEYwSGNBaUJ0dmxxRTR5ZllDaVpBOUFuaG5WZVB3?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Lintas Gayo"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-21T13:52:35Z"
   },
   {
    "k": "news",
@@ -378,8 +336,30 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T13:35:07Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Melissa Benoist Siap Kembali Jadi Supergirl Usai Kegagalan Film Reboot DCU",
+   "snip": "Melissa Benoist Siap Kembali Jadi Supergirl Usai Kegagalan Film Reboot DCU detikcom",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQamlMdTMwb3NXM3g5LURxc05FYlQ2b0hvaE1UQktXMDFQN2JIcHZDUnRlMkF2bldDN0xWZExTejgwRGZJOWVQMWJ6MERXdURTREFsb29SNC1VcTY2b0kxTFJQbDBBckpxaWxNaUp2NkY2NDJNeU1mX1ZwN0xWdTVNN0gtUUFjazQySkw2eUpXcDRaS3JGLXNjWldYNTA3NmVvR3ZHYmRCYmx1U2xNai1MTG5sVjJGMVXSAbwBQVVfeXFMT2FxbVRYUlhQQU9SRkczd254VGUtNE8yYk1tSjVMakEzRTVZU211WHM4ZHhNZHlQQlR5YnJrdTUybzA3bEZrQzdrV09WQ1ZYTDNscHdESE51Smt0UnVyX0NhN3o1QWt6c0RiV1loOHJraFBrSVBNTnpsb0RmSUZmQmc0NlotUVBYeGFJbVZncklUcnNXUjhCTUdfQjIyT1JPU3lHeHF1OGd4Z1BHRmFiSGdUaE5YMWNROXJQWEM?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-21T13:30:06Z"
   },
   {
    "k": "news",
@@ -400,7 +380,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T13:00:54Z"
   },
   {
@@ -422,7 +402,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T12:44:48Z"
   },
   {
@@ -444,7 +424,7 @@
     "Liputan6"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T12:13:19Z"
   },
   {
@@ -466,7 +446,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T12:00:19Z"
   },
   {
@@ -488,7 +468,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T11:56:31Z"
   },
   {
@@ -510,7 +490,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T11:33:21Z"
   },
   {
@@ -532,7 +512,7 @@
     "Wolipop"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T11:31:22Z"
   },
   {
@@ -554,7 +534,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T11:30:46Z"
   },
   {
@@ -576,7 +556,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T11:16:06Z"
   },
   {
@@ -598,7 +578,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T11:10:18Z"
   },
   {
@@ -620,7 +600,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-21T10:39:56Z"
   },
   {
@@ -710,28 +690,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-21T09:58:25Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "Today's Top 3 News: Upcoming Marvel Films to Watch After 'Avengers: Doomsday'",
-   "snip": "Here is the list of the top 3 news on Tempo English today.",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2126097/todays-top-3-news-upcoming-marvel-films-to-watch-after-avengers-doomsday",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-21T09:51:13Z"
   },
   {
    "k": "news",
@@ -911,28 +869,6 @@
   },
   {
    "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Tak Marah Fotonya Dijadikan Meme Freekitiew, Sule Justru Banjiri Netizen dengan Foto Lain",
-   "snip": "Tak Marah Fotonya Dijadikan Meme Freekitiew, Sule Justru Banjiri Netizen dengan Foto Lain Kompas.com Mahalini Kaget Sule Viral Lagi di Medsos gara-gara Meme Prikitiew BeritaSatu.com Sule Ikut Tren Freekitiew, Setor Deretan Foto Lawak untuk ",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTnB0VFVhVU1TeWNHZkdqN3dXemsyUE5aNjdELWJQc1ZrM3BvUXppVm9ReEUxMTJMWE9MR3ZKLWRqWklvTGtRMHZyMU13cmpzaVNXbFJmNTBUTXZObFdQY3FULTl1VFpRYU9fNklWNW1pRGt5Q0E5aG9VaVVWWi11Z1gxeHNNeXNKTDZjT2RCY1p3VFBVNE15bU5oQks4TDVHOVVSZVJ3ODhqbThkVFl4RHhSTDNzZlB5M2piUEZyeTRHUGlKMkZMQkdTRQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-21T07:13:00Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -1018,6 +954,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-21T05:59:20Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Zendaya Ungkap Rencana Liburan Pertama Bersama Tom Holland sebagai Suami Istri",
+   "snip": "Zendaya dan Tom Holland tak berencana bepergian di liburan pertama sebagai suami istri. Ini pernyataan sang aktris di Good Morning America.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/lYhKNLCg5qAAncfF7USnv2xzvQ0=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9348763/original/012172000_1789456978-2d.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8357778/zendaya-ungkap-rencana-liburan-pertama-bersama-tom-holland-sebagai-suami-istri",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-21T05:55:48Z"
   },
   {
    "k": "news",
@@ -1175,6 +1133,28 @@
   },
   {
    "k": "news",
+   "u": "IDN Times",
+   "name": "IDN Times",
+   "av": "",
+   "followers": 0,
+   "cap": "Daftar Drama Korea Adaptasi Webtoon yang Tayang 2027, Banyak Judul Besar!",
+   "snip": "Daftar Drama Korea Adaptasi Webtoon yang Tayang 2027, Banyak Judul Besar! IDN Times 9 Drakor Fantasi Romantis Tayang 2027, Dibintangi Suzy hingga Ji Chang Wook Medcom.id 10 Drama Korea Tayang Januari 2027, Reuni Kim Seon Ho dan Bae Suzy Pal",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOanhtSjJtRVl4ejF6cXRNVnhXVTlxMThWbHdUQW1INEUzaWRSLXZLZ3lDeEN2WFpzWjJDVEI2UFJzWmxuVmVUUENSci1ZX1o2dXF3cGROZHJVTXlCX1NsY2RrLVNwS2FaaDlPTDgzalFzZExPRkRyUTdLSkRBVGZlX0NnbkJ0WEg1R1JLb3BSN3BDVFNOd2J2RXo3XzQxeVFXNDlz0gGoAUFVX3lxTE85OUNXbWxYOW5kMklYcHNWYzZjN2hGTnd0Tmlzc05RQWNrd2JBQ0RzMmIzdWpfeFdNR1NzazJHZ1FldFJuZGNXMHZvbjFDZXFYU1NQekpwUWVLbG5ROEx3dHp5Yk5qT2hWY1l1VGJldDBpS1UwMXBOMGZxanhIQU4weU11d0ZHOEs3YnNVXzJ5aktHM2pfVWJXN084WFhiOGF4aWJBSXlPOQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "IDN Times"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-21T03:08:00Z"
+  },
+  {
+   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -1202,7 +1182,7 @@
    "av": "",
    "followers": 0,
    "cap": "Potret Hangat Keluarga Pangeran William dan Kate Middleton untuk Natal 2026",
-   "snip": "Potret Hangat Keluarga Pangeran William dan Kate Middleton untuk Natal 2026 Wolipop Potret Keluarga William dan Kate di Kartu Natal 2026, Debut Orla dan Otto Curi Perhatian Kompas.com Foto Langka Pangeran George, Charlotte, Louis Buat Kartu",
+   "snip": "Potret Hangat Keluarga Pangeran William dan Kate Middleton untuk Natal 2026 Wolipop Potret Keluarga William dan Kate di Kartu Natal 2026, Debut Orla dan Otto Curi Perhatian Kompas.com Pangeran William dan Putri Kate rilis foto keluarga untu",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1268,7 +1248,7 @@
    "av": "",
    "followers": 0,
    "cap": "7 Pengorbanan Park Dong Gu untuk Bang Min Ja di Drakor Tantara",
-   "snip": "7 Pengorbanan Park Dong Gu untuk Bang Min Ja di Drakor Tantara IDN Times Tantara (Bagian 2): Kesuksesan yang Sudah Mulai Terlihat detikcom 3 Perjuangan Yang Ja demi Mewujudkan Impian Jadi Penyanyi di Tantara IDN Times Adegan Ranjang Song Hy",
+   "snip": "7 Pengorbanan Park Dong Gu untuk Bang Min Ja di Drakor Tantara IDN Times 4 Bukti Park Dong Gu adalah Cowok Provider di Drakor Tantara IDN Times Adegan Ranjang Song Hye Kyo & Gong Yoo di 'Tantara' Sukses jadi Sorotan Cumicumi Tantara (Bagian",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1280,30 +1260,8 @@
     "IDN Times"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-20T23:19:00Z"
-  },
-  {
-   "k": "news",
-   "u": "Wolipop",
-   "name": "Wolipop",
-   "av": "",
-   "followers": 0,
-   "cap": "Bukan Gaun Biasa! Pesona Emma Watson dalam Gaun Biopolimer Ramah Lingkungan",
-   "snip": "Bukan Gaun Biasa! Pesona Emma Watson dalam Gaun Biopolimer Ramah Lingkungan Wolipop",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV1c3dGtFT0VpZnNDODJKUWFjb1F6RmFfZHNSaURUZU5TWHZKMHpMSl9aVkU2MHlmc2FlMEJkdzdqYXZ4MXZ4b25RVjNES3FiYzJHOWpsTFZ0ZjBGWGNQVVhLSjRSOWNrbXUzWUYtZ3FEaHpLY2g1QzhOcmVqcEhJY1pMQXdrUmJVbm8zY3o0OFk5UVRmTWpIdHBrZkZYWjdKMUdHMlptai0wc1MtM0lGcXNRUkxSMWFuUUhTQmxrbW_SAcYBQVVfeXFMTmY2SklQYWY3VDRhOXJEelMzV0JUOEM4WkxvVjlXOVAycVBpcnp4SUV3Wnd1MXJPMEVqbUhiT1IxVjVpaXlGYWdsSmhpV19oZVBZTG9OMEl6OGRKV0k3UF9FU2pINTNtMFdiX1pydXpZRmFubk9SQ1lYYXZjS1lsemxlMkQ2LUFRUWlJMGFJMk1JRS1jZzctM0hrSGZONkZUeE5kOUpsMXh1QURSd29jQUQ3bUhHU2V6bzgwV21ZdDJqcGdUWlRR?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Wolipop"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-20T23:15:18Z"
   },
   {
    "k": "news",
@@ -1324,7 +1282,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-20T22:30:08Z"
   },
   {
@@ -1346,7 +1304,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-20T21:30:31Z"
   },
   {
@@ -1368,8 +1326,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-20T19:00:22Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Reza Arap Kalahkan IShowSpeed, di Daftar Top YouTube Streamer 2026",
+   "snip": "Reza Arap Kalahkan IShowSpeed, di Daftar Top YouTube Streamer 2026 detikcom Reza Arap Kalahkan iShowSpeed, Masuk 2 Besar YouTube Streamer Terpopuler 2026 Kompas.com Reza Arap Jadi YouTube Streamer Terpopuler Kedua di Dunia Sepanjang 2026 Me",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRm1qNVppQ04zdWJPNVNRdnUtMy12VXQtWVkwTExnSWhvZGJxb1ZzRnc0VWQ3TTRURW94bW9zczlRcWFUWTJoNVBCWnhTazBOeC1yMF9sX1FvOTl1QXo4SGxnbzg4YmRNcWlsclNXTzJpUjlnQlFpaFZJVTV4Y1FmbEhWM3dTVHY5Rm4zOTg1ODJGSUE4RmY2TGtILTNDNVRkbk1rZ1lZYkwza0RYaHdR0gG0AUFVX3lxTE03dWprUS1pMEt2YVhuYW9Xd2RPX3RPcVA5SnlJaGkwS3pDSXZwMURZeEZUV2E0Qkl5N2RSWGlNazZwTHpzTVNzQ1ZDMkxhMGlwdFE3LUxFdFhNTDVVSmpoaFMtbTJ1bmlZeFVPazJJMWptVHg2MTdidzZMRWY2VUNhOEI3MDVhbWJvLXlKZ3N0cFU5VVRhYi1PcEJiajRWeUlJbXp5Zk5oNmxDTTNodVpQT3d0dA?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-20T13:01:55Z"
   },
   {
    "k": "news",
@@ -1422,7 +1402,7 @@
    "av": "",
    "followers": 0,
    "cap": "Aksi Heroik Desta Amankan Anak yang Terjebak di Tengah Pertengkaran Orang Tua",
-   "snip": "Aksi Heroik Desta Amankan Anak yang Terjebak di Tengah Pertengkaran Orang Tua detikHOT Momen Desta Selamatkan Balita dari Keributan Orang Tua, Ajak Bermain di Rumah Liputan6.com Desta Banjir Pujian Seusai Melerai Keributan Orang Tua Rebutan",
+   "snip": "Aksi Heroik Desta Amankan Anak yang Terjebak di Tengah Pertengkaran Orang Tua detikHOT Momen Desta Selamatkan Balita dari Keributan Orang Tua, Ajak Bermain di Rumah Liputan6.com Cerita Desta Mendadak Buka Daycare Tengah Malam, Bantu Anak ya",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1466,7 +1446,7 @@
    "av": "",
    "followers": 0,
    "cap": "Eks Suami Ngaku Terkekang dengan Anisa Bahar, Gak Boleh Kerja dan Pegang Uang",
-   "snip": "Eks Suami Ngaku Terkekang dengan Anisa Bahar, Gak Boleh Kerja dan Pegang Uang detikHOT Anisa Bahar Ungkap Alasan Gugat Cerai, Mental Terganggu akibat Sikap Suami SINDOnews Lifestyle Mantan Suami Anisa Bahar Tak Terima Disebut Tukang Marah d",
+   "snip": "Eks Suami Ngaku Terkekang dengan Anisa Bahar, Gak Boleh Kerja dan Pegang Uang detikHOT Mansya Bongkar Borok Anisa Bahar, Sebut Suka Mabok: Tidur di Atas Aku Sampai Terkencing VIVA.co.id Anisa Bahar Ungkap Alasan Gugat Cerai, Mental Tergangg",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1505,12 +1485,12 @@
   },
   {
    "k": "news",
-   "u": "Okezone.com",
-   "name": "Okezone.com",
+   "u": "celebrity.okezone.com",
+   "name": "celebrity.okezone.com",
    "av": "",
    "followers": 0,
    "cap": "Chef Juna dan Sara Wijayanto Diduga Liburan Bareng, Foto di Candi Borobudur Jadi Kode",
-   "snip": "Chef Juna dan Sara Wijayanto Diduga Liburan Bareng, Foto di Candi Borobudur Jadi Kode Okezone.com Sara Wijayanto Makin Terang-terangan Pamer Kedekatan dengan Chef Juna, Komentar Chef Arnold Disorot VIVA.co.id Chef Juna dan Sara Wijayanto Di",
+   "snip": "Chef Juna dan Sara Wijayanto Diduga Liburan Bareng, Foto di Candi Borobudur Jadi Kode celebrity.okezone.com Sara Wijayanto Makin Terang-terangan Pamer Kedekatan dengan Chef Juna, Komentar Chef Arnold Disorot VIVA.co.id Sara Wijayanto Menikm",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1519,7 +1499,7 @@
    "com": 0,
    "m": 1,
    "src": [
-    "Okezone.com"
+    "celebrity.okezone.com"
    ],
    "hot": [],
    "sc": 30,
@@ -1544,7 +1524,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 30,
+   "sc": 20,
    "ts": "2026-12-19T23:10:22Z"
   },
   {
@@ -1566,30 +1546,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 30,
+   "sc": 20,
    "ts": "2026-12-19T21:20:21Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "BTS Berduka atas Liang Jiecai: Kami Berdiri Bersama yang Berduka",
-   "snip": "BTS turut berduka atas kematian Liang Jiecai alias Jacky, koki China yang tewas usai dipukuli di New York, AS.",
-   "img": "https://akcdn.detik.net.id/visual/2026/03/20/bts-2026-1773974231620_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261219155758-234-1440898/bts-berduka-atas-liang-jiecai-kami-berdiri-bersama-yang-berduka",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-19T19:00:44Z"
   },
   {
    "k": "news",
@@ -1598,7 +1556,7 @@
    "av": "",
    "followers": 0,
    "cap": "Masashi Kishimoto Bawa Kembali 'Naruto' ke 'Weekly Shonen Jump' pada 2027",
-   "snip": "Masashi Kishimoto Bawa Kembali 'Naruto' ke 'Weekly Shonen Jump' pada 2027 Hypebeast Masashi Kishimoto Komentari Naruto Shadow Rising: Ini Kisah Kebangkitan detikcom Masashi Kishimoto Siapkan \"Naruto Shadow Rising\", Manga Baru Naruto Rilis 2",
+   "snip": "Masashi Kishimoto Bawa Kembali 'Naruto' ke 'Weekly Shonen Jump' pada 2027 Hypebeast Masashi Kishimoto Komentari Naruto Shadow Rising: Ini Kisah Kebangkitan detikcom Gara-Gara Naruto Live-Action, Kishimoto Jadi Bikin Manga Baru Naruto Shadow",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1615,47 +1573,25 @@
   },
   {
    "k": "news",
-   "u": "ARS Magazine",
-   "name": "ARS Magazine",
+   "u": "Bloomberg Technoz",
+   "name": "Bloomberg Technoz",
    "av": "",
    "followers": 0,
-   "cap": "Menjelajahi Misteri Suara Bawah Laut dan Inspirasi Kreatif di Balik Release The Kraken",
-   "snip": "Menjelajahi Misteri Suara Bawah Laut dan Inspirasi Kreatif di Balik Release The Kraken ARS Magazine Mengenal Teknologi Akustik Bawah Air dan Peluang Besarnya di Industri Kreatif Modern ARS Magazine Eksplorasi Dunia Bawah Laut Ungkap Inovasi",
+   "cap": "21 Situs Nonton Film Online Full Legal, IndoXXI - LK21 Ilegal",
+   "snip": "21 Situs Nonton Film Online Full Legal, IndoXXI - LK21 Ilegal Bloomberg Technoz Jangan Nonton di LK21 dan Indoxxi, Cek Situs Film Gratis Legal & Paket Streaming Hematnya Kabar24 Bahaya Nonton Film di IDLIX dan Rebahin, Ini Modus Hacker Hari",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc1g4VXNKUko5NXlzcEcxVmY4Z0xXREZLemJUa21DYks1Z0w0eU9WNEVLTFlvaVVCeDcxcEZKNVFYclU0VWNtME1rQndaemNzUW5LcHV6UzFSSEFTOXFLNW9IYk56bkZULXlKV0RMcmhKSUVSNG5rVk5BWVZqbU43M1FqNXdJLTFESEYyY3ljRVoyWU5IZkVSY3R5bEZ1TFZWMnNkbUM1RUVzUDhvZjkyMDZTZlo4Y1dTN19FYkJ0R095T18zSVJvcXk0Z0M?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc001Zi1JblBnRWZ1UVcyR2E4SlM0bTR3TUo3QU4xdFlmWElrUEM4eFRNbkc4NXpBTUVtMFVHMENqeWZnc1ZRb29Rd3p5VGNHT1FGQjdORUc0ei1WVktRMHZOOGJObzBYMkF0SmVXVnZDNHEzUFhlR2hJZVZqUGFCVTNJSkFXUUwzbVpqOV9jN1hKNDBQaEVPLXlpQ05UMVU3eTRqNGVVWDdjNTVqRS1n?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "ARS Magazine"
+    "Bloomberg Technoz"
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-19T10:08:42Z"
-  },
-  {
-   "k": "news",
-   "u": "IDN Times",
-   "name": "IDN Times",
-   "av": "",
-   "followers": 0,
-   "cap": "Drama Korea JTBC Tayang 2027, Ada Gold Digger hingga Human X Gumiho",
-   "snip": "Drama Korea JTBC Tayang 2027, Ada Gold Digger hingga Human X Gumiho IDN Times Drakor Januari 2027 Paling Dinanti, Comeback Kim Seon Ho hingga Suzy! medcom.id Daftar Drama Korea Adaptasi Webtoon yang Tayang 2027, Banyak Judul Besar! IDN Time",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNG5pR2c3TDFRX25kRGp2Y081ZkttM0F6OEFXcnlxZkc3aU1relcwekhqRjd4WWIyb2VudW05YXdrTExzSDdVUk1hUWt4SFhTNW16TktVRW0tdzFqR1pkOTNNRG9Pcl9UajJsV0hjRG55ZGZzRGkwT05lSENleW5mOWlIRmRKTnBOZmpuNXJXZHhyd28xZms1ZGhYZ3I3N2Z0eVN3Z1h6WF9qWHZ2T3NTVXBBYjBxYlZPRGV0MtIBwgFBVV95cUxQd01iTkoyWXNrTHpMd1Bhc1IwcVhoSjZhT2ZVSFBOdDZ1bTc2VDg1azlyLTZZRTVLS1Q2QXR5S1JKRTBURmFnNEwxSzVORFVLcUhKYmxpWHNRMWxVWkpiOFBOVjNTR0VtelR6b1pObnVacWhHM1A1S2Q4cHJjVzlZeXNiYUdCSVVYMTI4NEpFa2NLSVhoV0F3WjVQazZkNEpjMnhMN1IxSWY0YzBLVkpkazh3UHpzSW9nSEhFU1ZnVEpIZw?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "IDN Times"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-18T14:59:27Z"
+   "ts": "2026-12-18T05:13:45Z"
   },
   {
    "k": "news",
@@ -1664,7 +1600,7 @@
    "av": "",
    "followers": 0,
    "cap": "4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026",
-   "snip": "4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026 Kompas.com 4 Shio Diprediksi Meraih Kesuksesan dan Keberuntungan hingga 27 Desember 2026 Kompas.com Ramalan Shio Hari Ini: Ada yang Beruntung soal Karier dan Asmara detikcom 4 S",
+   "snip": "4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026 Kompas.com 4 Shio Diprediksi Meraih Kesuksesan dan Keberuntungan hingga 27 Desember 2026 Kompas.com Ramalan Lengkap 12 Shio 22 Desember 2026, dari Karier hingga Asmara detikcom ",
    "img": "",
    "vid": false,
    "vt": "NEWS",
