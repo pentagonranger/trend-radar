@@ -1,9 +1,9 @@
 {
  "topics": [
   {
-   "t": "Hk Hongkong",
-   "q": "hk hongkong",
-   "cat": "Musik",
+   "t": "Home",
+   "q": "home",
+   "cat": "Film & Series",
    "reg": "ID",
    "ch": [
     "Google Trends",
@@ -11,51 +11,30 @@
    ],
    "src": [
     "Google Trends",
-    "chinadailyhk",
-    "China Labour Bulletin",
-    "www.info.gov.hk"
+    "Oregon Public Broadcasting - OPB",
+    "ABC News - Breaking News, Latest News and Videos",
+    "OregonLive.com"
    ],
-   "d": "2026-12-24",
-   "url": "https://www.chinadailyasia.com/article/644796",
-   "n": "HK gears up for holidays with longer border clearance times, celebrations",
+   "d": "2026-12-25",
+   "url": "https://www.opb.org/article/2026/12/21/family-of-woman-killed-by-burns-police-say-theyre-kept-in-the-dark-about-details-of-shooting/",
+   "n": "Family of woman killed by Burns police say they’re ‘kept in the dark’ about details of shooting",
    "vol": 100,
    "vu": "pencarian"
   },
   {
-   "t": "Eva Yi Xie Princeton",
-   "q": "eva yi xie princeton",
-   "cat": "Selebriti",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "Princeton Alumni Weekly",
-    "WHYY",
-    "TAPinto"
-   ],
-   "d": "2026-12-24",
-   "url": "https://paw.princeton.edu/article/eva-yi-xie-spent-two-weeks-detention-decade-limbo",
-   "n": "Eva Yi Xie Spent Two Weeks in Detention, a Decade in Limbo",
-   "vol": 100,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Leony 'Trio Kwek Kwek' Menikah dengan Kekasihnya di Selandia Baru",
-   "q": "Leony 'Trio Kwek Kwek' Menikah dengan Kekasihnya di Selandia Baru",
+   "t": "Sah Menikah! Leony 'Trio Kwek Kwek' Hobi Keliling Kafe bareng Suami",
+   "q": "Sah Menikah! Leony 'Trio Kwek Kwek' Hobi Keliling Kafe bareng Suami",
    "cat": "Selebriti",
    "reg": "ID",
    "ch": [
     "Portal Berita"
    ],
    "src": [
-    "CNN Indonesia",
-    "Kompas.com"
+    "detikFood",
+    "CNN Indonesia"
    ],
    "d": "2026-12-24",
-   "url": "https://www.cnnindonesia.com/hiburan/20261224144312-234-1442658/leony-trio-kwek-kwek-menikah-dengan-kekasihnya-di-selandia-baru",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV19JUjZhR0FISlpBODJQZUQyd3Rwb1luX3VQRjRkTXV4NnpUVHUzMW9DNzIzWDNSZlpKQ2dheXY5ZU1RNHRqZ2g0TlNCRFdGWEVUaG1iUzh5UWlabnU1R3pyOTdTeTRZZktsZUNfSDl4V215dk9qM3J2N2dPaXljb1FMNll4eC13UTBpb05WN0VLN25BNFVsNS1vcHoyYXVETXRMbnlNbm9QT0tibGJv0gG0AUFVX3lxTE9iV1hsTEJWRTNQdmFHbkU5RzdOcm03M1U0LW5MSVF3RFliQlVScng2bGZMMDJEQUJIVm9WcTNMTXBoRDV1UGt4NDFoR0FfTzJCS3ExS0lQOW1kdU9KOG1nLU16bWpVVmNISU50c25PV1d2cXM5X2RweVBURXFFdk1adFpIakFJSmtjcklEbHpOTkRONXRianM5TFA1TlVaY09KdEdOUTZVVEVHS041eHhxaHlzXw?oc=5",
    "n": ""
   },
   {
@@ -98,161 +77,6 @@
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Leony 'Trio Kwek Kwek' Menikah dengan Kekasihnya di Selandia Baru",
-   "snip": "Leony Vitria Hartanti resmi menikah dengan Charles Seaman pada 22 Desember 2026. Pernikahan digelar di Selandia Baru.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/24/leony-menikah-dengan-charles-seaman-di-selandia-baru-1798097489120_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261224144312-234-1442658/leony-trio-kwek-kwek-menikah-dengan-kekasihnya-di-selandia-baru",
-   "likes": null,
-   "com": 0,
-   "m": 2,
-   "src": [
-    "CNN Indonesia",
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 58,
-   "ts": "2026-12-24T07:47:17Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Sinopsis Datang Akan Pergi, Shareefa Daanish Jadi Pemimpin Sekte",
-   "snip": "Film Datang Akan Pergi resmi tayang di bioskop Indonesia mulai 24 Desember 2026.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/24/datang-akan-pergi-1798047257608_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261224004638-220-1442513/sinopsis-datang-akan-pergi-shareefa-daanish-jadi-pemimpin-sekte",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-24T15:50:12Z"
-  },
-  {
-   "k": "news",
-   "u": "Antara",
-   "name": "Antara",
-   "av": "",
-   "followers": 0,
-   "cap": "Festival budaya Ulun Danu Beratan dongkrak kunjungan wisatawan",
-   "snip": "ANTARA - ‎Daya Tarik Wisata (DTW) Ulun Danu Beratan menggelar Festival Budaya dengan menghadirkan berbagai atraksi ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/FESTIVAL-BUDAYA-ULUN-DANU-BERATAN-DONGKRAK-KUNJUNGAN-WISATAWAN.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.antaranews.com/video/5936573/festival-budaya-ulun-danu-beratan-dongkrak-kunjungan-wisatawan",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Antara"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-24T15:22:49Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Saksikan Sinetron Kisah Nyata Pagi, Jumat 25 Desember Pukul 07.00 WIB di Indosiar",
-   "snip": "Saksikan sinetron Kisah Nyata Pagi, Jumat 25 Desember pukul 07.00 WIB di Indosiar.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8357728/saksikan-sinetron-kisah-nyata-pagi-jumat-25-desember-pukul-0700-wib-di-indosiar",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-24T15:00:00Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Sule Bersyukur Meski Empat Tahun Tak Punya Program TV, Pilih Jalani Hidup Tanpa Banyak Mengeluh",
-   "snip": "Sule bersyukur tetap bisa berkarya meski empat tahun tidak memiliki program televisi. Simak cara Sule menghadapi masa sulit, menyikapi hujatan, hingga prinsip h",
-   "img": "https://cdn1-production-images-kly.akamaized.net/3ZI-TV6LxhFGB7SOZv0KFh25bTg=/0x473:1068x1075/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/5177909/original/004631800_1743237812-WhatsApp_Image_2025-03-28_at_21.10.48.jpeg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8359869/sule-bersyukur-meski-empat-tahun-tak-punya-program-tv-pilih-jalani-hidup-tanpa-banyak-mengeluh",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-24T14:42:09Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Andi Rianto Ungkap Proses Aransemen Ulang Bintang Kehidupan, Habiskan Waktu hingga Dua Bulan",
-   "snip": "Andi Rianto menghabiskan waktu hingga dua bulan untuk mengaransemen ulang lagu Bintang Kehidupan milik Nike Ardilla. Simak proses produksinya!",
-   "img": "https://cdn0-production-images-kly.akamaized.net/ZVOekj-ZKTm8IYq8R6909Jv4kYs=/0x230:2578x1683/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9424907/original/053940100_1797946555-IMG-20261222-WA0099.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8359859/andi-rianto-ungkap-proses-aransemen-ulang-bintang-kehidupan-habiskan-waktu-hingga-dua-bulan",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-24T14:05:49Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Kenang Pertemuan Pertama dengan Billy, Vika Kolesnaya: Sombong Banget!",
-   "snip": "Kenang Pertemuan Pertama dengan Billy, Vika Kolesnaya: Sombong Banget! detikHOT Billy Syahputra dan Vika Kolesnaya Sempat Nikah Siri HARIAN MISTAR Billy Syahputra Curhat Perjuangan Dekati Vika Kolesnaya, Punya Banyak Saingan: Teman Gue Juga",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGp2dDVtRkJVSlhkY014TWM5YU5pZGNPNG5hbndxdF91aldQNGtBMFZkbHZtVDVVVHpyVEJFbm5kamlEQnVjZHZOTU9yUXhheklReUhuejVNbTlmZDhoS3dZcmlvbGNUc2gzOEtUcG9NdlE2M1Vmb3l6SVZrelBrYlJkYUpnZWgySUVfYVVFQ0p3a1hxa2ZBc2pCTWZwaTVJcmd3T0hEQnjSAa4BQVVfeXFMTnkxamtiQk15eTJUeHM5WkMtbUlWWmJ3U0VJemU3a1V4T3FjZmx4UGpGRVBxM1RkaHF2STZhQVZHZE1fTU1iZmk1VDR3UmNzeWRLdXpOZ1FENFdSOC0wbk9zX3BwbjFRYnVuR2RLemI2RGkzQXpRa282bzFMM3RQSWZIZnVaWlE5cFY0QkI4TlA2c29fSmFkVUdlY0tpa0FYaGlnbW92RWlHOHhqcVhB?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-24T13:01:32Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
    "cap": "Sinopsis Meg 2: The Trench, Bioskop Trans TV 24 Desember 2026",
    "snip": "Jadwal Bioskop Trans TV hari ini (24 Desember) Meg 2: The Trench. Berikut sinopsis Meg 2: The Trench dibintangi Jason Statham.",
    "img": "https://akcdn.detik.net.id/visual/2023/08/02/film-meg-2-the-trench-2023-9_169.jpeg?w=360&q=90",
@@ -265,8 +89,10 @@
    "src": [
     "CNN Indonesia"
    ],
-   "hot": [],
-   "sc": 50,
+   "hot": [
+    "Home"
+   ],
+   "sc": 65,
    "ts": "2026-12-24T11:30:05Z"
   },
   {
@@ -275,12 +101,35 @@
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "FOTO: Jejak Abadi Clint Eastwood di Carmel-by-the-Sea California",
-   "snip": "Carmel-by-the-Sea adalah kota kecil paling memorable bagi penggemar mengenang mendiang aktor Hollywood, Clint Eastwood. Anda bisa lihat di sini alasannya.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/24/jejak-abadi-clint-eastwood-di-carmel-by-the-sea-1798088168127_169.jpeg?w=360&q=90",
+   "cap": "Leony 'Trio Kwek Kwek' Menikah dengan Kekasihnya di Selandia Baru",
+   "snip": "Leony Vitria Hartanti resmi menikah dengan Charles Seaman pada 22 Desember 2026. Pernikahan digelar di Selandia Baru.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/24/leony-menikah-dengan-charles-seaman-di-selandia-baru-1798097489120_169.jpeg?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261224115624-236-1442605/foto-jejak-abadi-clint-eastwood-di-carmel-by-the-sea-california",
+   "url": "https://www.cnnindonesia.com/hiburan/20261224144312-234-1442658/leony-trio-kwek-kwek-menikah-dengan-kekasihnya-di-selandia-baru",
+   "likes": null,
+   "com": 0,
+   "m": 2,
+   "src": [
+    "detikFood",
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 58,
+   "ts": "2026-12-24T07:47:17Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Aktor Singapura Liburan 4 Hari, Pulang-pulang Balkon Jadi Sarang Lebah",
+   "snip": "Benjamin Tan terkejut menemukan koloni lebah bersarang di balkon rumahnya setelah pulang dari liburan empat hari.",
+   "img": "https://akcdn.detik.net.id/visual/2014/12/31/7ae72400-e4a3-4c14-8fa5-a356a899e51b_169.jpg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261224183926-234-1442746/aktor-singapura-liburan-4-hari-pulang-pulang-balkon-jadi-sarang-lebah",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -289,29 +138,29 @@
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2026-12-24T11:10:36Z"
+   "ts": "2026-12-24T21:00:42Z"
   },
   {
    "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Cetak Rekor, Lagu Solo Jimin BTS Like Crazy Tembus 1,5 Miliar Stream di Spotify",
-   "snip": "Susul \"Who\", lagu solo Jimin BTS \"Like Crazy\" menembus 1,5 miliar pemutaran di Spotify. Intip fakta menarik dan rekor Billboard dari karya debutnya!",
-   "img": "",
+   "cap": "FOTO: Kisah Cinderella dalam Tarian Balet Kala Natal",
+   "snip": "Northern Ballet membawakan Cinderella di Leeds Grand Theatre, Inggris, sebagai bagian dari pementasan musim Natal sejak 15 Desember 2026 hingga 2 Januari 2027.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/18/balet-cinderella-lahir-di-masa-perang-kini-memukau-panggung-teater-1797600814971_169.jpeg?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cantika.com/read/2126303/cetak-rekor-lagu-solo-jimin-bts-like-crazy-tembus-15-miliar-stream-di-spotify",
+   "url": "https://www.cnnindonesia.com/hiburan/20261218203419-243-1440682/foto-kisah-cinderella-dalam-tarian-balet-kala-natal",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Tempo"
+    "CNN Indonesia"
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2026-12-24T11:00:00Z"
+   "ts": "2026-12-24T18:00:07Z"
   },
   {
    "k": "news",
@@ -358,6 +207,182 @@
    "hot": [],
    "sc": 48,
    "ts": "2026-12-23T16:00:07Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Sinopsis Datang Akan Pergi, Shareefa Daanish Jadi Pemimpin Sekte",
+   "snip": "Film Datang Akan Pergi resmi tayang di bioskop Indonesia mulai 24 Desember 2026.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/24/datang-akan-pergi-1798047257608_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261224004638-220-1442513/sinopsis-datang-akan-pergi-shareefa-daanish-jadi-pemimpin-sekte",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-24T15:50:12Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Clint Eastwood Berpulang karena Sebab Alami",
+   "snip": "Clint Eastwood Berpulang karena Sebab Alami detikcom Penyebab Kematian Clint Eastwood Terungkap Kompas.com Leonardo DiCaprio kenang Clint Eastwood sebagai legendaris perfilman ANTARA News FOTO: Jejak Abadi Clint Eastwood di Carmel-by-the-Se",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEs5bGxfMkczN25XNTRYMTVFaGQzZHZtTEgydERqWmZvM3JaaGxLUGxnMk1SNmlsVDJyTjBCelFubEtjRzlKNkI5cjdYMEJaVmV3aFpzUWxrR05YcDBWRWJuUURiLVRLemtQeGsxVG9YM3A1eWlCdTczbXdJdkxWLTZ4WVZYU014djFJWjV30gGTAUFVX3lxTE5GR0pCdk55bU5xLXJfTTNJYy1PTWxVLUZRT3ZBTF9WbC04Wk04ZVNvTlNnLVJlanNOckN5RjJCY2xZUUtNeXNNTG9iYzFaRXFCcFhIZS1oTUlaMndVUFdDYnR3Sk82alg5c1llME1KMWNiQkZmMnVTMVZKWEhnTllqdGFyUWNBaU5DaWo5dHA4Vk83OA?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-24T15:02:51Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Saksikan Sinetron Kisah Nyata Pagi, Jumat 25 Desember Pukul 07.00 WIB di Indosiar",
+   "snip": "Saksikan sinetron Kisah Nyata Pagi, Jumat 25 Desember pukul 07.00 WIB di Indosiar.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8357728/saksikan-sinetron-kisah-nyata-pagi-jumat-25-desember-pukul-0700-wib-di-indosiar",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-24T15:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Sule Bersyukur Meski Empat Tahun Tak Punya Program TV, Pilih Jalani Hidup Tanpa Banyak Mengeluh",
+   "snip": "Sule bersyukur tetap bisa berkarya meski empat tahun tidak memiliki program televisi. Simak cara Sule menghadapi masa sulit, menyikapi hujatan, hingga prinsip h",
+   "img": "https://cdn1-production-images-kly.akamaized.net/3ZI-TV6LxhFGB7SOZv0KFh25bTg=/0x473:1068x1075/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/5177909/original/004631800_1743237812-WhatsApp_Image_2025-03-28_at_21.10.48.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8359869/sule-bersyukur-meski-empat-tahun-tak-punya-program-tv-pilih-jalani-hidup-tanpa-banyak-mengeluh",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-24T14:42:09Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Andi Rianto Ungkap Proses Aransemen Ulang Bintang Kehidupan, Habiskan Waktu hingga Dua Bulan",
+   "snip": "Andi Rianto menghabiskan waktu hingga dua bulan untuk mengaransemen ulang lagu Bintang Kehidupan milik Nike Ardilla. Simak proses produksinya!",
+   "img": "https://cdn0-production-images-kly.akamaized.net/ZVOekj-ZKTm8IYq8R6909Jv4kYs=/0x230:2578x1683/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9424907/original/053940100_1797946555-IMG-20261222-WA0099.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8359859/andi-rianto-ungkap-proses-aransemen-ulang-bintang-kehidupan-habiskan-waktu-hingga-dua-bulan",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-24T14:05:49Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Kenang Pertemuan Pertama dengan Billy, Vika Kolesnaya: Sombong Banget!",
+   "snip": "Kenang Pertemuan Pertama dengan Billy, Vika Kolesnaya: Sombong Banget! detikHOT Billy Syahputra Ungkap Keputusan Nikah Siri Dulu dengan Vika Kolesnaya detikHOT Billy Syahputra Curhat Perjuangan Dekati Vika Kolesnaya, Punya Banyak Saingan: T",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGp2dDVtRkJVSlhkY014TWM5YU5pZGNPNG5hbndxdF91aldQNGtBMFZkbHZtVDVVVHpyVEJFbm5kamlEQnVjZHZOTU9yUXhheklReUhuejVNbTlmZDhoS3dZcmlvbGNUc2gzOEtUcG9NdlE2M1Vmb3l6SVZrelBrYlJkYUpnZWgySUVfYVVFQ0p3a1hxa2ZBc2pCTWZwaTVJcmd3T0hEQnjSAa4BQVVfeXFMTnkxamtiQk15eTJUeHM5WkMtbUlWWmJ3U0VJemU3a1V4T3FjZmx4UGpGRVBxM1RkaHF2STZhQVZHZE1fTU1iZmk1VDR3UmNzeWRLdXpOZ1FENFdSOC0wbk9zX3BwbjFRYnVuR2RLemI2RGkzQXpRa282bzFMM3RQSWZIZnVaWlE5cFY0QkI4TlA2c29fSmFkVUdlY0tpa0FYaGlnbW92RWlHOHhqcVhB?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-24T13:01:32Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "FOTO: Jejak Abadi Clint Eastwood di Carmel-by-the-Sea California",
+   "snip": "Carmel-by-the-Sea adalah kota kecil paling memorable bagi penggemar mengenang mendiang aktor Hollywood, Clint Eastwood. Anda bisa lihat di sini alasannya.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/24/jejak-abadi-clint-eastwood-di-carmel-by-the-sea-1798088168127_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261224115624-236-1442605/foto-jejak-abadi-clint-eastwood-di-carmel-by-the-sea-california",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-24T11:10:36Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "Cetak Rekor, Lagu Solo Jimin BTS Like Crazy Tembus 1,5 Miliar Stream di Spotify",
+   "snip": "Susul \"Who\", lagu solo Jimin BTS \"Like Crazy\" menembus 1,5 miliar pemutaran di Spotify. Intip fakta menarik dan rekor Billboard dari karya debutnya!",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cantika.com/read/2126303/cetak-rekor-lagu-solo-jimin-bts-like-crazy-tembus-15-miliar-stream-di-spotify",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-24T11:00:00Z"
   },
   {
    "k": "news",
@@ -537,28 +562,6 @@
   },
   {
    "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Penyebab Kematian Clint Eastwood Terungkap",
-   "snip": "Penyebab Kematian Clint Eastwood Terungkap detikcom Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcS1EandUdkpQck9vbGpRWmtEUlBFTFpoR21yamtqVmpSNk9KQUw0bWVsMDY3OU9TTExubkVUenpPbkF5NU1yZ1JRVUpsTkdVQk4ycUV3VDIzUzB1SnFGN3NQVWNtRmlvZzdCRFhBeEU2MXoxdlpsWVJjdjFURnh6MGdHemk0Qkc4R3JxZ9IBkgFBVV95cUxOVXNDQmVzNW9uZFM3Z0NrVDVpbGlIQnNDODJ6d0ZlMU92bWpRa1Q1cEExbDFNSVAwdGNleTVldjdXeTRpUV8xVTFqNk96NENjbmplaXQzQnhEeVE4ZnlEbVR5NHlBT1VSN2Qzd3Y4VlFfOVBXd1E0SUFhNTYybUcycjc3cFA0UDVoQmI1MmpyX09BZw?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-24T05:03:37Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -647,28 +650,6 @@
   },
   {
    "k": "news",
-   "u": "detikInet",
-   "name": "detikInet",
-   "av": "",
-   "followers": 0,
-   "cap": "Deretan Foto Pertama di Dunia yang Jarang Dilihat Banyak Orang",
-   "snip": "Deretan Foto Pertama di Dunia yang Jarang Dilihat Banyak Orang detikInet",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdXBadTF2MGdVQ2ppbGYwTVRBTS02WjRFWk9fVFRHbVVLejh4SnJuMzctZkY5dFZTZHgwMnlwV3BvbGZBcHk3UGxqNkt0T0dfbDRFYnBHWmVaazA4TXpnS3FTWml4dmJhZkdrUGFocTlnRFRGWi05b1JpYjdhaFppUXVFb3hyTDZTMDAxYjBWMWlKSFNKMFpsMkREbWEwUnF1N1RLREtLb9IBrAFBVV95cUxNSVhLdThEcDBQaEZqalJ6UGdnYTVjZkZzb2J5X1hEMGxwMXhUTWFHUk04WXVzZEFwN3JkOUJlS1l3ZGUwbFVIbjczSjg3YUJWRFNJWVNIRmpOcHMzWFM5N1ltX2pLNFBGbmQyQTRHcE5XREJMa2pZeDRneUxTblp5c3UwRkFtRnZQTFVhSnVxM2NFOXdzdFgyeXZKYVVYTi1HX0d5Ql9rV3E2X0dx?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikInet"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-24T01:30:12Z"
-  },
-  {
-   "k": "news",
    "u": "detikHOT",
    "name": "detikHOT",
    "av": "",
@@ -691,25 +672,25 @@
   },
   {
    "k": "news",
-   "u": "detikNews",
-   "name": "detikNews",
+   "u": "detikcom",
+   "name": "detikcom",
    "av": "",
    "followers": 0,
-   "cap": "Daftar 12 Lokasi di Jakarta yang Disulap Bernuansa Ungu Jelang Konser BTS",
-   "snip": "Daftar 12 Lokasi di Jakarta yang Disulap Bernuansa Ungu Jelang Konser BTS detikNews GBK Perketat Pengamanan dan Pangkas Pohon Tinggi Jelang Konser BTS Kompas.com Dear ARMY, MRT Perpanjang Waktu Operasional Hingga Jam 02.00 WIB CNBC Indonesi",
+   "cap": "Tuai Pujian, Serial Harry Potter Disebut Lampaui Versi Film",
+   "snip": "Tuai Pujian, Serial Harry Potter Disebut Lampaui Versi Film detikcom 8 Benda Sihir Harry Potter yang Kembali Hadir dalam Serial HBO IDN Times Sutradara Mark Mylod Bongkar Tantangan Besar Serial Harry Potter Baru Medcom.id Profil Dominic McL",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM0dvUW1IVnN0TGtKVS1WRG9sOHhrUFRQWXkyaUhUSzFZcVhtM1UtUXVfWTlHWE9tbTBYdy04M1ZJUmlNbzRPaF85YUZKMW1DU0NiZmJJOUhtU2daRGNlM21NZjdIMUtyTEVPR25jN3ZabmotM3FLYUJUeU8tVm1CNUtlTGlJcXJFb2RxbVJ6WVVhWldZc0FaRkZ5VjcteWVCWGVfcmtYeEV0TklfRFhaMVR2Z9IBuAFBVV95cUxNSUplZ1JSdGZoVWVSZ01lUWdTenlqdXdjMWwtbDBDUHZHYnVSUTZFN3NJQzAzNU40UlF2ckRHbWZTSHYyVGM2bGpJRHc2WnV2LTBhdXg3SlZGMkFBOWZJN3d5c2VNeXZoQ3BfNG5oQUF3dHpCRlJ4UHhKZFJYSzdnVW8xcUV5b3dncFkzQ2dQZEk2QXlraExZR1p6WDVwUlVGaTlvcm9ocWJ6NEw4YkVIMmFPNWxfTUla?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHJyV0RkNnZvZXZfdHdoRDNsb3F4TThtOUZsSEdfcVNzV0JZNWl5SGczMWxfX01lczFsQlh3NUpsdndyZWQxSG8tR25HRFU1WWd3cnFPR2lUcDNEYU1abWhXdjFlN2o3SDFua0dNRC01RmtoekhZNUlsT1RjaWIxVS1oLV9UU2Ytdk9QVjcyVmFhWXlzSWtvMU5EbGxHdUtWSVHSAacBQVVfeXFMTVhyYlM2LUhhWFQ3YTNFcGVRcUVTbjNreGdUQVRHTUE1WHg1ZjdpaWZxQzRqVVNlR2RKOXJlYXlMcVpvTllIemw3bU5CbTBOY1BzckFKVE1hbGdkaTNZWjBUeXRiMUF0dHRMck1Jc0lsWi1PREU0RjZGRXNkMFRvaFBDUzVrWWRvRTFqNWdWd095X2tSZ0ZMSURxUERwZVNwbGxNS19nWUE?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "detikNews"
+    "detikcom"
    ],
    "hot": [],
    "sc": 40,
-   "ts": "2026-12-24T00:18:52Z"
+   "ts": "2026-12-24T01:01:58Z"
   },
   {
    "k": "news",
@@ -1114,7 +1095,7 @@
    "av": "",
    "followers": 0,
    "cap": "Jika Isra Mikraj Diadaptasi ke Layar Animasi Film Ibra",
-   "snip": "Jika Isra Mikraj Diadaptasi ke Layar Animasi Film Ibra Tempo.co Sinopsis, Daftar Pengisi Suara, dan Jadwal Tayang Film Animasi Ibra Menembus Langit Kompas.com Syakir Daulay Sempat Minder Diminta Isi OST Film Animasi Ibra Menembus Langit Med",
+   "snip": "Jika Isra Mikraj Diadaptasi ke Layar Animasi Film Ibra Tempo.co Syakir Daulay Minder Diminta Isi Soundtrack Film Ibra Menembus Langit Kompas.com Keanu Reza Ungkap Arti Persahabatan Usai Jadi Pengisi Suara Tokek di Film Ibra Menembus Langit,",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1285,28 +1266,6 @@
   },
   {
    "k": "news",
-   "u": "IDN Times",
-   "name": "IDN Times",
-   "av": "",
-   "followers": 0,
-   "cap": "5 Momen Persahabatan di Serial Upin & Ipin yang Bikin Terharu",
-   "snip": "5 Momen Persahabatan di Serial Upin & Ipin yang Bikin Terharu IDN Times Mengapa Lagu-Lagu dalam Upin & Ipin Mudah Diingat Penonton? IDN Times [QUIZ] Dari Karakter di Upin Ipin, Ini Quote Untukmu yang Sedang Berjuang IDN Times [QUIZ] Jika Ka",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZnAxN05fRmoyY00yeHJ5MkJvc09YRENEbno0eWZxaUowSDRKWnliSW9Mc01QQjcxX0diM3NCRTdub09pNDhXa0ptLU1Uak9ZR25BTUdlVWhQOVdPMDNoaVk4WmlFTnhqdkR4dWpZVmVvMDVFRGdnUnY0Yl9lNUFDVmxjRml1dnJPNGJVS3pOUW13akhiQ0lVTjdQRldsTG85Y1FKZ0h30gGrAUFVX3lxTFB6ZG9kaXhWU1VWalhTTjFTRjNDV2l0Yy1yNW93RHllWF8taHlMY29VYzRnTGxSRnU3S1JtTDkydDd0dFpTZVdRN2pyc3NYclFreVliNV9Wa3d0dHVPZHZHUjh1S1dUd0FUZy1RanVidk40WVFwRm9wTlQwZmVWRzBfcjVBcVZCWGQyWTdjcE5kVHJoSktvYWNkVTFIOEFETjFrckZWckFkUlNaNA?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "IDN Times"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-23T03:19:00Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -1329,47 +1288,25 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
+   "u": "IDN Times",
+   "name": "IDN Times",
    "av": "",
    "followers": 0,
-   "cap": "Aa Juju Kini Direhabilitasi, Efek dari Coba Narkoba di Thailand",
-   "snip": "Konten kreator Aa Juju direhabilitasi setelah terjerat kasus penyalahgunaan narkoba. Ia pertama kali mencoba narkotika saat liburan di Thailand.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/22/aa-juju-1797926575169_169.png?w=360&q=90",
+   "cap": "Mengapa Lagu-Lagu dalam Upin & Ipin Mudah Diingat Penonton?",
+   "snip": "Mengapa Lagu-Lagu dalam Upin & Ipin Mudah Diingat Penonton? IDN Times [QUIZ] Dari Karakter di Upin Ipin, Ini Quote Untukmu yang Sedang Berjuang IDN Times [QUIZ] Jika Kamu Gen Z, Siapa Karakter Upin Ipin yang Relate Denganmu? IDN Times Jika ",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261223080510-234-1442097/aa-juju-kini-direhabilitasi-efek-dari-coba-narkoba-di-thailand",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaFBZZE9KcVV5UmtxdkptZDBsZERQbktCdWhvNTJTT0U2VDFZVGJvUHNQUVpMWXYwRjBVN0hFeDFsUy1CRnFkNllDWWF6amhhVlB4QUg0czNWQ0twa1k1bkt3d2wxSDNmdTNUZXBiWnpWU0ttOUtTSGhfbGhqZGdTWE96RXl1SkFXMS1yUlpZZ2N4WHp3Y3BjbUZrTjh4VkxtdFphcE5GSm9XWHA3Zm1kNGRRTWwwaHA4YTNnWXpTQmLSAcYBQVVfeXFMTi1FSGhIdW50NFFfWTNTTGpBc1FCVThvUlF5VW01VVhMdjNZaU9idFlNYmcwVXlXM3NtRndJWFBiZmxOcEFpbTYzZXItSDZJSUhuNHJRR0Zsckk2Y29UblJMLVNmN0UyRVNzSk5TUGYtcUpodWttNjhaejNwMk42c3UweFJubE5sWnV3SkVtcUFPc096LW5lRXZzWF9BY0RoeHcxWjFUVk5wRjhMc3c5WDBIV1F5UGc4bkxpVEZCWHlaamF1V2tB?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "CNN Indonesia"
+    "IDN Times"
    ],
    "hot": [],
-   "sc": 30,
-   "ts": "2026-12-23T01:30:00Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Demam Dunesday, 3726 MDPL dan Pulang Kampung Tetap Bertahan",
-   "snip": "Di tengah semarak Avengers: Doomsday dan Dune: Part Three, ada dua film Indonesia yang masih kokoh di box office.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/14/fenomena-sinema-dunesday-1797222594959_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261222185924-220-1441994/dua-film-indonesia-ini-sanggup-hadapi-doomsday-dan-dune-3-di-bioskop",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-22T23:30:06Z"
+   "sc": 20,
+   "ts": "2026-12-22T13:04:00Z"
   },
   {
    "k": "news",
@@ -1483,25 +1420,25 @@
   },
   {
    "k": "news",
-   "u": "Duniaku.com",
-   "name": "Duniaku.com",
+   "u": "Beautynesia",
+   "name": "Beautynesia",
    "av": "",
    "followers": 0,
-   "cap": "Pembahasan One Piece 1202, Kisah Sedih Shuri dan Momen Keren Brook!",
-   "snip": "Pembahasan One Piece 1202, Kisah Sedih Shuri dan Momen Keren Brook! Duniaku.com Mungkinkah Kekuatan Jiwa Brook Bisa Memutus Kontrak Imu One Piece? Duniaku.com Spoiler One Piece 1203: Usopp Siapkan Senjata Rahasia untuk Selamatkan Elbaph Med",
+   "cap": "Ramalan Zodiak Minggu Ini: Hubungan, Karier, dan Keuangan di 21 - 27 Desember 2026",
+   "snip": "Ramalan Zodiak Minggu Ini: Hubungan, Karier, dan Keuangan di 21 - 27 Desember 2026 Beautynesia Ramalan Zodiak Aries Hari Ini 22 Desember 2026: Karier Menguat Fimela.com Selasa Penuh Kejutan! Capricorn Punya Kesempatan Bersinar, Bagaimana Na",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUVlkRDB4U28tcWNqVlhOaTlRNzNzc0x6RkRidUo0TzVEWVIycEVsNUc3cnVQbFdPMHQ5QUhlRU9fV0RHRmR5Y1NuRkxZMWZzbG1uajYtM3hlWmFtOHlRSllFT1FpcFhhZGxVbTNFQ3V5WUFCckJpU0Y5eEFnYVhjbGl1RkxsdlBDdE1VZU9sNGZHUVgzNGk40gGcAUFVX3lxTFA1N1BoZlFGR055ZlZiTThJZ2V0T0YzTEV4aHlWaUQ3bWNKeDlVOTJVQkdnaTJzS2t0RFRUNmFVNTNuMFBCb2FtWVVaTTUyY0tQWVpCZHFzRWpBYUhfN3FsX3F4bHZrQkx3VjNSdGN6Tm5pVDJmSWZSenNnNEhyM3Y3c2U0MXlHdUtpU05MNk9wUjUzX2dxbk9IVmNyQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaEE3QUxTa1JSNElwa3ZJcm9NakdkRWt2U291clJVZElNS3hoWVJtN2dDYVhZS21UYzV2ODJwa3NYbHdTa2NSY0NDWDZFYVdtOV9UTFhHMlZYblFXM2pETW5FNTBMSW44R3k3aUt2bHV1YTEzWjI4WmxKTDlFaldMYTBfQmJxOWVhWXNSQnpxQVN0eDFXQXFSLUFNNXdMRnJPaDMzSUt0M2NHX0tMTUU0OThoMUhBOUU4U19n0gHAAUFVX3lxTFBDSF9Eb0tJQWJ2OFk4bTZlYkNad0ZLMnM0VDFhN0VsSTJSUDJBaDRIQWoyTE1ZQUQ2VjNORzdPdloya0RFbkh1d25ITXFfMFdLMFU1ZVFzdVZkMVBIVkVEMjN1U2dQUl9PTUdkdEd1RHhCQVFKUk9BTlpvOE9Cd2VDbVZzS25oS04xYzR4Q2Ixa1ZUeDJ5UUxxaFBJY2V5U0kxVWIzb0piWlB4R1RGaTdsMUVnZ1F1bWVJVVpwTDR0MA?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Duniaku.com"
+    "Beautynesia"
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-21T02:04:02Z"
+   "ts": "2026-12-21T04:00:43Z"
   },
   {
    "k": "news",
@@ -1510,7 +1447,7 @@
    "av": "",
    "followers": 0,
    "cap": "5 Shio yang Kariernya Melejit pada 2027, Salah Satunya Babi",
-   "snip": "5 Shio yang Kariernya Melejit pada 2027, Salah Satunya Babi Kompas.com Tradisi Shio Kambing Api 2027 dalam Inspirasi Desain Mahjong Ways, Mengenal Filosofi Kreativitas dan Keharmonisan MMC Kabupaten Gunung Mas 3 Shio yang Diprediksi Beruntu",
+   "snip": "5 Shio yang Kariernya Melejit pada 2027, Salah Satunya Babi Kompas.com Ramalan 2027: 6 Shio Ini Diprediksi Paling Hoki CNBC Indonesia 4 Shio Paling Beruntung di Penghujung 2026, Naga hingga Ayam Diprediksi Banjir Kabar Baik Pontianak Post P",
    "img": "",
    "vid": false,
    "vt": "NEWS",
