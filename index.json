@@ -1,69 +1,6 @@
 {
  "topics": [
   {
-   "t": "Knicks Vs Spurs",
-   "q": "knicks vs spurs",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "Bleacher Report",
-    "NJ.com",
-    "Billboard"
-   ],
-   "d": "2026-12-25",
-   "url": "https://bleacherreport.com/liveblogs/25548853-san-antonio-spurs-vs-new-york-knicks-live-nba-updates-scores-and-highlights",
-   "n": "San Antonio Spurs vs. New York Knicks Live NBA Updates, Scores and Highlights",
-   "vol": 500,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Kevin Feige",
-   "q": "kevin feige",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "detikcom",
-    "Jawa Pos",
-    "BeritaSatu.com"
-   ],
-   "d": "2026-12-25",
-   "url": "https://www.detik.com/pop/movie/d-8813103/kevin-feige-pastikan-avengers-secret-wars-jadi-akhir-dari-multiverse-saga",
-   "n": "Kevin Feige Pastikan Avengers: Secret Wars Jadi Akhir dari Multiverse Saga",
-   "vol": 100,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Hbo Max Harry Potter Series",
-   "q": "hbo max harry potter series",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "CNBC Indonesia",
-    "IDN Times",
-    "detikcom"
-   ],
-   "d": "2026-12-25",
-   "url": "https://www.cnbcindonesia.com/research/20261225160909-128-797223/dunia-sihir-harry-potter-tak-seindah-cerita-ekonominya-bobrok-korupsi",
-   "n": "Dunia Sihir Harry Potter Tak Seindah Cerita: Ekonominya Bobrok-Korupsi",
-   "vol": 100,
-   "vu": "pencarian"
-  },
-  {
    "t": "Hampir 150 Ribu Kendaraan Masuk Jakarta, Diduga Dipicu Konser BTS",
    "q": "Hampir 150 Ribu Kendaraan Masuk Jakarta, Diduga Dipicu Konser BTS",
    "cat": "Musik",
@@ -117,32 +54,96 @@
     "Liputan6"
    ],
    "hot": [],
-   "sc": 68,
+   "sc": 58,
    "ts": "2026-12-25T13:28:33Z"
   },
   {
    "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
    "av": "",
    "followers": 0,
-   "cap": "Kevin Feige Pastikan Avengers: Secret Wars Jadi Akhir dari Multiverse Saga",
-   "snip": "Kevin Feige Pastikan Avengers: Secret Wars Jadi Akhir dari Multiverse Saga detikcom Tom Holland Bakal Kembali Jadi Spider-Man di Avengers: Secret Wars! medcom.id Daftar Film dan Serial Marvel 2027, Gak Cuma Avengers: Secret Wars IDN Times D",
-   "img": "",
+   "cap": "Sibuk Syuting Sinetron Stripping, Verlita Evelyn Pilih Rayakan Natal Sederhana di Jakarta",
+   "snip": "Verlita Evelyn hanya mendapat jatah libur dua hari.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/7goBgkEz4GRTT9rhdQ1r8oo4eb0=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/1403704/original/dadd972ba557c5eaa630f2b78cf7f135lyn_-_Gal_5.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzV1VTJMOEpSaHI2b0VSNl9ubl80MV9XMi1LdWVQTmpWcmNUQ0RwOGdwX3FPejZjZktyMjV4dnZLc195MDM5dDdJRWFYVkh5SzItRjdVQlpDU2VMc1REUWs1VTZFYU81QkljMHVrMTJ0LWpXMWxHamF3Qkd1V2RDazh5NVo3bzhiRXZGb3Y0ekFnM0Y1d18tR3p0TE9WbFhzM1N2elNYdnpQN05WdzBPNXlVX3Vqd9IBuwFBVV95cUxPa0JVelFVZG9zb2ctQXhOT2hieEcxTGFicTF3T1poUFY4bUhKeU91LXU5ZFBjM3VpUGloZm9HeUplejJlbm1DZGR2Ri1TaGxBMWJaWW4za2RVQWdCQzZtRUw5UHZLV1hqSXdvTWRFanZ4NDU4S2FDSTJoVmRqYmdudU1SLTFSbzAydHFFYUlZeGJzVEVSOGNaUW9CeV9nOXpzZ0s2a0ZuY3pNYWxfNjl1Y1dwN1JzOWhuaUJV?oc=5",
+   "url": "https://www.liputan6.com/showbiz/read/8360209/sibuk-syuting-sinetron-stripping-verlita-evelyn-pilih-rayakan-natal-sederhana-di-jakarta",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "detikcom"
+    "Liputan6 Showbiz"
    ],
-   "hot": [
-    "Kevin Feige"
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-25T22:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "ARMY Bomb Raksasa Mejeng di SCBD Jelang Konser BTS, Wamen Ekraf Ungkap Pujian",
+   "snip": "Kehadiran instalasi ARMY Bomb diharapkan membuka peluang bagi pelaku ekonomi kreatif dan UMKM, jelang konser BTS di Indonesia.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/BByieMUmYoDluLX4QvC3ImtvZSs=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9426668/original/010730300_1798221055-WhatsApp_Image_2026-12-25_at_21.09.55.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8360212/army-bomb-raksasa-mejeng-di-scbd-jelang-konser-bts-wamen-ekraf-ungkap-pujian",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
    ],
-   "sc": 65,
-   "ts": "2026-12-25T06:20:55Z"
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-25T18:02:48Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Kevin Feige: Setelah Secret Wars Semesta MCU Kembali Tunggal",
+   "snip": "Marvel Cinematic Universe (MCU) akan mengalami perombakan besar setelah Avengers: Secret Wars dirilis pada 2027.",
+   "img": "https://akcdn.detik.net.id/visual/2019/04/08/0ff00b4c-7eb0-4661-b0d4-7f50851fa241_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261225004000-220-1442781/kevin-feige-setelah-secret-wars-semesta-mcu-kembali-tunggal",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-25T18:00:25Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Bikin Haru, King Faaz Menangis saat Beri Kado Spesial di Ulang Tahun Ke-5 King Zhafi",
+   "snip": "Sebagai kakak tertua, King Faaz telah menyiapkan hadiah istimewa yang sesuai dengan kesukaan adik bungsunya.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/895vMAmhae4Ir3E-gcXLAf4lZyA=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9426605/original/040731200_1798210961-1000710228.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8360188/bikin-haru-king-faaz-menangis-saat-beri-kado-spesial-di-ulang-tahun-ke-5-king-zhafi",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-25T17:12:51Z"
   },
   {
    "k": "news",
@@ -168,6 +169,29 @@
   },
   {
    "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Leony 'Trio Kwek Kwek' Menikah dengan Kekasihnya di Selandia Baru",
+   "snip": "Leony Vitria Hartanti resmi menikah dengan Charles Seaman pada 22 Desember 2026. Pernikahan digelar di Selandia Baru.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/24/leony-menikah-dengan-charles-seaman-di-selandia-baru-1798097489120_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261224144312-234-1442658/leony-trio-kwek-kwek-menikah-dengan-kekasihnya-di-selandia-baru",
+   "likes": null,
+   "com": 0,
+   "m": 2,
+   "src": [
+    "detikFood",
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 48,
+   "ts": "2026-12-24T07:47:17Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -185,7 +209,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T15:37:06Z"
   },
   {
@@ -207,7 +231,7 @@
     "www.suaralandak.co.id"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T15:31:40Z"
   },
   {
@@ -229,7 +253,7 @@
     "detikcom"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T15:02:41Z"
   },
   {
@@ -251,7 +275,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T15:00:00Z"
   },
   {
@@ -273,7 +297,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T14:52:27Z"
   },
   {
@@ -295,52 +319,8 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T14:42:00Z"
-  },
-  {
-   "k": "news",
-   "u": "detikNews",
-   "name": "detikNews",
-   "av": "",
-   "followers": 0,
-   "cap": "Motif Mantan Pacar Siram Air Keras ke Remaja di Tangerang hingga Tewas",
-   "snip": "Motif Mantan Pacar Siram Air Keras ke Remaja di Tangerang hingga Tewas detikNews Penyiram Air Keras di Tangerang Berkali-kali Menguntit Sebelum Bunuh Korban detikNews Dua Kasus Penyiraman Air Keras di Tangerang, Menyamar Jadi Ojol hingga Ku",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkg2YkVZZnFreGt4eHdyZlBmSlVGNnIta3V5RFViU0NJTkg4VjdLTGU0Y2pUczFfRi1yX2RVN3pOOHBnU2VVVUZkZFA2TWQ3MFZKWU4xeE13WUdNS1pOTFpKeHVXMExXZjdqd2laSkoxeGtFNGktMzNDUWFlblNDTGJwaFE3RXMtNFZ1M0dDWFhmTEpRa1ljeV9HYVFpTzkyekc2ZmtaMUNxamlPV0cw0gG0AUFVX3lxTE1mam0xWHc2WGw1VFEyT3FzMnY4c0ZpT2QtTlo1bGlkY2NCejBsR3NTZnQwRG9hYXA5bEVlOGJoZ3FaZVAwRGFjT0ZKT1B3WjVoenBMOUlWeERwZVFud3YyZWQzeHRzN040eXluZjZ1X3I1akhwZjMxWDV3aVp0RmFMSkdXNXNmWXZCbURLdDVBVjB3am9CdFVlaVN6TEQzYVRnN2xhN2E0Y0RsN2gxVG5nXzRyZw?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikNews"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-25T14:31:48Z"
-  },
-  {
-   "k": "news",
-   "u": "detikFood",
-   "name": "detikFood",
-   "av": "",
-   "followers": 0,
-   "cap": "Potret Inka Williams Kulineran Santai di Jepang hingga Paris",
-   "snip": "Potret Inka Williams Kulineran Santai di Jepang hingga Paris detikFood Viral Channing Tatum Nonton Avengers: Doomsday di Bioskop Bali Bersama Inka Willia MataMata.com Channing Tatum Diam-diam Nonton Avengers: Doomsday di Bali Bareng Pacar, ",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUl9QV0o2ZGVocTg4M1cyVVdJT0tRVXcyLU9tVWt5bFRnVC1yN3YtZTc4THNmNXQ2Z1p0S3VReHQ2b2ctVFBjMXJrT2dENkZqQXhqQklTVFJRYnE1U0N0a0JlR0dpb0RtWFBwVnN3TmJDZHpqejlPb1g2aldWWlFUV2F5TGRxTUwzU1hzZmR5ZDhCQjBnaVdxcEY1R09uMDhGanhnRlA5VHYtd9IBrwFBVV95cUxPak8xT2RMNFFrZmZlS2huankxTUs5dGdFZ0lGWENsMVlkSjJodlBCdGJWMkxPbVUwMUkwRG1TMmZaemFuQm1mYk5iNS1udFhxbU9DX29ZVFh1UDZtWUxtWnloeG5QbjlnM3NURF9wRGlsX2c3X2JCMHktMWJGLXlsRDlmZ1VQTUlETEcwM1FXZW41LUVHLWxZc21wQ3hNZlFMd3M4RVF0MjR3YjdQOHFr?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikFood"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-25T14:00:45Z"
   },
   {
    "k": "news",
@@ -361,7 +341,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T13:51:34Z"
   },
   {
@@ -383,7 +363,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T13:45:17Z"
   },
   {
@@ -405,7 +385,7 @@
     "Liputan6"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T13:42:02Z"
   },
   {
@@ -427,7 +407,7 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T13:39:40Z"
   },
   {
@@ -449,7 +429,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T13:04:03Z"
   },
   {
@@ -471,30 +451,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T13:00:42Z"
   },
   {
    "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
+   "u": "Wolipop",
+   "name": "Wolipop",
    "av": "",
    "followers": 0,
-   "cap": "Soal Eksperimen Gagal Doctor Doom",
-   "snip": "Soal Eksperimen Gagal Doctor Doom detikcom Apakah Doctor Doom Lebih Kompleks daripada Thanos di MCU? IDN Times Cerita Unik di Balik Aksen Doctor Doom di Avengers: Doomsday Radar Malang 5 Fakta Doctor Doom, Villain Marvel yang Kecerdasannya ",
+   "cap": "Jelang Konser di Jakarta, Intip Outfit Mewah Jungkook, V, Hingga J-Hope BTS",
+   "snip": "Jelang Konser di Jakarta, Intip Outfit Mewah Jungkook, V, Hingga J-Hope BTS Wolipop Menonton Konser Memang Seserius Itu Kompas.id 4 Inspirasi Purple Makeup yang Cocok untuk Nonton Konser BTS IDN Times Siap Tampil Beda, ARMY Ini Bakal Paduka",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdllaY09UZjM3UUZPVVBZX0Vwc0NNMXk2Z0V0VmsxX1FvQXktXzdmT2VRVzB4cGtDLXJBUWhhbVFGZ2ZlWGtqdjY3ZlJqVW1lU0pMSGRUQUttVnRIMnMyNHBqbVJTLTg3ZDN6YXA3dUppbU5oZVRNWjZmNXM5RFhNOdIBhgFBVV95cUxNMGF3RWNZWVBBQlVJUnJ5a1AxWG4yQno5UmJJWDlfbTY1MnZLb19OOXJUWDBxZm83VVZhbXAzQzFOTlA5bDZvMWM5bndlWExUVnZWLTlua1JXa2lGb3IyaTJGZnljakJpcENzaDE2T3V0V0pIOFFidEVpVVFVR1k2SXhIdlFFUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVJNTzZSaHZaWVVkeWV2aTJuR3hBYnVoN3l3Y0NHN0JFaWRjRDRDMjJfM1lqak9Mci1kV3dfMm9iUXlkLU9kNXBvOVY4Y3I5bXVNMmg1bmE1dUx3Qm54RWlfTjRyaF94Mkw5Y09xTmY2ZlROUmxVQVZNRENxY0tYYlNaN2RrQmdjQklmTGRfajBRWXQ4eXdac0lxcXRpUlc0eG9pZU5BQ1o5SVluSFllck1TQ053WFZlaUJxR9IBwgFBVV95cUxNTXpzOVJNN1RqSzFBRkNjdWdMVXJhMUxCZGVpcTVPWTBSLWVxYUxXRVdRYk1CVlMtakRMQUlhX2thdnZlWjhnM3FCT0dWYjVob3cwLVBONEN1SDZ2bTBHN1NJeWZQZjFlcmNxemtCeFZicmxvNUlTOEVYT3ZDNEdMZ2NncVkybkdsV0pocWljS3NndWpQeXlmQ0N2anlxWk02X0VXbXUwQm5ZUmN3Z3o0bDF6UWRwSnRIc2lYNC1DNTVCQQ?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "detikcom"
+    "Wolipop"
    ],
    "hot": [],
-   "sc": 50,
-   "ts": "2026-12-25T12:16:06Z"
+   "sc": 40,
+   "ts": "2026-12-25T13:00:15Z"
   },
   {
    "k": "news",
@@ -515,7 +495,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T12:10:03Z"
   },
   {
@@ -537,7 +517,7 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T12:09:08Z"
   },
   {
@@ -559,7 +539,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T11:30:44Z"
   },
   {
@@ -581,31 +561,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-25T11:10:38Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Leony 'Trio Kwek Kwek' Menikah dengan Kekasihnya di Selandia Baru",
-   "snip": "Leony Vitria Hartanti resmi menikah dengan Charles Seaman pada 22 Desember 2026. Pernikahan digelar di Selandia Baru.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/24/leony-menikah-dengan-charles-seaman-di-selandia-baru-1798097489120_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261224144312-234-1442658/leony-trio-kwek-kwek-menikah-dengan-kekasihnya-di-selandia-baru",
-   "likes": null,
-   "com": 0,
-   "m": 2,
-   "src": [
-    "detikFood",
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 48,
-   "ts": "2026-12-24T07:47:17Z"
   },
   {
    "k": "news",
@@ -834,7 +791,7 @@
    "av": "",
    "followers": 0,
    "cap": "Rumah Kevin Home Alone Seharga Rp 101 M, Gaji Ortunya Ternyata Masih Kurang!",
-   "snip": "Rumah Kevin Home Alone Seharga Rp 101 M, Gaji Ortunya Ternyata Masih Kurang! detikcom Film Lama yang Selalu Menghangatkan Libur Akhir Tahun Kompas.id Menjemput Hangat Akhir Tahun di Desa Lewat Nostalgia Home Alone Kompasiana.com Nonton Home",
+   "snip": "Rumah Kevin Home Alone Seharga Rp 101 M, Gaji Ortunya Ternyata Masih Kurang! detikcom Film Lama yang Selalu Menghangatkan Libur Akhir Tahun Kompas.id Nonton Home Alone di Mana? Ini Link Streamingnya Duniaku.com Menjemput Hangat Akhir Tahun ",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -892,6 +849,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-25T07:11:12Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Kevin Feige Pastikan Avengers: Secret Wars Jadi Akhir dari Multiverse Saga",
+   "snip": "Kevin Feige Pastikan Avengers: Secret Wars Jadi Akhir dari Multiverse Saga detikcom Tom Holland Bakal Kembali Jadi Spider-Man di Avengers: Secret Wars! medcom.id Kevin Feige: Setelah Secret Wars Semesta MCU Kembali Tunggal CNN Indonesia Daf",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzV1VTJMOEpSaHI2b0VSNl9ubl80MV9XMi1LdWVQTmpWcmNUQ0RwOGdwX3FPejZjZktyMjV4dnZLc195MDM5dDdJRWFYVkh5SzItRjdVQlpDU2VMc1REUWs1VTZFYU81QkljMHVrMTJ0LWpXMWxHamF3Qkd1V2RDazh5NVo3bzhiRXZGb3Y0ekFnM0Y1d18tR3p0TE9WbFhzM1N2elNYdnpQN05WdzBPNXlVX3Vqd9IBuwFBVV95cUxPa0JVelFVZG9zb2ctQXhOT2hieEcxTGFicTF3T1poUFY4bUhKeU91LXU5ZFBjM3VpUGloZm9HeUplejJlbm1DZGR2Ri1TaGxBMWJaWW4za2RVQWdCQzZtRUw5UHZLV1hqSXdvTWRFanZ4NDU4S2FDSTJoVmRqYmdudU1SLTFSbzAydHFFYUlZeGJzVEVSOGNaUW9CeV9nOXpzZ0s2a0ZuY3pNYWxfNjl1Y1dwN1JzOWhuaUJV?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-25T06:20:55Z"
   },
   {
    "k": "news",
@@ -1010,7 +989,7 @@
    "av": "",
    "followers": 0,
    "cap": "Konser BTS di GBK Jadi Pembuktian Jakarta Tidak Kalah dari Singapura",
-   "snip": "Konser BTS di GBK Jadi Pembuktian Jakarta Tidak Kalah dari Singapura detikTravel Pemprov DKI Jakarta hadirkan cahaya ungu sambut BTS ANTARA Foto 149.822 Kendaraan Masuk Jakarta Dipicu Konser BTS di GBK Besok detikNews Warna Ungu di Penjuru ",
+   "snip": "Konser BTS di GBK Jadi Pembuktian Jakarta Tidak Kalah dari Singapura detikTravel Polri: 149.822 Kendaraan Masuk Jakarta Jelang Konser BTS Kompas.com Konser BTS Bikin Transjakarta Beroperasi Lebih Lama, Ini 12 Rutenya CNBC Indonesia Konser B",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1054,7 +1033,7 @@
    "av": "",
    "followers": 0,
    "cap": "Sule Kesal Lagu Dangdut Ciptaan Rizky Febian Berakhir untuk King Nassar",
-   "snip": "Sule Kesal Lagu Dangdut Ciptaan Rizky Febian Berakhir untuk King Nassar detikcom Lihat judul & perspektif lainnya di Google Berita",
+   "snip": "Sule Kesal Lagu Dangdut Ciptaan Rizky Febian Berakhir untuk King Nassar detikcom Komedian Sule mengaku sempat kesal karena lagu garapan Rizky Febian batal direkam dan justru diberikan kepada King Nassa MataMata.com Sule Ungkap Kekesalan ata",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1076,7 +1055,7 @@
    "av": "",
    "followers": 0,
    "cap": "Alasan Russo Brothers Pilih Tobey Maguire Jadi Spider-Man di Avengers Doomsday",
-   "snip": "Alasan Russo Brothers Pilih Tobey Maguire Jadi Spider-Man di Avengers Doomsday detikcom 8 Meme Spider-Man Versi Tobey dalam Avengers: Doomsday, Usia 50 Tahun? IDN Times Pemeran Spiderman Tobey Maguire Meninggal Dunia Desember 2026 karena Sa",
+   "snip": "Alasan Russo Brothers Pilih Tobey Maguire Jadi Spider-Man di Avengers Doomsday detikcom 8 Meme Spider-Man Versi Tobey dalam Avengers: Doomsday, Usia 50 Tahun? IDN Times Alasan Tobey Maguire Jadi Spider-Man di Avengers: Doomsday dan Petunjuk",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1090,6 +1069,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-25T01:02:20Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Justin Timberlake Berhenti dari Alkohol 2 Tahun Usai Ditangkap",
+   "snip": "Justin Timberlake Berhenti dari Alkohol 2 Tahun Usai Ditangkap detikcom Justin Timberlake Sempat Tolak Ungkap Pelecehan Seksual Masa Kecil di Film Dokumenter Media Indonesia Di Balik Serial Timberlake: antara Upaya Pulihkan Citra dan Realit",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkJmdHNNY21UaU05Rlg0QmNxd0NGQ3lTemQ2RWI0YTZPa1QzQXlKbG5YQi1kRk4zZUtiSk1kalNsdVpQMXNZRVJkRVZacEtYS242Uno4blZXcVk5ZHd3MndUZjE1SS1wQU0zaXpzTTZqV0U2RlZVZmhPUVhBeGJwZk5DQzlzT1ZHUFdRMnBVYXNsZUVSVkFxVExRV0drVnE1RmUxMGJwa2hUZzjSAbABQVVfeXFMT0xkVi1DelVYN2lDaEgtUGpuVmx5U2dPb2JvS3JJWUhLcVJrTm9rclkxTjIyV2VhMF9QdkZuUDg0NlpCaTFDbnZIYlU0QWlOZHJrSTFYMjRBbWFLNG9CQWdaVURWYzZmVVE5RjVsS1ZkTlJ6V3cxenVTbWIwN2pvb2doMElVeUtSMG9Ldl8xaXpMU1Yxb0JhOGVMNkV0Znk1eFlNZlBlZFVNcFNqMTRtSms?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-24T23:03:05Z"
   },
   {
    "k": "news",
@@ -1110,7 +1111,7 @@
     "detikHealth"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-24T22:04:31Z"
   },
   {
@@ -1132,7 +1133,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-24T21:00:42Z"
   },
   {
@@ -1154,7 +1155,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-24T18:00:07Z"
   },
   {
@@ -1244,28 +1245,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-24T14:05:49Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Anjasmara Kuliah S1 Lagi di 2027, Selesaikan Pendidikan Tertunda",
-   "snip": "Anjasmara Kuliah S1 Lagi di 2027, Selesaikan Pendidikan Tertunda detikHOT Anjasmara siap kembali jadi mahasiswa di usia 51 Tahun, ingin tuntaskan kuliah S1 yang sempat tertunda Brilio.net Lanjut Kuliah S1 di Usia 51 Tahun, Anjasmara: Selesa",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0RiNU5BQkN1S21Wb1ZOLTdtbHhvdE5ZOGZUa0hySk5LNUNBQ1VVRUdxSVhPbDhkSVdiZW43UExyc2VIcXlQeDZmTHhzODBLUVNoZjlpUFYzd2EyOXdPZmZaMk5raldNdk9LZE9JbzJGaHJQZ1E0VEhZWUdLYnFCZTVvS0poU0NPcEFUUS1GT1IySEQ4R21telV2OVpFUXZkSzA00gGoAUFVX3lxTE9fM2dpeUQ4VDZiVDdLdW1yUEE4eTRySXFQSUxzRC10bW9uOERNV2R1ZGZXSmJyOWZMYnFGU1dSb2VUNzZJR3BDOWgtTVJVNXlQSkp1bkdaVmhEUHJPdGEwSWVDeFVZOXh4bFVSa2RIVFNHNUtjSXF1NndBbTZvVWVFejJFYmdQSExsb25Nb1pIcTBCLVNWNWFBZzdYcnRlbVR2b2RqNDZaeg?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-24T14:05:46Z"
   },
   {
    "k": "news",
@@ -1445,38 +1424,16 @@
   },
   {
    "k": "news",
-   "u": "detikInet",
-   "name": "detikInet",
-   "av": "",
-   "followers": 0,
-   "cap": "Deretan Foto Pertama di Dunia yang Jarang Dilihat Banyak Orang",
-   "snip": "Deretan Foto Pertama di Dunia yang Jarang Dilihat Banyak Orang detikInet",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdXBadTF2MGdVQ2ppbGYwTVRBTS02WjRFWk9fVFRHbVVLejh4SnJuMzctZkY5dFZTZHgwMnlwV3BvbGZBcHk3UGxqNkt0T0dfbDRFYnBHWmVaazA4TXpnS3FTWml4dmJhZkdrUGFocTlnRFRGWi05b1JpYjdhaFppUXVFb3hyTDZTMDAxYjBWMWlKSFNKMFpsMkREbWEwUnF1N1RLREtLb9IBrAFBVV95cUxNSVhLdThEcDBQaEZqalJ6UGdnYTVjZkZzb2J5X1hEMGxwMXhUTWFHUk04WXVzZEFwN3JkOUJlS1l3ZGUwbFVIbjczSjg3YUJWRFNJWVNIRmpOcHMzWFM5N1ltX2pLNFBGbmQyQTRHcE5XREJMa2pZeDRneUxTblp5c3UwRkFtRnZQTFVhSnVxM2NFOXdzdFgyeXZKYVVYTi1HX0d5Ql9rV3E2X0dx?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikInet"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-24T01:30:12Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
    "cap": "Apa Saja yang Dikritik Penonton dari Avengers: Doomsday?",
-   "snip": "Meski menjadi salah satu film yang paling dinantikan penggemarnya hingga memuncaki box office, Avengers: Doomsday tak terlepas dari berbagai ulasan negatif.",
-   "img": "https://akcdn.detik.net.id/visual/2026/11/24/film-avengers-doomsday-2026-1795489597376_169.jpeg?w=360&q=90",
+   "snip": "Apa Saja yang Dikritik Penonton dari Avengers: Doomsday? CNN Indonesia 5 Hal yang Bikin Doomsday Terasa Kurang, Film Avengers Terburuk? IDN Times Avengers: Doomsday Ngegas di Box Office, Chris Hemsworth Sebut Thor Jadi Puncak Kariernya Lipu",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261223161340-220-1442378/apa-saja-yang-dikritik-penonton-dari-avengers-doomsday",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVJNcWRLd1JmZVhjMDR6Z1VUYnFmbDdHZkJ4aG43WC1rX2U2UFBBUG85TGw1MVNzcTFwd1MzSWM0c1ZtRlJyTnpZSGZwMWUtLU1kQlZvMV9QWTBFYWZwVHZsbXlTWWd1Sm01ZDVET2Z2MWhCZUxYTnhWMTI5MVptSDJCeU9lZlU4aV85WWRXaV8zd2tNalgtV0I1c1FGRVdEaFRnaUZBTWhwWjBQTzFlY1c2MDA1QmQ3ZEHSAb8BQVVfeXFMTlZ0Y3dwWmVhY1FpazA0dlZYQlp3OG1yRTh0bDg4MXZZRTdkaTRNMUYwMkZERnBrOXdzMHZDSktaUUlCOTBjcWFscDBhVTRST2VqUXZZZWQyeHdBeUxqQ2lqSTIwZXZ5Uy1fTjhYdll2VUF0S3BwYlNhYVVmUXByQVVZLXdWc3R1NDNYWlcySkdiQXZsT2RTVkZ1U1ZRU2d0UTU2dGhCMXk2SFplVXBtYmFmUG5nMzVIc0lpQWMyOWc?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1508,6 +1465,28 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-12-23T09:30:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6.com",
+   "name": "Liputan6.com",
+   "av": "",
+   "followers": 0,
+   "cap": "Gaya Berani Bianca Censori Saat Perbarui Janji Pernikahan, Kenakan Bodysuit Putih Transparan",
+   "snip": "Gaya Berani Bianca Censori Saat Perbarui Janji Pernikahan, Kenakan Bodysuit Putih Transparan Liputan6.com Gaya North West Mencuri Perhatian di Pernikahan Kanye West, Pakai 'Gigi' Hitam Wolipop Kubah Putih Misterius Muncul di Rumah Kanye Wes",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTUxanZ0OGdBdXRVYmZDenRUY0F3YU43cDlTZnJiRmpUOGVVbi1LVFhWNDZqSXJvVkJEMlJUWDc2QlRmc002cWZlXzBCZ3hjTGhOVnhQMHZfQVY4MkNHQVEzd29hNjlkRElDUVNVczJyS2NPZDFva0VNNVFQcFlxOTM5dm5wZjlQQnU4ZTNtd3F1bGpwSC1Oc0Rzal9VbU54dmMyRGNkaVRnNmRnSlNUSEJGWHAtRnpoc25UUk1HcXZEajBNVTZfekRjZzBqODVlTUpnSGhn0gHHAUFVX3lxTFBXRlJoNTNGTk9zd3RYTDdheHFuUFRpZkF1U0cxUTJhNEdhQ3NmeTVORG90VHUwVWxlRWJyUFdsa0pDWkJBdG5LazlkaDBlNUhoYjFzYUs5QTdNdkFrTUxFVkZKRkdsakFFU24yS0lwY0l4eFZEdGhqeWgtcmlLNTFaV1FVdU9UblNxVElPS0JPcDRLRW1SY0ZNV1F6bW5NSENnYXhuNGFIX0JyYVc0bXA5VUpENFRwZmRGYnNjY1FJLTRGLU95QTg?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6.com"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-23T09:00:42Z"
   },
   {
    "k": "news",
