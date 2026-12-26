@@ -1,53 +1,37 @@
 {
  "topics": [
   {
-   "t": "Konser BTS di GBK, Polri Siapkan Pengamanan Berlapis",
-   "q": "Konser BTS di GBK, Polri Siapkan Pengamanan Berlapis",
+   "t": "Saran dari para ARMY untuk nonton konser BTS dengan nyaman",
+   "q": "Saran dari para ARMY untuk nonton konser BTS dengan nyaman",
    "cat": "Musik",
    "reg": "ID",
    "ch": [
     "Portal Berita"
    ],
    "src": [
+    "Antara",
     "Liputan6",
     "CNN Indonesia",
-    "Antara"
+    "Tempo"
    ],
    "d": "2026-12-26",
-   "url": "https://www.liputan6.com/news/read/8360405/konser-bts-di-gbk-polri-siapkan-pengamanan-berlapis",
+   "url": "https://www.antaranews.com/berita/5938352/saran-dari-para-army-untuk-nonton-konser-bts-dengan-nyaman",
    "n": ""
   },
   {
-   "t": "Istana Bantah Kabar Prabowo Pidato Buka Konser BTS",
-   "q": "Istana Bantah Kabar Prabowo Pidato Buka Konser BTS",
+   "t": "BTS Guncang GBK dengan Hooligan Saat Buka Konser, J-Hope: Jakarta, Mana Suaranya!",
+   "q": "BTS Guncang GBK dengan Hooligan Saat Buka Konser, J-Hope: Jakarta, Mana Suaranya",
    "cat": "Musik",
    "reg": "ID",
    "ch": [
     "Portal Berita"
    ],
    "src": [
-    "CNN Indonesia",
-    "detikNews"
-   ],
-   "d": "2026-12-26",
-   "url": "https://www.cnnindonesia.com/nasional/20261226143214-20-1443113/istana-bantah-kabar-prabowo-pidato-buka-konser-bts",
-   "n": ""
-  },
-  {
-   "t": "How to Activate ARMY Bomb for BTS' Jakarta Concerts",
-   "q": "How to Activate ARMY Bomb for BTS' Jakarta Concerts",
-   "cat": "Musik",
-   "reg": "ID",
-   "ch": [
-    "Portal Berita"
-   ],
-   "src": [
-    "Tempo",
     "Liputan6 Showbiz",
-    "detikNews"
+    "Wolipop"
    ],
    "d": "2026-12-26",
-   "url": "https://en.tempo.co/read/2126362/how-to-activate-army-bomb-for-bts-jakarta-concerts",
+   "url": "https://www.liputan6.com/showbiz/read/8360470/bts-guncang-gbk-dengan-hooligan-saat-buka-konser-j-hope-jakarta-mana-suaranya",
    "n": ""
   },
   {
@@ -86,27 +70,28 @@
  "posts": [
   {
    "k": "news",
-   "u": "Liputan6",
-   "name": "Liputan6",
+   "u": "Antara",
+   "name": "Antara",
    "av": "",
    "followers": 0,
-   "cap": "Konser BTS di GBK, Polri Siapkan Pengamanan Berlapis",
-   "snip": "Konser BTS tersebut diketahui berlangsung selama tiga hari, yaitu tanggal 26, 27, dan 29 Desember 2026.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/QRjGDHJuyUqSZuHfSoyhLQvzE4I=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9426897/original/068492700_1798276983-208513.jpg",
+   "cap": "Saran dari para ARMY untuk nonton konser BTS dengan nyaman",
+   "snip": "Sejumlah penggemar yang akrab disapa ARMY memberikan sejumlah saran bagi penggemar yang akan menonton di hari ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/12/26/Jelang-Konser-BTS-Di-Jakarta-261226-fzn-6.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/news/read/8360405/konser-bts-di-gbk-polri-siapkan-pengamanan-berlapis",
+   "url": "https://www.antaranews.com/berita/5938352/saran-dari-para-army-untuk-nonton-konser-bts-dengan-nyaman",
    "likes": null,
    "com": 0,
-   "m": 3,
+   "m": 4,
    "src": [
+    "Antara",
     "Liputan6",
     "CNN Indonesia",
-    "Antara"
+    "Tempo"
    ],
    "hot": [],
-   "sc": 86,
-   "ts": "2026-12-26T09:23:02Z"
+   "sc": 100,
+   "ts": "2026-12-26T15:56:33Z"
   },
   {
    "k": "news",
@@ -114,46 +99,22 @@
    "name": "Liputan6 Showbiz",
    "av": "",
    "followers": 0,
-   "cap": "ARMY Bomb Raksasa Mejeng di SCBD Jelang Konser BTS, Wamen Ekraf Ungkap Pujian",
-   "snip": "Kehadiran instalasi ARMY Bomb diharapkan membuka peluang bagi pelaku ekonomi kreatif dan UMKM, jelang konser BTS di Indonesia.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/BByieMUmYoDluLX4QvC3ImtvZSs=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9426668/original/010730300_1798221055-WhatsApp_Image_2026-12-25_at_21.09.55.jpeg",
+   "cap": "BTS Guncang GBK dengan Hooligan Saat Buka Konser, J-Hope: Jakarta, Mana Suaranya!",
+   "snip": "BTS sapa ARMY dengan bahasa Indonesia yang luwes. Mereka kembali konser di Indonesia setelah hampir 10 tahun.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/ks9qFOhKO6BP9kaWkFfroLEkYF0=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9426945/original/058182500_1798290931-IMG_4690.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8360212/army-bomb-raksasa-mejeng-di-scbd-jelang-konser-bts-wamen-ekraf-ungkap-pujian",
-   "likes": null,
-   "com": 0,
-   "m": 3,
-   "src": [
-    "Tempo",
-    "Liputan6 Showbiz",
-    "detikNews"
-   ],
-   "hot": [],
-   "sc": 76,
-   "ts": "2026-12-25T18:02:48Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Istana Bantah Kabar Prabowo Pidato Buka Konser BTS",
-   "snip": "Mensesneg Prasetyo Hadi membantah hoaks tentang Presiden Prabowo membuka konser BTS. Ia menegaskan fokus pada keamanan dan kenyamanan penonton.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/23/prabowo-subianto-meninjau-pelaksanaan-akad-kredit-massal-perumahan-rakyat-di-malang-1798008478665_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/nasional/20261226143214-20-1443113/istana-bantah-kabar-prabowo-pidato-buka-konser-bts",
+   "url": "https://www.liputan6.com/showbiz/read/8360470/bts-guncang-gbk-dengan-hooligan-saat-buka-konser-j-hope-jakarta-mana-suaranya",
    "likes": null,
    "com": 0,
    "m": 2,
    "src": [
-    "CNN Indonesia",
-    "detikNews"
+    "Liputan6 Showbiz",
+    "Wolipop"
    ],
    "hot": [],
    "sc": 68,
-   "ts": "2026-12-26T08:05:06Z"
+   "ts": "2026-12-26T14:32:02Z"
   },
   {
    "k": "news",
@@ -175,7 +136,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 68,
+   "sc": 58,
    "ts": "2026-12-26T03:57:46Z"
   },
   {
@@ -203,6 +164,380 @@
   },
   {
    "k": "news",
+   "u": "Antara",
+   "name": "Antara",
+   "av": "",
+   "followers": 0,
+   "cap": "Bali Durian Festival 2026 diharapkan dongkrak nilai tukar petani",
+   "snip": "Pemerintah Provinsi Bali mengharapkan Bali Durian Festival 2026 menjadi momentum untuk meningkatkan nilai tukar petani ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/12/26/1001839169.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.antaranews.com/berita/5938331/bali-durian-festival-2026-diharapkan-dongkrak-nilai-tukar-petani",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Antara"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T15:26:36Z"
+  },
+  {
+   "k": "news",
+   "u": "Antara",
+   "name": "Antara",
+   "av": "",
+   "followers": 0,
+   "cap": "Ragam busana penonton konser BTS, dari hanbok sampai rangkaian foto",
+   "snip": "Penonton konser BTS WORLD TOUR \"ARIRANG\" IN JAKARTA hari pertama di Stadion Utama ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/12/26/jelang-konser-bts-di-jakarta-2937449.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.antaranews.com/berita/5938286/ragam-busana-penonton-konser-bts-dari-hanbok-sampai-rangkaian-foto",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Antara"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T13:49:15Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Respons Fuji Saat Penampilan Dibilang Kalah dari SPG",
+   "snip": "Respons Fuji Saat Penampilan Dibilang Kalah dari SPG detikHOT Fuji Tak Keberatan Penampilan Aslinya Ramai Disorot karena Dinilai Beda dari Foto di Medsos Tribunnews.com",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkZXamloUlhTM21DeXMxa1JmZXc2WE14UGJaVWJMOUsyRnE1MENUQWhMZ3haXzFsZ3FVdml2OFVHYnFDaC1ubVhadWZRUmxpWlZpdG5feFlUUFdhMzJ5Ry05OU9VeFRXaEE1SUxPUzFKYjdFZXhLQU5SUUs2bVlqaGxmdnhDVmxMLTA5emVMQ3cweGFx0gGaAUFVX3lxTFA5c3BYSFZ1WVFPOUY1T2tjUU5DWmo2bl9WbE9iRDJZX0t3T2Q4cG5ON1BuQkFmWHNVMDhIeW1uRDl1WFYwMllqUjV2cFFDaXA1SFktd2hXTGpoNFdoN2tQcnhzX1VDRjhuWGREYlZJWHJzYW5CajAtVHRzZzR0WkY5b3hyRUltOF9yUGNwWWt6S2huSE13MC1GR0E?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T13:02:32Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Militansi ARMY Nganjuk: Kerja Part-time dari SMP Demi Nonton BTS",
+   "snip": "Nadia, 19 tahun, jauh-jauh dari Nganjuk demi nonton konser BTS di Jakarta. Ia berbagi kenangan dan mencari teman, sambil menyiapkan handmade spesial.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/26/jasa-make-up-penggemar-bts-1798275191403_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261226192114-227-1443203/militansi-army-nganjuk-kerja-part-time-dari-smp-demi-nonton-bts",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T12:50:11Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "BTS Jakarta Concert: ARMY Shares Its Dos and Don'ts",
+   "snip": "ARMY fans share concert etiquette tips for BTS World Tour ARIRANG in Jakarta, covering seating, phone use, battery life, and safety.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2126376/bts-jakarta-concert-army-shares-its-dos-and-donts",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T12:36:46Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Cerita Suami Antar Istri ke Konser BTS: Happy Wife, Happy Life",
+   "snip": "Penggemar BTS, termasuk keluarga, berbondong-bondong ke Gelora Bung Karno untuk konser. Dukungan suami dan acara \"Purple Jakarta\" meriahkan suasana.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/26/jasa-make-up-penggemar-bts-1798275191528_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261226185516-227-1443199/cerita-suami-antar-istri-ke-konser-bts-happy-wife-happy-life",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T12:20:02Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Deretan Potret Seru Konser BTS Day 1: Bagi-Bagi Freebies hingga Gaya Paripurna ARMY",
+   "snip": "Selamat bersenang-senang dalam konser BTS, ARMY Indonesia!",
+   "img": "https://cdn0-production-images-kly.akamaized.net/PKmrfU_nuU1QaojJw3YtHPtpp9g=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9426916/original/096727400_1798283143-army.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8360438/deretan-potret-seru-konser-bts-day-1-bagi-bagi-freebies-hingga-gaya-paripurna-army",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T12:06:15Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Anya Geraldine Nikmati Single Era",
+   "snip": "Anya Geraldine Nikmati Single Era detikHOT Anya Geraldine Ungkap Kriteria Pria Idaman, Uang dan Ketampanan Bukan Prioritas iNews.ID Bukan Cari Pria Kaya dan Tampan, Anya Geraldine Ungkap Sosok Lelaki Idamannya Wartakotalive.com Tak Silau Ha",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBONU92alJKekdiUDRHMldIbUZtMlBVLXZHRmRzZmpvelpqZDJaRHNFbnRrZjlNSGF4bGV1djJ6UTh2eXRYeTUxT0lTb1hGaVJ0eEVDRDZhQWhFRDh2UEdoa01yUmVYRGplbEp0Y0c2WE13akVWVmQtVHBxWQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T12:05:03Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "What J.K. Rowling and Critics Say About HBO's 'Harry Potter'",
+   "snip": "HBO's new \"Harry Potter\" series drew mixed reviews after its Christmas Day debut. What did J.K. Rowling say about it?",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2126374/what-j-k-rowling-and-critics-say-about-hbos-harry-potter",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T11:48:11Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "FOTO: Rona Ungu Ibu Kota Sambut Konser BTS di Jakarta",
+   "snip": "Jakarta diselimuti cahaya ungu jelang konser BTS pada 26, 27, dan 29 Desember 2026 di Stadion Utama GBK. Sebanyak 12 fasilitas publik berhias cahaya ungu.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/26/dekorasi-jelang-konser-bts-di-jakarta-1798271598203_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261226145525-229-1443116/foto-rona-ungu-ibu-kota-sambut-konser-bts-di-jakarta",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T11:35:51Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Most Popular Sepekan: Pengakuan Megan Fox Soal Kehidupan Seks, Pilih Selibat",
+   "snip": "Most Popular Sepekan: Pengakuan Megan Fox Soal Kehidupan Seks, Pilih Selibat Wolipop Lihat judul & perspektif lainnya di Google Berita",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUk9uRzluZGtaMkdBMnBqM2Y1Vks0emhDMU55Y21FSWluelNpa0M3dmd4bHdUNHoyaDg1djZqS095b2ZMUi1FSmZCNi1hSGpnRVV1ZmQ5a2pxcldMeWtDaGxFMHNOdnlHT3B4ekVXc3lORUpoMnUtWHd0OGhsNXJZOG0wWW45VUJsYjV3Yng2dkZxN0x0ekE0UmEyUnQ4cnd2QktvbnVuVV9FWWtsdzdUWmoxRGkwUTVGVTgxNm15anZWYXB1eWROd9IBzgFBVV95cUxORmNLMnE4d3lmX2hNMFhScUZzZ2J2cWxsbm02dmxQS01TQW9femxhVU5wQnE3NzJoQ205N2J6NnZxa3hzTGlZZllFbUh6bnhYT3M5TmlqOElvbWVOcUxlN2NxNWw2bl9EQnNMNnZXX3FvdTFKdlh0dEV4WlFTTTJSWWpnS1B2c3Fmc2RyN3VGbm9oSlJxNjB4OTFXVlBwTXhsc2s5MEJ0NmttYms2ejVXdmEyNGlnaTE0N2RKSVdqTkhYcmtzd2hra0k0X0x5QQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T11:30:00Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Sinopsis Jumanji: Welcome to the Jungle, Bioskop Trans TV 26 Desember",
+   "snip": "Jadwal Bioskop Trans TV hari ini (26 Desember) Jumanji: Welcome To The Jungle. Berikut sinopsis Jumanji: Welcome to the Jungle Dwayne Johnson.",
+   "img": "https://akcdn.detik.net.id/visual/2018/01/08/c0cda412-78a4-4ece-bb48-402662a48ce5_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261222195701-220-1442018/sinopsis-jumanji-welcome-to-the-jungle-bioskop-trans-tv-26-desember",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T11:15:18Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "FOTO: Make Up Artist Gelar Lapak Rias Bagi Penggemar Konser BTS di GBK",
+   "snip": "Sejumlah make up artist (MUA) turut menawarkan jasa rias wajah bagi penggemar konser BTS alias ARMY yang ingin tampil maksimal di GBK, Jakarta, Sabtu (26/12).",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/26/jasa-make-up-penggemar-bts-1798275172387_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261226170152-229-1443158/foto-make-up-artist-gelar-lapak-rias-bagi-penggemar-konser-bts-di-gbk",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T11:10:45Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Paket Hemat Ala ARMY Asal Banten Nonton BTS di GBK",
+   "snip": "Menonton konser boyband asal Korea Selatan, BTS, tidak selalu harus mengeluarkan uang dalam jumlah besar tapi juga bisa dilakukan dengan mode paket hemat.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/26/paket-hemat-ala-army-asal-banten-nonton-bts-di-gbk-1798281553208_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261226173227-227-1443184/paket-hemat-ala-army-asal-banten-nonton-bts-di-gbk",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T10:41:32Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Piyu Padi Nonton BTS Bareng Anak di GBK",
+   "snip": "Piyu Padi hari ini nonton BTS di GBK bersama anak perempuannya, Ariana. Simak selengkapnya di sini yuk.",
+   "img": "https://cdn0-production-images-kly.akamaized.net/fp_2YdAjeokgVvFk-oepOHfNLOc=/1x89:1080x697/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9426907/original/011077000_1798281584-Piyu_Padi_2.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8360429/piyu-padi-nonton-bts-bareng-anak-di-gbk",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-26T10:40:26Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6",
+   "name": "Liputan6",
+   "av": "",
+   "followers": 0,
+   "cap": "Soal Presiden Prabowo Bakal Hadiri Konser BTS, Mensesneg Jawab Begini",
+   "snip": "Pemerintah menyatakan Presiden Prabowo Subianto belum memiliki agenda untuk menghadiri pembukaan konser BTS yang digelar di Jakarta.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/yEtj44EQilQnn8qSezzfTmIRIg8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9417973/original/052162800_1797046549-WhatsApp_Image_2026-12-12_at_9.51.13_AM.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/news/read/8360403/soal-presiden-prabowo-bakal-hadiri-konser-bts-mensesneg-jawab-begini",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-26T09:25:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6",
+   "name": "Liputan6",
+   "av": "",
+   "followers": 0,
+   "cap": "Konser BTS di GBK, Polri Siapkan Pengamanan Berlapis",
+   "snip": "Konser BTS tersebut diketahui berlangsung selama tiga hari, yaitu tanggal 26, 27, dan 29 Desember 2026.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/QRjGDHJuyUqSZuHfSoyhLQvzE4I=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9426897/original/068492700_1798276983-208513.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/news/read/8360405/konser-bts-di-gbk-polri-siapkan-pengamanan-berlapis",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-26T09:23:02Z"
+  },
+  {
+   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -220,52 +555,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T09:15:22Z"
-  },
-  {
-   "k": "news",
-   "u": "Antara",
-   "name": "Antara",
-   "av": "",
-   "followers": 0,
-   "cap": "ARMY yang tak dapat tiket ingin bernyanyi di luar GBK saat BTS konser",
-   "snip": "Para penggemar BTS yang disapa sebagai ARMY dan tidak mendapatkan tiket konser ingin bernyanyi bersama-sama (sing a ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/26/IMG_7655.jpeg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5938070/army-yang-tak-dapat-tiket-ingin-bernyanyi-di-luar-gbk-saat-bts-konser",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Antara"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-26T09:14:02Z"
-  },
-  {
-   "k": "news",
-   "u": "Kompasiana.com",
-   "name": "Kompasiana.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Bisakah J-36 Gj-11 Satelit Mengalahkan F-47 FQ-44 di Perairan Filipina Halaman 1",
-   "snip": "Bisakah J-36 Gj-11 Satelit Mengalahkan F-47 FQ-44 di Perairan Filipina Halaman 1 Kompasiana.com",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTjRIaEZDSldnWTAwZ1lnSERXenVWSG9qTjc5bjBWY3htSUlTMzF6NGhEQlJGbm5UYlJCSUFGYUZDTnNMSVRrbWxRMld2WU4ta1NBSmpFa2ZtR19pbnNmemVKZmltZ3dySmFQY1pBYUpSQXlleUt3aHd5eEJfM3AxbU82NVpNQ3I3eFFGQTJjU1VydTNBZDh6dlFmaGtDV1hLVWgyMTk1SWdjSVFYS0xVbHlTWWVOYmhwWDVGNWF3MXhBNmRUZGx6UVFQdw?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompasiana.com"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-26T09:11:13Z"
   },
   {
    "k": "news",
@@ -286,7 +577,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T09:00:16Z"
   },
   {
@@ -308,8 +599,52 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T08:52:10Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Andhara Early Harap Segera Dipertemukan Jodoh Terbaik",
+   "snip": "Andhara Early Harap Segera Dipertemukan Jodoh Terbaik detikHOT Andhara Early Berharap Segera Menemukan Pasangan Hidup Terbaik BeritaJejaring.co.id Andhara Early Berharap Bertemu Jodoh pada 2027, Akui Mulai Lelah Jalani Hidup Tanpa Pasangan ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcVQ2MWE3b19zbUtacjl1VkFYci1YUmJTcjlwX2dIVG1OY25PLTAzSkdKS2dhNE9lbGVNT2Q5Tm5qdXlYT3Vua2lXamdwY1QyWFFYMW9aUHNad3NNbmFHaDhxaGx0bHhrTTk4eS1FMFFSOWc3R0lJZEx5Ujhpdk8yRm01UTduVndfd1lJejllRnIweWVia1HSAZsBQVVfeXFMUFdaNU84ZkdwTTlqanNOelM5LUhfSVVfa3V2M2ZZQlg1a1U5ZDVqVV95TV9EdUthM29qU3FPZnFIWHYxQ1dIM2VOVjZmZG1Kai1ESzBtS3VDMlRVT1oyZ1FWejdycmZUeThsdEJNSHROVlNGUzJ2RU9qWDRHMUl0ci1KeVlDWXRncWhKbGZBLW94bm9iejg3dkxEQjA?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-26T08:05:19Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Istana Bantah Kabar Prabowo Pidato Buka Konser BTS",
+   "snip": "Mensesneg Prasetyo Hadi membantah hoaks tentang Presiden Prabowo membuka konser BTS. Ia menegaskan fokus pada keamanan dan kenyamanan penonton.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/23/prabowo-subianto-meninjau-pelaksanaan-akad-kredit-massal-perumahan-rakyat-di-malang-1798008478665_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/nasional/20261226143214-20-1443113/istana-bantah-kabar-prabowo-pidato-buka-konser-bts",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-26T08:05:06Z"
   },
   {
    "k": "news",
@@ -330,7 +665,7 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T07:58:59Z"
   },
   {
@@ -352,7 +687,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T07:50:50Z"
   },
   {
@@ -374,7 +709,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T07:43:47Z"
   },
   {
@@ -396,7 +731,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T07:37:22Z"
   },
   {
@@ -418,7 +753,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T07:35:38Z"
   },
   {
@@ -440,7 +775,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T07:01:03Z"
   },
   {
@@ -462,7 +797,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T06:57:24Z"
   },
   {
@@ -484,7 +819,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T06:40:26Z"
   },
   {
@@ -506,7 +841,7 @@
     "Liputan6"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T06:25:28Z"
   },
   {
@@ -528,7 +863,7 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T06:18:38Z"
   },
   {
@@ -550,7 +885,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T06:11:33Z"
   },
   {
@@ -572,7 +907,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T05:35:09Z"
   },
   {
@@ -594,7 +929,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T05:10:12Z"
   },
   {
@@ -616,7 +951,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T05:05:56Z"
   },
   {
@@ -638,7 +973,7 @@
     "detikHOT"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T04:31:01Z"
   },
   {
@@ -660,7 +995,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T04:00:00Z"
   },
   {
@@ -682,7 +1017,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-26T03:30:30Z"
   },
   {
@@ -714,7 +1049,7 @@
    "av": "",
    "followers": 0,
    "cap": "Ucapan Haru Dea Ananda di Pernikahan Leony",
-   "snip": "Ucapan Haru Dea Ananda di Pernikahan Leony detikHOT Sah Menikah! Leony 'Trio Kwek Kwek' Hobi Keliling Kafe bareng Suami detikFood 7 Potret Pernikahan Leony Eks Trio Kwek-Kwek, Digelar Intimate IDN Times Leony Eks Trio Kwek Kwek Resmi Menika",
+   "snip": "Ucapan Haru Dea Ananda di Pernikahan Leony detikHOT Sah Menikah! Leony 'Trio Kwek Kwek' Hobi Keliling Kafe bareng Suami detikFood Perjalanan Cinta Leony dan Charles Seaman, dari LDR hingga Menikah CNN Indonesia Leony Eks Trio Kwek Kwek Resm",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -753,56 +1088,12 @@
   },
   {
    "k": "news",
-   "u": "Pontianak Post",
-   "name": "Pontianak Post",
-   "av": "",
-   "followers": 0,
-   "cap": "Huawei Nova 17 Resmi Meluncur 5 Januari 2027, Ponsel Layar Lebar Jadi Kejutan Utama",
-   "snip": "Huawei Nova 17 Resmi Meluncur 5 Januari 2027, Ponsel Layar Lebar Jadi Kejutan Utama Pontianak Post Huawei ungkap desain nova 17 View jelang debut pada 5 Januari 2027 ANTARA News Huawei Nova 17 View Pamer Desain Layar Lebar, RAM 12 GB dan Me",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSy1JN3dHdGM4aGtnQTU1NVNHWFhPX0NPdnFVMUIxY0NSdVhGS2NqNTkwZFh6OG9fRjlfOHpDNDc1LTZuVE9HT0NrOGVYOVVJelNkSG14SXZjNXNIenhLVC1wQU5iUXVjSi1RSVpyc0IzVUFqSXVvZTMyY0pFbXFkVEw1Z3NMeXpESzBRUWZwcnh3TUlKS3NyS0dGQ05LYmRoc1A0a1VScTNNeDViYXMyUmpVb1pzZWRveHpEMzhOSEFIZ3VkcndlUGRMM2U5QdIB0wFBVV95cUxNNU5VN05hMktObjJCVW9nVV96N1NWeU45M29XMUxFTHFhblVJdjgtM1d4VGVIUzA1dVVmZDZzb3FQd2tYa3FQbWNyZEh1dVVzeTdhalVjV002SEJPU2lkVnNDR2tIb0c4ZUExeF9OTFdhWVI5dkVoSHNQaGZFeWtVVzhWNy1zZjJvTEtodTFTOEdwU1ZGQ1dLQS1vYjUtSWNCWWZNYXRRZExzVUFGV1M3cUF3eFdrbXFqdmdXaThaZC1mQlRpUHExZVZ2S0tkVHg1dlhJ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Pontianak Post"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-26T01:53:51Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "BMKG: Rainy Afternoon in Jakarta as BTS Kicks off Concert",
-   "snip": "BMKG forecasts light rain across all of Jakarta on Saturday afternoon. The first of BTS' Arirang concerts begins today.",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2126349/bmkg-rainy-afternoon-in-jakarta-as-bts-kicks-off-concert",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-26T01:13:40Z"
-  },
-  {
-   "k": "news",
    "u": "Wolipop",
    "name": "Wolipop",
    "av": "",
    "followers": 0,
    "cap": "George Makin Tinggi, Charlotte Makin Anggun di Perayaan Natal Kerajaan Inggris",
-   "snip": "George Makin Tinggi, Charlotte Makin Anggun di Perayaan Natal Kerajaan Inggris Wolipop Raja Charles Hadiri Kebaktian Gereja Natal tanpa Camilla yang Terserang Flu kontan.co.id Pertama Kali, Raja Charles Sampaikan Pesan Natal dari Kediaman P",
+   "snip": "George Makin Tinggi, Charlotte Makin Anggun di Perayaan Natal Kerajaan Inggris Wolipop Raja Charles Hadiri Kebaktian Gereja Natal tanpa Camilla yang Terserang Flu kontan.co.id Mengulik Tempat Keluarga Kerajaan Inggris Merayakan Natal, Megah",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -885,6 +1176,28 @@
   },
   {
    "k": "news",
+   "u": "Kompasiana.com",
+   "name": "Kompasiana.com",
+   "av": "",
+   "followers": 0,
+   "cap": "Bisakah J-36 Gj-11 Satelit Mengalahkan F-47 FQ-44 di Perairan Filipina Halaman all",
+   "snip": "Bisakah J-36 Gj-11 Satelit Mengalahkan F-47 FQ-44 di Perairan Filipina Halaman all Kompasiana.com",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWWN1MzAyd3JubnhOQW5zY1B0VXR5a0NzMTJtcFFxZ3ZpY09kdGg2N1Atd25qQUdHZWRiVW9xdUlhZGJ3dVhrcTNVcE94MGFsQTZRZjh2TUFka0gwQUpLbkhTYVNjMFBOUVBjWVBVNEJqRlJkck1XaGxwRW41TmtsWXBPVGhfazkzWXh5UW9sa3Jua1QtNlRKbWVJcVFjd0Y1NWY4MmJ3UktKYXpBSXZTc1kza1NYZzZzbVdtQ2xYOTk2SWdDVVVsSDdtN3JhdjFqY2tuOFlVdw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Kompasiana.com"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-25T23:14:58Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -904,6 +1217,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-25T23:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "ARMY Bomb Raksasa Mejeng di SCBD Jelang Konser BTS, Wamen Ekraf Ungkap Pujian",
+   "snip": "Kehadiran instalasi ARMY Bomb diharapkan membuka peluang bagi pelaku ekonomi kreatif dan UMKM, jelang konser BTS di Indonesia.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/BByieMUmYoDluLX4QvC3ImtvZSs=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9426668/original/010730300_1798221055-WhatsApp_Image_2026-12-25_at_21.09.55.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8360212/army-bomb-raksasa-mejeng-di-scbd-jelang-konser-bts-wamen-ekraf-ungkap-pujian",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-25T18:02:48Z"
   },
   {
    "k": "news",
@@ -951,50 +1286,6 @@
   },
   {
    "k": "news",
-   "u": "Liputan6",
-   "name": "Liputan6",
-   "av": "",
-   "followers": 0,
-   "cap": "Penonton Konser BTS Bisa Naik MRT hingga Pukul 02.00",
-   "snip": "MRT Jakarta memperpanjang layanan hingga pukul 02.00 WIB pada 26, 27, dan 29 Desember 2026 untuk mengakomodasi penonton konser BTS di GBK.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/HW4NGXxtrHwiK3rH8JV9hWiAnOs=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/3398297/original/078474200_1615373040-20210310-MRT-Akan-Hadir-di-LimaKota-TALLO-4.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/news/read/8360182/penonton-konser-bts-bisa-naik-mrt-hingga-pukul-0200",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-25T16:34:42Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Kim Woo Bin Jadi Sinterklas bagi Pasien Anak Rumah Sakit Seoul, Kirim Beanie dan Tumbler",
-   "snip": "Kim Woo Bin kembali jadi Sinterklas bagi anak yang dirawat di rumah sakit Seoul, mengirim beanie, tumbler, dan surat tulisan tangan untuk pasien anak.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/rhevGO-pnnhZchUZ46IdYrVj-pg=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/5418820/original/010326300_1763629564-kim_woo_bin.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8360196/kim-woo-bin-jadi-sinterklas-bagi-pasien-anak-rumah-sakit-seoul-kirim-beanie-dan-tumbler",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-25T15:37:06Z"
-  },
-  {
-   "k": "news",
    "u": "detikcom",
    "name": "detikcom",
    "av": "",
@@ -1012,52 +1303,30 @@
     "detikcom"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-25T15:02:41Z"
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
+   "u": "Beautynesia",
+   "name": "Beautynesia",
    "av": "",
    "followers": 0,
-   "cap": "Avengers: Doomsday Ngegas di Box Office, Chris Hemsworth Sebut Thor Jadi Puncak Kariernya",
-   "snip": "Chris Hemsworth sudah 10 kali perankan karakter Thor, terbaru di Avengers: Doomsday",
-   "img": "https://cdn1-production-images-kly.akamaized.net/fauDn62T12HcZ70AWjX6kbXAiP0=/208x0:1213x565/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/1766332/original/042611500_1510302260-thorpalu-1.JPG",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8359226/avengers-doomsday-ngegas-di-box-office-chris-hemsworth-sebut-thor-jadi-puncak-kariernya",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-25T15:00:00Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "Jakarta MRT Extends Hours for BTS Concerts: Check the Schedule",
-   "snip": "MRT Jakarta will extend its operating hours during BTS concerts to accommodate concertgoers. Check the schedule here.",
+   "cap": "7 Rekomendasi Drakor Romantis Terbaik Sepanjang Masa untuk Temani Liburan",
+   "snip": "7 Rekomendasi Drakor Romantis Terbaik Sepanjang Masa untuk Temani Liburan Beautynesia 6 Drakor Romcom tvN Sepanjang Tahun 2026, Mana Favoritmu? IDN Times Drakor Pernikahan Kontrak: 7 Pilihan dari Klasik ke Baru GGWP",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2126345/jakarta-mrt-extends-hours-for-bts-concerts-check-the-schedule",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmtZb2RXQ1lsdElsZWYzamhIeWZWMXVZd0Z6R2FVTENhS0lsZXJpUVpsbVVUNkVNUjN4dl9fX2x0YkJib0RJdi1yM3ZYZXV2SlpXQ0ZxTFVYZDR5WWdESmVDRVhFTVJHVkN3d3dzcTJqa1BWd3hWRzhZUFpWbnpCWDNzdmpiWjNzLWd6RDV4ejEwdks5MEhLSzl6NVg0elZROVpMdXFvZGktRWJiSVNObGVWTE_SAboBQVVfeXFMT2pJd3pTbER3UE5NTVpTdWllV3ZyczJXVHFaVnlQNDZWRGtVWkN0Y1h1ejlKUWtEaEo3ZURZbUpvcGtrUExpRnp6cmM2YkNfeGNvcW52QTZQaTByMGxDUHlKMlhMUG9wZW1JLU50UHVULWdKWExFYWZuZ1JvVnNfQW5HWUtZUzZoeVZKc18xSkVMWDJCbzBndkc4a2dBZFdwUm5PX2g2M0ZQNEVFUWN0WkpUWnJhYTB6VUZB?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Tempo"
+    "Beautynesia"
    ],
    "hot": [],
-   "sc": 40,
-   "ts": "2026-12-25T14:42:00Z"
+   "sc": 30,
+   "ts": "2026-12-25T14:00:00Z"
   },
   {
    "k": "news",
@@ -1078,52 +1347,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-25T13:51:34Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6",
-   "name": "Liputan6",
-   "av": "",
-   "followers": 0,
-   "cap": "Konser BTS, Jalan di Sekitar GBK Berpotensi Padat 26-29 Desember",
-   "snip": "Sejumlah ruas jalan di Jakarta berpotensi padat saat konser BTS di GBK, 26-29 Desember 2026.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/1fl2bUuRdrk1thXS7TbfryEPgx4=/0x0:3000x2000/673x379/filters:quality(75):strip_icc():format(webp):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,573,20,0)/kly-media-production/medias/9423607/original/032638600_1797837188-0L5A1377.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/news/read/8360174/konser-bts-jalan-di-sekitar-gbk-berpotensi-padat-26-29-desember",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-25T13:42:02Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "BTS Jakarta Concert Adds Limited Tickets for December Shows",
-   "snip": "Concert promoter iME Indonesia announced additional tickets for the BTS Jakarta concert.",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2126343/bts-jakarta-concert-adds-limited-tickets-for-december-shows",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-25T13:39:40Z"
   },
   {
    "k": "news",
@@ -1144,30 +1369,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-25T13:00:42Z"
-  },
-  {
-   "k": "news",
-   "u": "Wolipop",
-   "name": "Wolipop",
-   "av": "",
-   "followers": 0,
-   "cap": "Jelang Konser di Jakarta, Intip Outfit Mewah Jungkook, V, Hingga J-Hope BTS",
-   "snip": "Jelang Konser di Jakarta, Intip Outfit Mewah Jungkook, V, Hingga J-Hope BTS Wolipop 4 Inspirasi Purple Makeup yang Cocok untuk Nonton Konser BTS IDN Times Siap Tampil Beda, ARMY Ini Bakal Padukan Hanbok dan Batik untuk Outfit Konser BTS Oke",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVJNTzZSaHZaWVVkeWV2aTJuR3hBYnVoN3l3Y0NHN0JFaWRjRDRDMjJfM1lqak9Mci1kV3dfMm9iUXlkLU9kNXBvOVY4Y3I5bXVNMmg1bmE1dUx3Qm54RWlfTjRyaF94Mkw5Y09xTmY2ZlROUmxVQVZNRENxY0tYYlNaN2RrQmdjQklmTGRfajBRWXQ4eXdac0lxcXRpUlc0eG9pZU5BQ1o5SVluSFllck1TQ053WFZlaUJxR9IBwgFBVV95cUxNTXpzOVJNN1RqSzFBRkNjdWdMVXJhMUxCZGVpcTVPWTBSLWVxYUxXRVdRYk1CVlMtakRMQUlhX2thdnZlWjhnM3FCT0dWYjVob3cwLVBONEN1SDZ2bTBHN1NJeWZQZjFlcmNxemtCeFZicmxvNUlTOEVYT3ZDNEdMZ2NncVkybkdsV0pocWljS3NndWpQeXlmQ0N2anlxWk02X0VXbXUwQm5ZUmN3Z3o0bDF6UWRwSnRIc2lYNC1DNTVCQQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Wolipop"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-25T13:00:15Z"
   },
   {
    "k": "news",
@@ -1188,7 +1391,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-25T12:10:03Z"
   },
   {
@@ -1210,30 +1413,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-25T11:30:44Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Sinopsis 65, Bioskop Trans TV 25 Desember 2026",
-   "snip": "Jadwal Bioskop Trans TV hari ini (25 Desember) 65. Berikut sinopsis 65 dibintangi Adam Driver.",
-   "img": "https://akcdn.detik.net.id/visual/2023/04/14/film-65-2_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261222202617-220-1442034/sinopsis-65-bioskop-trans-tv-25-desember-2026",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-25T11:10:38Z"
   },
   {
    "k": "news",
@@ -1254,7 +1435,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-25T10:37:51Z"
   },
   {
@@ -1276,7 +1457,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-25T10:35:24Z"
   },
   {
@@ -1298,7 +1479,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-25T10:05:17Z"
   },
   {
@@ -1307,12 +1488,12 @@
    "name": "detikcom",
    "av": "",
    "followers": 0,
-   "cap": "Baru Baca Naskah, Jennifer Lawrence Bikin Taylor Sheridan Nyerah Jadi Pelatihnya",
-   "snip": "Baru Baca Naskah, Jennifer Lawrence Bikin Taylor Sheridan Nyerah Jadi Pelatihnya detikcom",
+   "cap": "10 Drama Korea Paling Bikin Betah Penonton 2026",
+   "snip": "10 Drama Korea Paling Bikin Betah Penonton 2026 detikcom Drakor 2026 dengan 12 Episode, Jadi Standar Baru KDrama IDN Times 10 Drama Korea Terbaik di Viki 2026, Cocok Ditonton saat Libur Nataru Medcom.id Kaleidoskop 2026: Drama Korea Populer",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUI2c0ZrY2E5RC1JTXNXNi1PVmFlSk5vXzg5NVhiQmNkOTVPYndDVG4zUkVEMW56THlyekVvZDA3ajIxdkIxeWtCd2hhMGV6akpBRG5OVTVaOEtEbzdyd25DYzdoX3lkc2trZjJBWG9MVUhJN3ItYk9xWHpTM0Q5S25xbkVRZnpkT3hSQzFzOGZuV2lMZ3UwWEg4bi1qWkU4LXdVOVduMF8wdjQxTjRkRzFyRG9ZWlJGUjJKSmJ30gHDAUFVX3lxTFBjek9QUEVDdFh4bUROaVZ6c0pqU1FpTGFfUmpLNXl3LVFKT2xtc0ItZ3RCRUQ3T1YyOHYwTHd4UEFHY0NzbkgwWjE2RXNHaDAzajN2RXNUZkxOdGI4bUNjTG5tdDFOVzNlRVRuQW1iaDkxWGNFYWE5bVZkbUkzMzQyQlV4NEVZX1hqajdJN3R4OVhOX1JIZ0k0RVM0YUJqc2VVRlVNUWxZeVJhS1dTMUVIUFBJdEJtdEltNG5qazQ2VDM3MA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWE94TkpUQmpRRGc0ZF9JWmpBRkh6M0pUS0lrTmFPMGI2bUYtMzdBY3RJVUZuakozN1luZ1ZxV18yWlJ3VTNZVzlCQjZobmpMaTNoZXNvZHZvczdvZnZoNlRHNW1uNnlpclRMb2JFRzJRZHc3NlgxTHVsOVRnSjBWN1RZbGRpQTJVNnFwdDFpWmpDVWN2Y2NxLURSd9IBoAFBVV95cUxNUFk3Ukp0YnNBdGQ4WWtoT0V6Z3h6RUpUaGhZa1JFWVVYZGc5cnItSHluNHBBZ1NQVDV0QTRMOGJUaE5xcEhGcEl2UHg1UnZScVNGcXQ0ZVl2TEhGSVdGNUQyN1VZZVdGZ0F1dlRrN05RSFRfRzNNVkt2N1BCR3pCcDVQQ215Z3B3RTJtUXhKX2lvOFhJT3d1cW1vOERWeHp2?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1321,73 +1502,7 @@
    ],
    "hot": [],
    "sc": 30,
-   "ts": "2026-12-25T07:42:01Z"
-  },
-  {
-   "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Rumah Kevin Home Alone Seharga Rp 101 M, Gaji Ortunya Ternyata Masih Kurang!",
-   "snip": "Rumah Kevin Home Alone Seharga Rp 101 M, Gaji Ortunya Ternyata Masih Kurang! detikcom Film Lama yang Selalu Menghangatkan Libur Akhir Tahun Kompas.id Mau Punya Rumah Home Alone? Siapkan Gaji Rp 22 Miliar Setahun! detikcom Nonton Home Alone ",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnhfMjctLURJMGg4SmpWQ0NTaWh3Q0RjMndfalR2UUFZY2RJZHRBNHRDRUdtNm8yQmF5WDNOVjhseDNzcVFkUGFDQUl5Ni1qU3g0RFkwYUtOaUlDWl9hZ0FGRE1fdmhMRDkzMjFFUy1uSUt6bUcwczhac0tuaEFoUjlMS05MTGhlNkw0eHhtWGdmcG5EWVQ5U2ZIWDNRdUlUbGpMUkRzRG1oMWNlMG5KaVlvLVByNlRZbmh2S2RnZ9IBxAFBVV95cUxOdGs5ZmZDMXNhc081UzJsdWYwSUstR1o5M3BDUVNyVDg1eXU3OW5qMldfbmFwN0czREpYa1NSVHFjbzdsT3Btd0RVY2tmRmtUZ3VkYVVsN3ZLTGF4QjBDU3AtNEZORVNPNk93cWxnWnFNLVZQNXFGaXB4MXlwVnBod3FiVkRrS3pnUDlKTERYQ01VZDR1RGxSUTV1UnlpSklnX2hiNTFlaGc1TFhReF9nZ2g1X0J0TjZnUE1fQnFTUDNoMWp3?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-25T07:28:21Z"
-  },
-  {
-   "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Meme Populernya Banyak Digunakan Promosi Usaha, Sule: Enggak Apa-apa untuk UMKM",
-   "snip": "Meme Populernya Banyak Digunakan Promosi Usaha, Sule: Enggak Apa-apa untuk UMKM Kompas.com Sule Nikmati Keviralan Meme Freekitiew detikHOT Ikut Tren Freekitiew, Sule Bongkar Foto Cosplay Rizky Febian dan Mahalini Grid.ID Sule Bersyukur Mesk",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSFk0WDZ4c3FpSFc0a3F6NUdiZnE5OUNFQWRmblBVTFZ0QzBud3RyT25yNUVPNGtkRzgwM2VFMkV3Z3Z3R2l4dWdNc0E5N2NfMDgtVFE1OWtveXY3Q3ZYc00yTzdkMmV0WXJfbE0ycTFsbjNHRmRHMHBxWGxwUkxDdmR2Q2gxM3dZRi1GMU1iNnl2T1Bqelh2YUxoa2xya2ZaZ0xzUHl1eXJxZ2FsanpueE9Qb3N3VE5KZXI0SFVTR1ZFaWha?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-25T07:12:00Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Indahnya Kebersamaan! Raffi Ahmad dan Keluarga Jenguk Gideon Tengker",
-   "snip": "Indahnya Kebersamaan! Raffi Ahmad dan Keluarga Jenguk Gideon Tengker detikHOT Raffi Ahmad dan Nagita Disorot Lagi, Imbas Boyong Rafathar Cs ke Rumah Gideon Tengker Rayakan Natal Tribunnews.com Raffi Ahmad dan Nagita Slavina Datangi Gideon T",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFY5RmNPZTNEaW5aTmdyT1J0eXhUZ0l1UnJGQ001N3cxWDVybWVMYnRDbmJvSUs3aHdHaW1rZ0Y3eVJpRXBTM1BOLXlUWWVxaFVieHBEVm9CWkV4NmhzYzBWSHhuYXBLNmQwUTdKWEFCT0NHTndsMkVHSDZzWC0xaHB3N1ZYaXY0WVZQN2dFeURzVXMwdnZ6dVBhVGkwdWlGTWRMZXdLWjXSAa4BQVVfeXFMTUFKTl9fNG5HY05QMTVTVHdYYzhhTF9yMjhXT0JFREdmSlJVY1lEdjdJLTFwZ1cwV19ET19VbzdMRXRhMy1hVFdjejNVSm9oc285bjc1bzE1VHVuREpibDZVbUs0cDV6TDdWaS0zLURlbk02eF9Jd3BfOFlPTzdpOWNDNzNGcU1FTE5fNTRrd192dy1NanN5LVRRaVkxTW5Zb0ZheGp6eFRUVjRfOE1n?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-25T07:11:12Z"
+   "ts": "2026-12-25T10:05:14Z"
   },
   {
    "k": "news",
@@ -1413,56 +1528,12 @@
   },
   {
    "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Kevin Feige Pastikan Avengers: Secret Wars Jadi Akhir dari Multiverse Saga",
-   "snip": "Kevin Feige Pastikan Avengers: Secret Wars Jadi Akhir dari Multiverse Saga detikcom Kevin Feige: Setelah Secret Wars Semesta MCU Kembali Tunggal CNN Indonesia Tom Holland Bakal Kembali Jadi Spider-Man di Avengers: Secret Wars! medcom.id 4 K",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzV1VTJMOEpSaHI2b0VSNl9ubl80MV9XMi1LdWVQTmpWcmNUQ0RwOGdwX3FPejZjZktyMjV4dnZLc195MDM5dDdJRWFYVkh5SzItRjdVQlpDU2VMc1REUWs1VTZFYU81QkljMHVrMTJ0LWpXMWxHamF3Qkd1V2RDazh5NVo3bzhiRXZGb3Y0ekFnM0Y1d18tR3p0TE9WbFhzM1N2elNYdnpQN05WdzBPNXlVX3Vqd9IBuwFBVV95cUxPa0JVelFVZG9zb2ctQXhOT2hieEcxTGFicTF3T1poUFY4bUhKeU91LXU5ZFBjM3VpUGloZm9HeUplejJlbm1DZGR2Ri1TaGxBMWJaWW4za2RVQWdCQzZtRUw5UHZLV1hqSXdvTWRFanZ4NDU4S2FDSTJoVmRqYmdudU1SLTFSbzAydHFFYUlZeGJzVEVSOGNaUW9CeV9nOXpzZ0s2a0ZuY3pNYWxfNjl1Y1dwN1JzOWhuaUJV?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-25T06:20:55Z"
-  },
-  {
-   "k": "news",
-   "u": "IDN Times",
-   "name": "IDN Times",
-   "av": "",
-   "followers": 0,
-   "cap": "Link Live Streaming SBS Gayo Daejeon 2026, Day 2 Ada CORTIS",
-   "snip": "Link Live Streaming SBS Gayo Daejeon 2026, Day 2 Ada CORTIS IDN Times SBS Gayo Daejeon 2026: Jadwal, Lineup, dan Cara Nontonnya Popbela.com Pesona Jisoo BLACKPINK di Karpet Merah Natal, Gaun Hitam dan Kaki Jejang jadi Sorotan SINDOnews Life",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeHVqQjA4cjZGNkp2NFVwWWNtXy1abUdJVHFNaGNFMldZTHI3R3VTRFlCZnVjcXFYNUpTZ2NGUkdUREs2T05CR3JoR09nRmEtT0lkV0dXbDdGd01Ta3ltcFU1Q0VtSE95anRVdXhXVTFKbFdLeWFqR1RobHdObV9LTndwMHZLRFc5ZDBwZ0lKaUc0bzJoU1djejZzRHZGVDhXNGpEOXNjNU82VkI0UzExYmRkUUxwWWPSAbwBQVVfeXFMTXgwczZ4dnVaN2FtME0xTEctbEVwaHZTU2JHZXAtX2Rjak56M3Z5aWtzWDROcXc2MUlJZFMyQTgxYmg5d3VvSVdOVjlaQkI4cHRZOVFmRmYyQUlqcU5yRjh6QW5neFFLZ0YzcXZlaVlSNTdBdTRkMnFWOFdXejVXNHlfcmdIX1lMMEpLZWthS2RGNm9pZkZCMmRaaUpfVjEtR250ejJiRkt4RUFCUmxVZlV3NWFrUG9IVVkxZzg?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "IDN Times"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-25T03:30:00Z"
-  },
-  {
-   "k": "news",
    "u": "InaKoran",
    "name": "InaKoran",
    "av": "",
    "followers": 0,
    "cap": "Ramalan Keberuntungan 12 Shio di Tahun Kambing Api, Dimulai 6 Februari",
-   "snip": "Ramalan Keberuntungan 12 Shio di Tahun Kambing Api, Dimulai 6 Februari InaKoran Ramalan Shio Macan 2027, Juni Jadi Puncak Keberuntungan Kompas.com Ramalan Shio 2027: Empat Pemilik Shio Ini Perlu Lebih Hati-hati soal Uang dan Karier Pontiana",
+   "snip": "Ramalan Keberuntungan 12 Shio di Tahun Kambing Api, Dimulai 6 Februari InaKoran 5 Shio yang Kariernya Melejit pada 2027, Salah Satunya Babi Kompas.com Ramalan 12 Shio di Tahun Kambing Api 2027, Siapa Paling Hoki? InaKoran 4 Shio yang Ciong ",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1483,8 +1554,52 @@
    "name": "detikcom",
    "av": "",
    "followers": 0,
+   "cap": "Sule Kesal Lagu Dangdut Ciptaan Rizky Febian Berakhir untuk King Nassar",
+   "snip": "Sule Kesal Lagu Dangdut Ciptaan Rizky Febian Berakhir untuk King Nassar detikcom Komedian Sule mengaku sempat kesal karena lagu garapan Rizky Febian batal direkam dan justru diberikan kepada King Nassa MataMata.com Sule Ungkap Kekesalan ata",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWFNcjJTMmpkYkxkdTEzcFBMWVlFSXFqNTdTeHdlVjFGVnZIeUxzcTEtTGdKRDU0M3J6ZFI0YUpmTlJvWmYzTU9EME9RQ191bkphQVRNVzhNOERZNkZSanZvMkJTR2U5ZURJUnU0c2Y0UndzMG9FcmVtZ3Q2U3Rhamg1VnVvTWk1OU5kQ0tvVnNYTlVlSk5xN0VIODFoZnMxaXFhbmpsdVZLb0VZenQ1bnhQUdIBuAFBVV95cUxNeUlkWkZ5X29XV29IdVpaUllxVXRpM1N5TWgwT3lmX0pmOEV3MHFLOUdBVkN4UkdPWWJhenRrTzNvMTQ3SHk5M0pjRFU2Y3dTNXZUSWtiZHRkcUlpS0IwNmRMckJKc2Q3c3RGd3c4dzRrbHhkSnNOa2d0c1NPbnBoY0loSDNQLUZ6VUVLaXRKMXJEdGs1b05hcTZKdlp2MFBORW1TNTBOZEZYNjF3enY2ZU9fRlZMTWpz?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-25T02:04:33Z"
+  },
+  {
+   "k": "news",
+   "u": "HARIAN DISWAY",
+   "name": "HARIAN DISWAY",
+   "av": "",
+   "followers": 0,
+   "cap": "7 Pemain Film King, Shah Rukh Khan hingga Deepika Padukone Siap Adu Akting - harian.disway.id",
+   "snip": "7 Pemain Film King, Shah Rukh Khan hingga Deepika Padukone Siap Adu Akting - harian.disway.id HARIAN DISWAY King: Kembalinya Shah Rukh Khan dalam Thriller Aksi Paling Dinanti Akhir Tahun TIX ID 5 Fakta Menarik Reuni Shah Rukh Khan dan Rani ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlRjTjJLS1NxbG5hbm1SX3BIU2RMQzk0V0tkbmwxc3RvQlF5Y2M4T25FRFBkZlF3TFpsUEZBV2VTUHRZMDJGUGlrMXVvTF95Vjd3SUN6aVV0UmhkckRpSzY0SWVlQ1pyOE1iREg5b0tNaVRlWWJXWTBLV1hubk5PSnBGcHp6RkpCZDRPOTNJRWFNQm9neEp1M25RVHVZWUV2T3VKS3VjSHQzNHM0OGFB0gGuAUFVX3lxTE9Id2txZkttTnNtOFdLdnRVcm9zejhnb1BDS0lJcUR0a0dweWtVbmY2VGozbWM0QUFwM3E3bWNRbDV0ZTR5alAtZTBnWnNFdzBEUS1aR1RvNktCUkV2QWVsYVdLTEFFVjVoNTM0VnlWaVB2d25DY1VrQmNoa21yTmRUTng5c1E1UUhlc1VKUXVZN1FxdDBJdmlTazAxWmhIaWMyVnZxWFkxcHBKYWdKQQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "HARIAN DISWAY"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-25T01:30:00Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
    "cap": "Alasan Russo Brothers Pilih Tobey Maguire Jadi Spider-Man di Avengers Doomsday",
-   "snip": "Alasan Russo Brothers Pilih Tobey Maguire Jadi Spider-Man di Avengers Doomsday detikcom 8 Meme Spider-Man Versi Tobey dalam Avengers: Doomsday, Usia 50 Tahun? IDN Times Alasan Tobey Maguire Jadi Spider-Man di Avengers: Doomsday dan Petunjuk",
+   "snip": "Alasan Russo Brothers Pilih Tobey Maguire Jadi Spider-Man di Avengers Doomsday detikcom 8 Meme Spider-Man Versi Tobey dalam Avengers: Doomsday, Usia 50 Tahun? IDN Times Pemeran Spiderman Tobey Maguire Meninggal Dunia Desember 2026 karena Sa",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1527,12 +1642,12 @@
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Aktor Singapura Liburan 4 Hari, Pulang-pulang Balkon Jadi Sarang Lebah",
-   "snip": "Benjamin Tan terkejut menemukan koloni lebah bersarang di balkon rumahnya setelah pulang dari liburan empat hari.",
-   "img": "https://akcdn.detik.net.id/visual/2014/12/31/7ae72400-e4a3-4c14-8fa5-a356a899e51b_169.jpg?w=360&q=90",
+   "cap": "Apa Saja yang Dikritik Penonton dari Avengers: Doomsday?",
+   "snip": "Apa Saja yang Dikritik Penonton dari Avengers: Doomsday? CNN Indonesia Diprotes Fans, Disney Akhirnya Tayangkan Post-Credits Avengers: Doomsday di Semua Bioskop detikcom Avengers: Doomsday Ngegas di Box Office, Chris Hemsworth Sebut Thor Ja",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261224183926-234-1442746/aktor-singapura-liburan-4-hari-pulang-pulang-balkon-jadi-sarang-lebah",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVJNcWRLd1JmZVhjMDR6Z1VUYnFmbDdHZkJ4aG43WC1rX2U2UFBBUG85TGw1MVNzcTFwd1MzSWM0c1ZtRlJyTnpZSGZwMWUtLU1kQlZvMV9QWTBFYWZwVHZsbXlTWWd1Sm01ZDVET2Z2MWhCZUxYTnhWMTI5MVptSDJCeU9lZlU4aV85WWRXaV8zd2tNalgtV0I1c1FGRVdEaFRnaUZBTWhwWjBQTzFlY1c2MDA1QmQ3ZEHSAb8BQVVfeXFMTlZ0Y3dwWmVhY1FpazA0dlZYQlp3OG1yRTh0bDg4MXZZRTdkaTRNMUYwMkZERnBrOXdzMHZDSktaUUlCOTBjcWFscDBhVTRST2VqUXZZZWQyeHdBeUxqQ2lqSTIwZXZ5Uy1fTjhYdll2VUF0S3BwYlNhYVVmUXByQVVZLXdWc3R1NDNYWlcySkdiQXZsT2RTVkZ1U1ZRU2d0UTU2dGhCMXk2SFplVXBtYmFmUG5nMzVIc0lpQWMyOWc?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1540,52 +1655,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 30,
-   "ts": "2026-12-24T21:00:42Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "FOTO: Kisah Cinderella dalam Tarian Balet Kala Natal",
-   "snip": "Northern Ballet membawakan Cinderella di Leeds Grand Theatre, Inggris, sebagai bagian dari pementasan musim Natal sejak 15 Desember 2026 hingga 2 Januari 2027.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/18/balet-cinderella-lahir-di-masa-perang-kini-memukau-panggung-teater-1797600814971_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261218203419-243-1440682/foto-kisah-cinderella-dalam-tarian-balet-kala-natal",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-24T18:00:07Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Sinopsis Datang Akan Pergi, Shareefa Daanish Jadi Pemimpin Sekte",
-   "snip": "Film Datang Akan Pergi resmi tayang di bioskop Indonesia mulai 24 Desember 2026.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/24/datang-akan-pergi-1798047257608_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261224004638-220-1442513/sinopsis-datang-akan-pergi-shareefa-daanish-jadi-pemimpin-sekte",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-24T15:50:12Z"
+   "sc": 20,
+   "ts": "2026-12-23T23:20:20Z"
   },
   {
    "k": "news",
@@ -1593,12 +1664,12 @@
    "name": "detikcom",
    "av": "",
    "followers": 0,
-   "cap": "Penyebab Kematian Clint Eastwood Terungkap",
-   "snip": "Penyebab Kematian Clint Eastwood Terungkap detikcom Clint Eastwood Punya 8 Anak dari 6 Ibu Berbeda, Ini Profil dan Perjalanan Karier Mereka Kompas.com Mengenang Kebiasaan Sehat Clint Eastwood, Aktif Meditasi Semasa Hidup detikHealth 6 Film ",
+   "cap": "Selamat Jalan Clint Eastwood, Legenda yang Berani Bongkar Mitos Hollywood",
+   "snip": "Selamat Jalan Clint Eastwood, Legenda yang Berani Bongkar Mitos Hollywood detikcom Clint Eastwood Punya 8 Anak dari 6 Ibu Berbeda, Ini Profil dan Perjalanan Karier Mereka Kompas.com Mengenang Kebiasaan Sehat Clint Eastwood, Aktif Meditasi S",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcS1EandUdkpQck9vbGpRWmtEUlBFTFpoR21yamtqVmpSNk9KQUw0bWVsMDY3OU9TTExubkVUenpPbkF5NU1yZ1JRVUpsTkdVQk4ycUV3VDIzUzB1SnFGN3NQVWNtRmlvZzdCRFhBeEU2MXoxdlpsWVJjdjFURnh6MGdHemk0Qkc4R3JxZ9IBkgFBVV95cUxOVXNDQmVzNW9uZFM3Z0NrVDVpbGlIQnNDODJ6d0ZlMU92bWpRa1Q1cEExbDFNSVAwdGNleTVldjdXeTRpUV8xVTFqNk96NENjbmplaXQzQnhEeVE4ZnlEbVR5NHlBT1VSN2Qzd3Y4VlFfOVBXd1E0SUFhNTYybUcycjc3cFA0UDVoQmI1MmpyX09BZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2RRRHc0WXZsb21lR0U0MFpiR3pCekNyVGhtYVR3Q0hwVFM2LWtidmpzd28xNGhHazNab0lwUzBmQnFHN3RqYk1Zd1d2WXZGTXBCb0V0N2luRGplUGEzdWIwOF9HUlZpbFBPN3pLT2ZqcUR0Vm0wQ2d3V0R6Ulp0WWhsUEgwOThyX0g4dTFHNzFHUFZMRXN3bGhSbFdPdWJPSmJCdUt1V3Z0OWpXQ3NwWTFqdDLSAboBQVVfeXFMTkI5M1MwaXN1TWlkU014aUROeEhiZHNkU1BoNUsxOS1Jb0Z6U1ZXM3I4Nlk3dkU4Z1ZMRnQyT2kxRzRFcV9SSjdpM3h0RHNUZWJDVFotYTRBMHZNRVJFV2RybkduLWM4SkloNU5vcHVLZ1JGNENIMVRuRU5UVHJTRjNDaUt1dU1MMWlFWE94T2hTNFJTS3BQSk5DaEFlczFBZ1BTczhFbW93WnI4Rlp3NkJLc0xodV9Wdk53?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1607,29 +1678,7 @@
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-24T05:03:37Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo.co",
-   "name": "Tempo.co",
-   "av": "",
-   "followers": 0,
-   "cap": "Jika Isra Mikraj Diadaptasi ke Layar Animasi Film Ibra",
-   "snip": "Jika Isra Mikraj Diadaptasi ke Layar Animasi Film Ibra Tempo.co Jadi Pengisi Suara Ibra di Animasi Ibra Menembus Langit, Rasyid Al Buqhari Petik Banyak Pelajaran Kompas.com Yuk Liburan Bareng Ibra Menembus Langit di Bioskop Awal 2027! detik",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWRURmIyNFFaaERyN09PTFNuaG1ZeldFcVBRN2FCNVFZLUlyekhBRWtqb1Zoa3oydFhwZi0xUVkxeGF2cjlya0p6bmxfdml0ZUZCT21aZ3FMb0N4MmF5dHZoa3llTHVyUlFsdkEwMWxmM09MNTQtM09zcFE1NmJpRQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo.co"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-23T09:30:00Z"
+   "ts": "2026-12-23T22:30:47Z"
   },
   {
    "k": "news",
@@ -1637,12 +1686,12 @@
    "name": "Liputan6 Showbiz",
    "av": "",
    "followers": 0,
-   "cap": "Saksikan Sinetron Kisah Nyata Pagi, Sabtu 26 Desember Pukul 08.00 WIB di Indosiar",
-   "snip": "Saksikan Sinetron Kisah Nyata Pagi, Sabtu 26 Desember Pukul 08.00 WIB di Indosiar.",
+   "cap": "Saksikan Sinetron Kisah Nyata Siang, Sabtu 26 Desember Pukul 11.30 WIB di Indosiar",
+   "snip": "Saksikan Sinetron Kisah Nyata Siang, Sabtu 26 Desember Pukul 11.30 WIB di Indosiar.",
    "img": "https://cdn1-production-images-kly.akamaized.net/6nLHZbOsVHLvQPDRtP1-oyWDpa8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4829165/original/007723300_1715494441-Screenshot_2024-05-12_131307.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8358970/saksikan-sinetron-kisah-nyata-pagi-sabtu-26-desember-pukul-0800-wib-di-indosiar",
+   "url": "https://www.liputan6.com/showbiz/read/8358973/saksikan-sinetron-kisah-nyata-siang-sabtu-26-desember-pukul-1130-wib-di-indosiar",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -1651,73 +1700,29 @@
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-23T04:46:28Z"
+   "ts": "2026-12-23T04:42:34Z"
   },
   {
    "k": "news",
-   "u": "IDN Times",
-   "name": "IDN Times",
+   "u": "Beautynesia",
+   "name": "Beautynesia",
    "av": "",
    "followers": 0,
-   "cap": "Mengapa Lagu-Lagu dalam Upin & Ipin Mudah Diingat Penonton?",
-   "snip": "Mengapa Lagu-Lagu dalam Upin & Ipin Mudah Diingat Penonton? IDN Times Episode Upin & Ipin yang Cocok Ditonton Akhir Tahun 2026 IDN Times Masih Hafal? 8 Lagu Upin & Ipin yang Melekat di Ingatan Penonton Jawa Pos Jika Upin dan Ipin Tumbuh Dew",
+   "cap": "Ramalan Zodiak Minggu Ini: Hubungan, Karier, dan Keuangan di 21 - 27 Desember 2026",
+   "snip": "Ramalan Zodiak Minggu Ini: Hubungan, Karier, dan Keuangan di 21 - 27 Desember 2026 Beautynesia Ramalan Asmara Senin 21 Desember 2026: Taurus Cari Kepastian, Pisces Harus Jujur detikcom Selasa Penuh Kejutan! Capricorn Punya Kesempatan Bersin",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaFBZZE9KcVV5UmtxdkptZDBsZERQbktCdWhvNTJTT0U2VDFZVGJvUHNQUVpMWXYwRjBVN0hFeDFsUy1CRnFkNllDWWF6amhhVlB4QUg0czNWQ0twa1k1bkt3d2wxSDNmdTNUZXBiWnpWU0ttOUtTSGhfbGhqZGdTWE96RXl1SkFXMS1yUlpZZ2N4WHp3Y3BjbUZrTjh4VkxtdFphcE5GSm9XWHA3Zm1kNGRRTWwwaHA4YTNnWXpTQmLSAcYBQVVfeXFMTi1FSGhIdW50NFFfWTNTTGpBc1FCVThvUlF5VW01VVhMdjNZaU9idFlNYmcwVXlXM3NtRndJWFBiZmxOcEFpbTYzZXItSDZJSUhuNHJRR0Zsckk2Y29UblJMLVNmN0UyRVNzSk5TUGYtcUpodWttNjhaejNwMk42c3UweFJubE5sWnV3SkVtcUFPc096LW5lRXZzWF9BY0RoeHcxWjFUVk5wRjhMc3c5WDBIV1F5UGc4bkxpVEZCWHlaamF1V2tB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaEE3QUxTa1JSNElwa3ZJcm9NakdkRWt2U291clJVZElNS3hoWVJtN2dDYVhZS21UYzV2ODJwa3NYbHdTa2NSY0NDWDZFYVdtOV9UTFhHMlZYblFXM2pETW5FNTBMSW44R3k3aUt2bHV1YTEzWjI4WmxKTDlFaldMYTBfQmJxOWVhWXNSQnpxQVN0eDFXQXFSLUFNNXdMRnJPaDMzSUt0M2NHX0tMTUU0OThoMUhBOUU4U19n0gHAAUFVX3lxTFBDSF9Eb0tJQWJ2OFk4bTZlYkNad0ZLMnM0VDFhN0VsSTJSUDJBaDRIQWoyTE1ZQUQ2VjNORzdPdloya0RFbkh1d25ITXFfMFdLMFU1ZVFzdVZkMVBIVkVEMjN1U2dQUl9PTUdkdEd1RHhCQVFKUk9BTlpvOE9Cd2VDbVZzS25oS04xYzR4Q2Ixa1ZUeDJ5UUxxaFBJY2V5U0kxVWIzb0piWlB4R1RGaTdsMUVnZ1F1bWVJVVpwTDR0MA?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "IDN Times"
+    "Beautynesia"
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-22T13:04:00Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Jadwal Tayang dan Sinopsis Movievaganza TRANS7 Libur Natal 2026",
-   "snip": "Jadwal Tayang dan Sinopsis Movievaganza TRANS7 Libur Natal 2026 CNN Indonesia ​Cek Jadwal Film Hari Ini di TV, Ada Parasite hingga Men in Black 3! Medcom.id Jadwal Movievaganza Trans7 Lengkap Semua Genre, Isi Libur Nataru! IDN Times SCTV Ha",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN3dJMTFZalNiUE5ETl9hUi1kV194NmdmUU9zT0JJby1qQk5pdGVCNG03dnMteEx1V3Q5RmFPNWNNVnB4Mk4xRFRiSXV0UENEa0VPNXA0dFA5aXJ1TkEzekxMMHlRa21tVWZUMkg0LU9WdWlOZ1REUDU5T3g0SjgtZmpVMUN0Tl9RSkxWXzRxOXBqejVsU25JeXZ0NWlPU0lfSk85Szc3R3RvbkY5eWxsMG8xaE1LRm0zb19KTER2cGk5alJKcXfSAcsBQVVfeXFMTmN0a1o2OVpsRF9hajJuaDlRRVRCU1pZeVZDNXlEOHlXUXhXQVpZWGZsVmJtMXJ2emNPLTNtY0pLZXBXT0xGRXl0M2dUN3FUdVhEOEhpSlowQUJJbXBHN2pxQkZhVG5OZFR2RFpyRzlYaDg4Zkhfd0JiZVdCa0Ffa014TUFpTDRNTExQTWdNblpZRU1CMEowTkV6MXVuS0IxQ2I2QjQ3bkQ1cDNnRVdERW1TWlo0dTFuZ2Y3dWZVTXpPNXk4NFpETDhWbzA?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-22T13:00:20Z"
-  },
-  {
-   "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "5 Shio yang Kariernya Melejit pada 2027, Salah Satunya Babi",
-   "snip": "5 Shio yang Kariernya Melejit pada 2027, Salah Satunya Babi Kompas.com Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZE54LUlReDJDeHlzdS1sOWRLckcwdnlLRGVWMHo1Nlg5ZWpsWVd0a283dmFzRkZ0cFdwTzRVMDcyZWxfTU9TbzJnVHpySDRyX0VTeTBCdlhjSFBCU3Rac3Q3c0swaDhxOHN1bHhqRTNTWHhaT093OU9xSmNveFNxSXRiWGFPQmp3U3VnRzNOQm5hRE1NX05jZERvUVhjVVVpTUpxenVPODJpTG5wUGZrNnRaaw?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-20T09:03:00Z"
+   "ts": "2026-12-21T04:00:43Z"
   }
  ]
 }
