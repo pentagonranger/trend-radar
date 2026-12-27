@@ -1,8 +1,8 @@
 {
  "topics": [
   {
-   "t": "Klasemen Premier League",
-   "q": "klasemen premier league",
+   "t": "M",
+   "q": "m",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
@@ -11,77 +11,36 @@
    ],
    "src": [
     "Google Trends",
-    "Pontianak Post",
-    "Suara Merdeka",
-    "Medcom.id"
+    "Deadline",
+    "AP News",
+    "Variety"
    ],
    "d": "2026-12-28",
-   "url": "https://pontianakpost.jawapos.com/sepak-bola/2612270023/prediksi-skor-crystal-palace-vs-arsenal-di-liga-inggris-mateta-cedera-the-gunners-diunggulkan",
-   "n": "Prediksi Skor Crystal Palace vs Arsenal di Liga Inggris: Mateta Cedera, The Gunners Diunggulkan",
-   "vol": 2000,
+   "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+   "n": "Box Office: 'Doomsday' Leads Near Record Christmas Weekend",
+   "vol": 100,
    "vu": "pencarian"
   },
   {
-   "t": "Sinetron Terikat Janji Malam Ini",
-   "q": "sinetron terikat janji malam ini",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "SINDOnews Lifestyle",
-    "iNews.ID",
-    "Okezone Celebrity"
-   ],
-   "d": "2026-12-28",
-   "url": "https://lifestyle.sindonews.com/read/1787671/158/sinopsis-sinetron-terikat-janji-eps-254-mayang-akui-menghabisi-ryan-novan-terpukul-usai-delapan-tahun-dimanipulasi-1798359146",
-   "n": "Sinopsis Sinetron ‘Terikat Janji’ Eps 254: Mayang Akui Menghabisi Ryan, Novan Terpukul usai Delapan Tahun Dimanipulasi",
-   "vol": 200,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Zulte Waregem",
-   "q": "zulte waregem",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "Tu Futbolero",
-    "gadget.qoo10.co.id",
-    "懂球帝"
-   ],
-   "d": "2026-12-28",
-   "url": "https://www.tufutbolero.com/id/berita/mechelen-bertemu-zulte-waregem-minggu-mechelen-menang-3-dari-d3c50a",
-   "n": "Mechelen Bertemu Zulte Waregem, Minggu: Mechelen Menang 3 dari 5 Laga Terakhir",
-   "vol": 200,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Tips persiapan konser BTS hari terakhir dari ARMY yang sudah nonton",
-   "q": "Tips persiapan konser BTS hari terakhir dari ARMY yang sudah nonton",
+   "t": "Tips Nonton Konser BTS Hari Terakhir dari ARMY Berpengalaman",
+   "q": "Tips Nonton Konser BTS Hari Terakhir dari ARMY Berpengalaman",
    "cat": "Musik",
    "reg": "ID",
    "ch": [
     "Portal Berita"
    ],
    "src": [
+    "Liputan6",
     "Antara",
     "CNN Indonesia"
    ],
    "d": "2026-12-28",
-   "url": "https://www.antaranews.com/berita/5939123/tips-persiapan-konser-bts-hari-terakhir-dari-army-yang-sudah-nonton",
+   "url": "https://www.liputan6.com/news/read/8360854/tips-nonton-konser-bts-hari-terakhir-dari-army-berpengalaman",
    "n": ""
   },
   {
-   "t": "Raup Cuan Jasa Penitipan Barang hingga Rias Wajah di Konser BTS",
-   "q": "Raup Cuan Jasa Penitipan Barang hingga Rias Wajah di Konser BTS",
+   "t": "Harga Calo Bikin Nyesek, Tiket Konser BTS Capai Rp10 Juta",
+   "q": "Harga Calo Bikin Nyesek, Tiket Konser BTS Capai Rp10 Juta",
    "cat": "Musik",
    "reg": "ID",
    "ch": [
@@ -89,26 +48,10 @@
    ],
    "src": [
     "CNN Indonesia",
-    "detikNews"
+    "Kompas.com"
    ],
-   "d": "2026-12-27",
-   "url": "https://www.cnnindonesia.com/hiburan/20261227212118-227-1443442/raup-cuan-jasa-penitipan-barang-hingga-rias-wajah-di-konser-bts",
-   "n": ""
-  },
-  {
-   "t": "ARMY Lampung Tertahan di KMP Tribuana 1 Kandas Saat Menuju Konser BTS",
-   "q": "ARMY Lampung Tertahan di KMP Tribuana 1 Kandas Saat Menuju Konser BTS",
-   "cat": "Musik",
-   "reg": "ID",
-   "ch": [
-    "Portal Berita"
-   ],
-   "src": [
-    "CNN Indonesia",
-    "Liputan6"
-   ],
-   "d": "2026-12-27",
-   "url": "https://www.cnnindonesia.com/hiburan/20261227084752-227-1443258/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts",
+   "d": "2026-12-28",
+   "url": "https://www.cnnindonesia.com/hiburan/20261227181047-227-1443389/harga-calo-bikin-nyesek-tiket-konser-bts-capai-rp10-juta",
    "n": ""
   },
   {
@@ -131,26 +74,27 @@
  "posts": [
   {
    "k": "news",
-   "u": "Antara",
-   "name": "Antara",
+   "u": "Liputan6",
+   "name": "Liputan6",
    "av": "",
    "followers": 0,
-   "cap": "Tips persiapan konser BTS hari terakhir dari ARMY yang sudah nonton",
-   "snip": "Sejumlah penggemar grup idola asal Korea Selatan BTS atau ARMY membagikan tips bagi sesama penggemar yang akan ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/28/IMG_5876.jpeg",
+   "cap": "Tips Nonton Konser BTS Hari Terakhir dari ARMY Berpengalaman",
+   "snip": "Menjelang hari terakhir konser BTS di Jakarta, ARMY membagikan sejumlah tips agar penonton bisa menikmati pertunjukan dengan lebih nyaman.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/ff4HASlBuZMK51D0E7HhnZVih0s=/0x0:3000x2000/673x379/filters:quality(75):strip_icc():format(webp):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,573,20,0)/kly-media-production/medias/9427378/original/094390200_1798381507-0L5A0399.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5939123/tips-persiapan-konser-bts-hari-terakhir-dari-army-yang-sudah-nonton",
+   "url": "https://www.liputan6.com/news/read/8360854/tips-nonton-konser-bts-hari-terakhir-dari-army-berpengalaman",
    "likes": null,
    "com": 0,
-   "m": 2,
+   "m": 3,
    "src": [
+    "Liputan6",
     "Antara",
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 68,
-   "ts": "2026-12-27T19:13:01Z"
+   "sc": 86,
+   "ts": "2026-12-27T22:37:07Z"
   },
   {
    "k": "news",
@@ -158,45 +102,22 @@
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Raup Cuan Jasa Penitipan Barang hingga Rias Wajah di Konser BTS",
-   "snip": "Konser BTS di Jakarta tidak hanya menghibur, tetapi juga menciptakan peluang usaha bagi warga sekitar, seperti jasa penitipan barang dan rias wajah.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/27/menjaring-cuan-di-lautan-army-1798374334929_169.jpeg?w=360&q=90",
+   "cap": "Harga Calo Bikin Nyesek, Tiket Konser BTS Capai Rp10 Juta",
+   "snip": "Tiket konser BTS 'ARIRANG' di Jakarta melambung di pasar sekunder alias di tangan calo, hingga mencapai Rp10 juta.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/21/antusiasme-army-tukar-tiket-jelang-konser-bts-di-gbk-1797848222302_169.jpeg?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261227212118-227-1443442/raup-cuan-jasa-penitipan-barang-hingga-rias-wajah-di-konser-bts",
+   "url": "https://www.cnnindonesia.com/hiburan/20261227181047-227-1443389/harga-calo-bikin-nyesek-tiket-konser-bts-capai-rp10-juta",
    "likes": null,
    "com": 0,
    "m": 2,
    "src": [
     "CNN Indonesia",
-    "detikNews"
+    "Kompas.com"
    ],
    "hot": [],
    "sc": 68,
-   "ts": "2026-12-27T14:45:45Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "ARMY Lampung Tertahan di KMP Tribuana 1 Kandas Saat Menuju Konser BTS",
-   "snip": "ARMY grup musik BTS asal Lampung tertahan di KMP Tribuana 1 yang kandas di perairan Pulau Kelapa saat hendak menyeberang menuju Merak, Banten, Minggu (27/12).",
-   "img": "https://akcdn.detik.net.id/visual/2024/04/16/puncak-arus-balik-di-pelabuhan-merak-2_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261227084752-227-1443258/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts",
-   "likes": null,
-   "com": 0,
-   "m": 2,
-   "src": [
-    "CNN Indonesia",
-    "Liputan6"
-   ],
-   "hot": [],
-   "sc": 58,
-   "ts": "2026-12-27T01:52:25Z"
+   "ts": "2026-12-27T22:00:52Z"
   },
   {
    "k": "news",
@@ -204,12 +125,12 @@
    "name": "Antara",
    "av": "",
    "followers": 0,
-   "cap": "\"On\" dan \"Yet to Come\" jadi lagu kejutan hari kedua konser BTS",
-   "snip": "Grup idola asal Korea Selatan BTS membawakan dua lagu kejutan (surprise song), yakni \"ON\" dan \"Yet ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/27/ARMY-menikmati-konser-BTS-di-Jakarta-271226-sth-05.jpg",
+   "cap": "Daftar minuman yang sebaiknya dihindari ibu hamil",
+   "snip": "Menjaga asupan makanan dan minuman menjadi salah satu hal penting selama kehamilan. Pasalnya, apa yang dikonsumsi ibu ...",
+   "img": "https://img.antaranews.com/cache/800x533/2026/12/09/1000637117.jpg",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5939099/on-dan-yet-to-come-jadi-lagu-kejutan-hari-kedua-konser-bts",
+   "url": "https://www.antaranews.com/berita/5939180/daftar-minuman-yang-sebaiknya-dihindari-ibu-hamil",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -218,183 +139,29 @@
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2026-12-27T16:51:44Z"
+   "ts": "2026-12-27T23:21:41Z"
   },
   {
    "k": "news",
-   "u": "Antara",
-   "name": "Antara",
+   "u": "UNTIRTA | Universitas Sultan Ageng Tirtayasa",
+   "name": "UNTIRTA | Universitas Sultan Ageng Tirtayasa",
    "av": "",
    "followers": 0,
-   "cap": "ARMY senang Indonesia sambut hangat konser BTS World Tour Arirang",
-   "snip": "Seorang penggemar BTS (ARMY) asal Tangerang Selatan Silfi mengungkapkan rasa gembira karena penyelenggaraan konser ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/25/pemprov-dki-jakarta-hadirkan-cahaya-ungu-sambut-bts-2937254.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5939096/army-senang-indonesia-sambut-hangat-konser-bts-world-tour-arirang",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Antara"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-27T16:31:45Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Kim Young Hee Raih Daesang KBS Entertainment Awards 2026, Perdana Sejak Debut",
-   "snip": "Kim Young Hee meraih Daesang KBS Entertainment Awards 2026 lewat Malja Show, penghargaan utama pertamanya sejak debut 2008. Simak pidato dan daftar pemenang lai",
-   "img": "https://cdn1-production-images-kly.akamaized.net/Fyrg5JDV5Nw_qRJ4zDfaJ7stzgQ=/0x33:650x399/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9427419/original/036796900_1798388339-202612262021181510_1.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8360837/kim-young-hee-raih-daesang-kbs-entertainment-awards-2026-perdana-sejak-debut",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-27T16:19:37Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "BTS Concert Day 2: Ticketless Fans Gather to Celebrate Outside GBK",
-   "snip": "Unable to enter the stadium, BTS fans gathered outside GBK in Jakarta, singing along, dancing and cheering for others who secured last-minute tickets.",
+   "cap": "Kilas Balik 2026: Perubahan Tren Mahjong dan Kebiasaan Bermain di Tengah Dominasi Smartphone",
+   "snip": "Kilas Balik 2026: Perubahan Tren Mahjong dan Kebiasaan Bermain di Tengah Dominasi Smartphone UNTIRTA | Universitas Sultan Ageng Tirtayasa Resolusi Tahun Baru 2027 dan Pentingnya Menjaga Keseimbangan antara Bermain Mahjong dan Aktivitas Seha",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2126424/bts-concert-day-2-ticketless-fans-gather-to-celebrate-outside-gbk",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSEdsaHpPTzBuVFVqOFE4LTlBLWc0czRfWW9naU4wNlJ2TmhHLWtKS3VQcThHdE9rQWdhUVVyWU1TUFFOTHUtYzFvTVdXbVI1bXNZY0NqRklqT1EwSEZFeXBiQzdrQk5KUDZnYmVqSlZnbjRqNVlCd1Fib3JWRW1DNGFXbVRTbTlwRU00XzFfaTlDbnBwa25SVzNxMFBpemIxR0daTFExZVViTF9IUWc2YmlxclBPMTdaU19ITEhGRE5TdkFXUXBaY1drNjJWcG1YY0tTcV9SSjdVNzZRSHlOQg?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Tempo"
+    "UNTIRTA | Universitas Sultan Ageng Tirtayasa"
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2026-12-27T15:52:59Z"
-  },
-  {
-   "k": "news",
-   "u": "Antara",
-   "name": "Antara",
-   "av": "",
-   "followers": 0,
-   "cap": "Kiat mempersiapkan wajah agar riasan sempurna saat nonton konser BTS",
-   "snip": "Mempersiapkan wajah penting untuk menjaga riasan tetap awet sempurna selama mengikuti konser grup idola K-Pop BTS, ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/27/1000182376.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5939072/kiat-mempersiapkan-wajah-agar-riasan-sempurna-saat-nonton-konser-bts",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Antara"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-27T15:42:38Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Sinopsis Film Spanyol Proxies (2026), Tayang di Mana?",
-   "snip": "Sinopsis Proxies tentang seorang pria ke kantor polisi dan mengaku telah bunuh orang lain, dan berujung pada pengungkapan konspirasi.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/26/film-proxies-2026-1798267082617_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261226133334-220-1443085/sinopsis-proxies-konspirasi-di-balik-pengakuan-pembunuhan",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-27T15:25:37Z"
-  },
-  {
-   "k": "news",
-   "u": "Antara",
-   "name": "Antara",
-   "av": "",
-   "followers": 0,
-   "cap": "Begini keseruan ARMY saat menikmati konser BTS di Jakarta",
-   "snip": "Penggemar grup K-pop BTS menyanyikan lagu saat berlangsungnya Konser BTS World Tour Arirang di Kompleks Stadion Utama ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/27/ARMY-menikmati-konser-BTS-di-Jakarta-271226-sth-01.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.antaranews.com/foto/5939063/begini-keseruan-army-saat-menikmati-konser-bts-di-jakarta",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Antara"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-27T15:21:25Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "Today's Top 3 News: BTS Reveals Why Jakarta Closed Its Southeast Asia Tour",
-   "snip": "Here is the list of the top 3 news on Tempo English today.",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2126423/todays-top-3-news-bts-reveals-why-jakarta-closed-its-southeast-asia-tour",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-27T15:06:13Z"
-  },
-  {
-   "k": "news",
-   "u": "Wolipop",
-   "name": "Wolipop",
-   "av": "",
-   "followers": 0,
-   "cap": "Most Pop: Model Bali Kepergok Nonton Avengers: Doomsday Bareng Channing Tatum",
-   "snip": "Most Pop: Model Bali Kepergok Nonton Avengers: Doomsday Bareng Channing Tatum Wolipop Potret Inka Williams Kulineran Santai di Jepang hingga Paris detikFood Channing Tatum Diam-diam Nonton Avengers: Doomsday di Bali Bareng Pacar, Warganet H",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnU1NE8tNWZvMzJIYk1rRjhzVVVXVGdjUC1NWnhjZElUa2YtSXpvdThqOENxczhyUm16emEyeGcyWV92eGlTS1VUZGV6d3BoWHJ0Zy1nbnFlSzNET3dCd1RFUTZOcGpGcXM4V2NxYk93Sy1qVHZld3I2bFFJSnp1bjZTblVENE1EeFBuSENYMENtcUU0eTBUdVliRFZXVVRUV1pWVUI2enRHcnFDdWRNQnM0STAtY2xCQUZSN1V3QTQyUldtdUY5Zm1B0gHPAUFVX3lxTE5uWHA1M21lQ3ExRy1MMURDZURab3p6azdNLTVlMmxoRzZ1aVBxQ1JPUnl2OUxOaGNKTi1aRlF0WGg1VW1Td0ZRRllMU2pjRzB5OHlPclJBQ0NyZkZpRXdyQ0FXZUp0T20ybFdvS0FzU0g3ZVNmZ25faU92U1NzNlA2QmY1aGtqbTVONTdXVVo3QWlWMkpmRUs2dnRBTGUtNVg3Vk5FYldITmFYRkplSlFkeFgwcDA4RklHTVlIOWEtNjdfNGtMemZGQ0t5bEJzUQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Wolipop"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-27T14:00:52Z"
+   "ts": "2026-12-27T20:07:29Z"
   },
   {
    "k": "news",
@@ -418,6 +185,160 @@
    "hot": [],
    "sc": 48,
    "ts": "2026-12-26T10:40:26Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Kim Young Hee Raih Daesang KBS Entertainment Awards 2026, Perdana Sejak Debut",
+   "snip": "Kim Young Hee meraih Daesang KBS Entertainment Awards 2026 lewat Malja Show, penghargaan utama pertamanya sejak debut 2008. Simak pidato dan daftar pemenang lai",
+   "img": "https://cdn1-production-images-kly.akamaized.net/Fyrg5JDV5Nw_qRJ4zDfaJ7stzgQ=/0x33:650x399/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9427419/original/036796900_1798388339-202612262021181510_1.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8360837/kim-young-hee-raih-daesang-kbs-entertainment-awards-2026-perdana-sejak-debut",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-27T16:19:37Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "BTS Concert Day 2: Ticketless Fans Gather to Celebrate Outside GBK",
+   "snip": "Unable to enter the stadium, BTS fans gathered outside GBK in Jakarta, singing along, dancing and cheering for others who secured last-minute tickets.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2126424/bts-concert-day-2-ticketless-fans-gather-to-celebrate-outside-gbk",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-27T15:52:59Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Sinopsis Film Spanyol Proxies (2026), Tayang di Mana?",
+   "snip": "Sinopsis Proxies tentang seorang pria ke kantor polisi dan mengaku telah bunuh orang lain, dan berujung pada pengungkapan konspirasi.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/26/film-proxies-2026-1798267082617_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261226133334-220-1443085/sinopsis-proxies-konspirasi-di-balik-pengakuan-pembunuhan",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-27T15:25:37Z"
+  },
+  {
+   "k": "news",
+   "u": "detikNews",
+   "name": "detikNews",
+   "av": "",
+   "followers": 0,
+   "cap": "Antusias ARMY Padati Area GBK Saat Konser BTS Hari Kedua Meski Tanpa Tiket",
+   "snip": "Antusias ARMY Padati Area GBK Saat Konser BTS Hari Kedua Meski Tanpa Tiket detikNews Polda Metro Jaya Kerahkan 2.779 Personel Amankan Konser BTS di GBK Media Hub | POLRI Hari Kedua, Api Semangat ARMY Masih Membara Kompas.id Konser BTS Jadi ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZ4OUdLTFZialJSTG04MlFEZk02V1UzVHE5VGRZTVN6aDE3QmR4NHJIZkY1QS1VWDl5c01JUG1KNnllWXhnU056VDRKLVBxRWVpcTlyT0VOX2F4ZU15MlZSVERXSm51R0ZDZXZ1TTlXN2RhVFphWXB5TVRGNTZkUldoaXA5QWFyR3c0WFhfbVBPZ1FUUmk4bXRYYVFSVEROSGZQOVptZXF4aG9iWUx0Nk84c2_SAboBQVVfeXFMUEJyNUEtSU5kSHEwVWxvb2FLczBDb3IyNC04Q2JfMW1SazdCRS1WZEhDZlVQSUR6elM4d0tjME8xZ3dIUElua2txV0N2Uk9CSC1MRUJCV1lDOERqOVZtWHFZQTJKaVZRc2Y3OWZQOXU2am1DZjNQMHF1VlFlcGFYNGNQRDQ5aHFhaDRsNG5NUm1IbDRFdDF5LVo0bk9QWjUxMk5yekYtNzg1cDAwclFibTBCcHR1U0gzOWln?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikNews"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-27T15:19:16Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "Today's Top 3 News: BTS Reveals Why Jakarta Closed Its Southeast Asia Tour",
+   "snip": "Here is the list of the top 3 news on Tempo English today.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2126423/todays-top-3-news-bts-reveals-why-jakarta-closed-its-southeast-asia-tour",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-27T15:06:13Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Raup Cuan Jasa Penitipan Barang hingga Rias Wajah di Konser BTS",
+   "snip": "Konser BTS di Jakarta tidak hanya menghibur, tetapi juga menciptakan peluang usaha bagi warga sekitar, seperti jasa penitipan barang dan rias wajah.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/27/menjaring-cuan-di-lautan-army-1798374334929_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261227212118-227-1443442/raup-cuan-jasa-penitipan-barang-hingga-rias-wajah-di-konser-bts",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-27T14:45:45Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Most Pop: Model Bali Kepergok Nonton Avengers: Doomsday Bareng Channing Tatum",
+   "snip": "Most Pop: Model Bali Kepergok Nonton Avengers: Doomsday Bareng Channing Tatum Wolipop Potret Inka Williams Kulineran Santai di Jepang hingga Paris detikFood Channing Tatum Diam-diam Nonton Avengers: Doomsday di Bali Bareng Pacar, Warganet H",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnU1NE8tNWZvMzJIYk1rRjhzVVVXVGdjUC1NWnhjZElUa2YtSXpvdThqOENxczhyUm16emEyeGcyWV92eGlTS1VUZGV6d3BoWHJ0Zy1nbnFlSzNET3dCd1RFUTZOcGpGcXM4V2NxYk93Sy1qVHZld3I2bFFJSnp1bjZTblVENE1EeFBuSENYMENtcUU0eTBUdVliRFZXVVRUV1pWVUI2enRHcnFDdWRNQnM0STAtY2xCQUZSN1V3QTQyUldtdUY5Zm1B0gHPAUFVX3lxTE5uWHA1M21lQ3ExRy1MMURDZURab3p6azdNLTVlMmxoRzZ1aVBxQ1JPUnl2OUxOaGNKTi1aRlF0WGg1VW1Td0ZRRllMU2pjRzB5OHlPclJBQ0NyZkZpRXdyQ0FXZUp0T20ybFdvS0FzU0g3ZVNmZ25faU92U1NzNlA2QmY1aGtqbTVONTdXVVo3QWlWMkpmRUs2dnRBTGUtNVg3Vk5FYldITmFYRkplSlFkeFgwcDA4RklHTVlIOWEtNjdfNGtMemZGQ0t5bEJzUQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-27T14:00:52Z"
   },
   {
    "k": "news",
@@ -616,28 +537,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-27T11:10:13Z"
-  },
-  {
-   "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "4 HP Samsung Siap Masuk Indonesia, Galaxy S27 Series?",
-   "snip": "4 HP Samsung Siap Masuk Indonesia, Galaxy S27 Series? Kompas.com Bukan Cuma Xiaomi, Empat Merek Ini Siapkan HP Baru Januari 2027 dengan Fitur Menggoda Pontianak Post Deretan HP Flagship yang Dirumorkan Rilis 2027, dari Galaxy S27 hingga iPh",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVkwtS195WE9YSk9XSGVEQXlZN2hhdnVSRFB0R3NoTzZUaVRhSHRoLXJtUjNxQks0TEdPc09lVWJqUWpYTjhqdkNjZjhiQzlJdlM5VFlSb0VnZm5Fd1lnRW00eDVMUlFCR3RDcTBTSUtISThsNjVjV1NuX0FOajRHOGNiTl9GeWEzWUs5bnlPQlZNOHM2Uy1zY0FuMWdQR1pGUzhlZw?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-27T11:05:00Z"
   },
   {
    "k": "news",
@@ -998,7 +897,7 @@
    "av": "",
    "followers": 0,
    "cap": "BTS Konser di Jakarta: RM Unggah Foto Ubi Kukus, V Pamer Kue Stroberi!",
-   "snip": "BTS Konser di Jakarta: RM Unggah Foto Ubi Kukus, V Pamer Kue Stroberi! detikFood Momen Ojol dan ARMY Bersorak Sorai Menikmati Konser BTS dari Luar Stadion - kumparan.com Kumparan.com On dan Yet to Come jadi lagu kejutan hari kedua konser BT",
+   "snip": "BTS Konser di Jakarta: RM Unggah Foto Ubi Kukus, V Pamer Kue Stroberi! detikFood",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1012,6 +911,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-27T04:03:22Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "ARMY Lampung Tertahan di KMP Tribuana 1 Kandas Saat Menuju Konser BTS",
+   "snip": "ARMY grup musik BTS asal Lampung tertahan di KMP Tribuana 1 yang kandas di perairan Pulau Kelapa saat hendak menyeberang menuju Merak, Banten, Minggu (27/12).",
+   "img": "https://akcdn.detik.net.id/visual/2024/04/16/puncak-arus-balik-di-pelabuhan-merak-2_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261227084752-227-1443258/army-lampung-tertahan-di-kmp-tribuana-1-kandas-saat-menuju-konser-bts",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-27T01:52:25Z"
   },
   {
    "k": "news",
@@ -1064,7 +985,7 @@
    "av": "",
    "followers": 0,
    "cap": "Nick Cannon Punya 12 Anak dari 6 Wanita, Hubungan Seksnya Kontroversial",
-   "snip": "Nick Cannon Punya 12 Anak dari 6 Wanita, Hubungan Seksnya Kontroversial Wolipop Nick Cannon Ungkap Kehidupan Keluarga dalam Serial Netflix cwibc.co.id Abby De La Rosa Ungkap Hubungan Bertiga dengan Nick Cannon Limapagi Nick Cannon Ungkap Pe",
+   "snip": "Nick Cannon Punya 12 Anak dari 6 Wanita, Hubungan Seksnya Kontroversial Wolipop Lihat judul & perspektif lainnya di Google Berita",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1108,7 +1029,7 @@
    "av": "",
    "followers": 0,
    "cap": "ARMY BOMB Raksasa di Jantung Jakarta Jadi Magnet Foto Warga Ibu Kota",
-   "snip": "ARMY BOMB Raksasa di Jantung Jakarta Jadi Magnet Foto Warga Ibu Kota detikTravel Dari Kesunyian Frekuensi 52 Hz di Pasifik, ARMY Menatap Lautan Cahaya di GBK Kompas.id Sambut Konser BTS, Kementerian Ekraf Dukung Kreator Hadirkan ARMY Bomb R",
+   "snip": "ARMY BOMB Raksasa di Jantung Jakarta Jadi Magnet Foto Warga Ibu Kota detikTravel Lihat judul & perspektif lainnya di Google Berita",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1130,7 +1051,7 @@
    "av": "",
    "followers": 0,
    "cap": "Alasan Pevita Pearce Mau Nikah dengan Mirzan Meer",
-   "snip": "Alasan Pevita Pearce Mau Nikah dengan Mirzan Meer detikHOT Pevita Pearce Kenang Pertemuan Pertamanya dengan Mirzan Meer, Berawal dari Medical Check Up di KL - Halaman 2 TribunStyle.com Terungkap! Ini Alasan Pevita Pearce Memilih Mirzan Meer",
+   "snip": "Alasan Pevita Pearce Mau Nikah dengan Mirzan Meer detikHOT Dipinang Anak Konglomerat Malaysia, Pevita Pearce Blak-blakkan Ungkap Alasannya Menikah dengan Mirzan Meer Grid.ID Terungkap! Ini Alasan Pevita Pearce Memilih Mirzan Meer sebagai Su",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1142,7 +1063,7 @@
     "detikHOT"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-26T23:01:55Z"
   },
   {
@@ -1164,7 +1085,7 @@
     "Inilah.com"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-26T23:00:00Z"
   },
   {
@@ -1232,28 +1153,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-26T14:00:00Z"
-  },
-  {
-   "k": "news",
-   "u": "Bogor24Update",
-   "name": "Bogor24Update",
-   "av": "",
-   "followers": 0,
-   "cap": "Menuju Konser HS Berani Kita Beda 43 Tahun Slank: Ratusan Riders Diajak Keliling Jakarta",
-   "snip": "Menuju Konser HS Berani Kita Beda 43 Tahun Slank: Ratusan Riders Diajak Keliling Jakarta Bogor24Update Kapolres Metro Jakut Pastikan Konser Hey Slank Aman, Ratusan Personel Gabungan Dikerahkan Tribratanews Polda Metro Jaya Cerita Penggemar ",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPekNCX1E2X2JvZ0dLck5ZNHBWMnMzN1BTZ2diQkxDMnZUYkVkTlo0UHExYWtHMVZKT05lTGttLXo0OGJTejliTUV6MUtreXNoSUJaRWtYUXdRSHd1Tk50TVJPdTdGLVh4ejA0REs0T3U1YzdrX2NETk91NUkzbW5XczM5ZWlhaE94UjE0WWRSc2U4VTJOMW5HZ2hMXzJGdVJsZTFfWWQwMDlyTzJ4S0pNeUZuVQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Bogor24Update"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-26T13:56:36Z"
   },
   {
    "k": "news",
@@ -1372,7 +1271,7 @@
    "av": "",
    "followers": 0,
    "cap": "Most Popular Sepekan: Pengakuan Megan Fox Soal Kehidupan Seks, Pilih Selibat",
-   "snip": "Most Popular Sepekan: Pengakuan Megan Fox Soal Kehidupan Seks, Pilih Selibat Wolipop 6 Fakta Asmara Megan Fox, Akui Selibat Selama 2 Tahun! Popbela.com Megan Fox Ungkap Jalani Hidup Selibat Selama Dua Tahun cwibc.co.id Megan Fox Ungkap Jala",
+   "snip": "Most Popular Sepekan: Pengakuan Megan Fox Soal Kehidupan Seks, Pilih Selibat Wolipop Lihat judul & perspektif lainnya di Google Berita",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1768,7 +1667,7 @@
    "av": "",
    "followers": 0,
    "cap": "Baru Tayang 2 Episode, Rating Harry Potter HBO dan Film Pertamanya Dibandingkan",
-   "snip": "Baru Tayang 2 Episode, Rating Harry Potter HBO dan Film Pertamanya Dibandingkan Kompas.com Nilai Awal Kritikus Serial Harry Potter Ungguli Skor Film Pertama CNN Indonesia Dunia Sihir Harry Potter Tak Seindah Cerita: Ekonominya Bobrok-Korups",
+   "snip": "Baru Tayang 2 Episode, Rating Harry Potter HBO dan Film Pertamanya Dibandingkan Kompas.com Serial ‘Harry Potter’ Tembus 10 Besar Tayangan Terlaris di Inggris republika.co.id JK Rowling Puji Serial Harry Potter dan Pasang Badan untuk Snape B",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1870,28 +1769,6 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-12-25T13:51:34Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Review Film: Datang Akan Pergi",
-   "snip": "Review film: Datang Akan Pergi menawarkan gagasan dan pemain yang segar, tapi naskahnya masih 'hijau'.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/24/datang-akan-pergi-1798047257416_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261225143934-220-1442914/review-film-datang-akan-pergi",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-25T13:00:42Z"
   },
   {
    "k": "news",
