@@ -1,9 +1,9 @@
 {
  "topics": [
   {
-   "t": "Hitung Mundur 2027",
-   "q": "hitung mundur 2027",
-   "cat": "Musik",
+   "t": "New",
+   "q": "new",
+   "cat": "Selebriti",
    "reg": "ID",
    "ch": [
     "Google Trends",
@@ -11,50 +11,31 @@
    ],
    "src": [
     "Google Trends",
-    "Vietnam.vn"
+    "NPR",
+    "Yahoo Sports",
+    "NewsBreak: Local News & Alerts"
    ],
-   "d": "2026-12-31",
-   "url": "https://www.vietnam.vn/id/anh-ron-rang-khong-khi-cho-don-countdown-2027",
-   "n": "[Gambar] Suasana meriah saat orang-orang menantikan Hitung Mundur 2027",
+   "d": "2027-01-01",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6094505/bowl-games-couch-and-pjs-a-recipe-for-new-years-day",
+   "n": "Bowl Games, couch and PJs — a recipe for New Year’s Day",
    "vol": 100,
    "vu": "pencarian"
   },
   {
-   "t": "Cliff Booth",
-   "q": "cliff booth",
-   "cat": "Film & Series",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "Collider",
-    "Netflix",
-    "New Times San Luis Obispo"
-   ],
-   "d": "2026-12-31",
-   "url": "https://collider.com/quentin-tarantino-further-mis-adventures-of-cliff-booth-netflix-streaming-success-december-2026/",
-   "n": "Quentin Tarantino’s ‘Once Upon a Time in Hollywood’ Sequel Is a No. 1 Streaming Hit",
-   "vol": 200,
-   "vu": "pencarian"
-  },
-  {
-   "t": "Potret Manis Dita Karang Dilamar Violinis Ahn Jun Sung di Amerika Serikat",
-   "q": "Potret Manis Dita Karang Dilamar Violinis Ahn Jun Sung di Amerika Serikat",
+   "t": "Sosok Jun Curry Ahn Calon Suami Dita Karang",
+   "q": "Sosok Jun Curry Ahn Calon Suami Dita Karang",
    "cat": "Selebriti",
    "reg": "ID",
    "ch": [
     "Portal Berita"
    ],
    "src": [
+    "detikHOT",
     "Liputan6 Showbiz",
-    "CNN Indonesia",
-    "detikHOT"
+    "CNN Indonesia"
    ],
    "d": "2026-12-31",
-   "url": "https://www.liputan6.com/showbiz/read/8362814/potret-manis-dita-karang-dilamar-violinis-ahn-jun-sung-di-amerika-serikat",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNF9xaVlQeC1pREN4anVvWGgzWkFDT1N3UnFXbi0tM0d4U2duQjhONnphMDcyZGRrQ05idGpEQnBwcnZPc2E4QkdqV1JReDRNUUtTRTFjdl9qdGhGeVdvLW1DZzdEZlBVS0NEUlVfU3BybnpBcl9HNlNsbFFrQklPOGtGUXdwUTJo0gGOAUFVX3lxTE9pTW1DSDN0b2RhblI4dy1uVWM4WWw5dDNodjFndzdPZm9PLUZSYVRrdEpiYlY3THV0N3pPUEI1S3RNRV9VZ2lvdXBCZS1nbXB2U3FBWW4zaXV0dE1nNWdpMXFPa3p3S05mZzFEY1hNUnozcTFuaEhIbDA5ZzU5X1lia1VwaXMtSHJ5WGM0UHc?oc=5",
    "n": ""
   },
   {
@@ -107,13 +88,37 @@
    "com": 0,
    "m": 3,
    "src": [
+    "detikHOT",
     "Liputan6 Showbiz",
-    "CNN Indonesia",
-    "detikHOT"
+    "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 86,
+   "sc": 76,
    "ts": "2026-12-31T10:03:45Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "Where to Celebrate New Year's Eve 2027 in Thailand?",
+   "snip": "Thailand will host a three-day New Year 2027 celebration in Bangkok from Tuesday through Thursday.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2126686/where-to-celebrate-new-years-eve-2027-in-thailand",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [
+    "New"
+   ],
+   "sc": 65,
+   "ts": "2026-12-31T09:40:03Z"
   },
   {
    "k": "news",
@@ -135,7 +140,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 68,
+   "sc": 58,
    "ts": "2026-12-31T10:00:17Z"
   },
   {
@@ -163,25 +168,47 @@
   },
   {
    "k": "news",
-   "u": "Antara",
-   "name": "Antara",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Swara Prambanan 2026 angkat konsep retro dan libatkan musisi lokal",
-   "snip": "InJourney Destination Management (IDM) mengangkat musisi lokal Yogyakarta melalui penyelenggaraan konser musik Swara ...",
-   "img": "https://img.antaranews.com/cache/800x533/2026/12/31/319015.jpg",
+   "cap": "KARD dan DSP Media Akhiri Kontrak setelah 10 Tahun Bersama",
+   "snip": "Grup K-pop KARD mengakhiri kerja sama dengan agensi DSP Media setelah 10 tahun bersama.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/31/kard-1798713089436_169.png?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.antaranews.com/berita/5945431/swara-prambanan-2026-angkat-konsep-retro-dan-libatkan-musisi-lokal",
+   "url": "https://www.cnnindonesia.com/hiburan/20261231173142-227-1444981/kard-dan-dsp-media-akhiri-kontrak-setelah-10-tahun-bersama",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Antara"
+    "CNN Indonesia"
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2026-12-31T15:52:19Z"
+   "ts": "2026-12-31T16:00:23Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Uli Auliani Dilamar Kekasih di Momen Malam Natal",
+   "snip": "Uli Auliani Dilamar Kekasih di Momen Malam Natal detikcom Lihat judul & perspektif lainnya di Google Berita",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXoxVEs1cUlwQmpvS3BjRzBYNFRaVXRfNFlrQmxURDl5V0xaQW1Vdl9qMDFoNEtzUnNBV0dkTG1fd05FdnAwRWJ1YTJIUFVDTUZDOThyRTFVSEVFZVVNaHVvdWVxblJncFIza2ZINWNMZ2lKYzV1d0JkSG5tT0xhVi1XRVRxbXFRYUJSb2lWMXAzbE1OQkR4StIBngFBVV95cUxNdTAzTExHLWNlTGZCNzV5MmxOeTJhNXRlZ3FQUTV1YWVCcG9FSWFMRFNtZDVId2oxR3Z3cGxLUE83dE5lOTZ4THFHdUxIOEsxekcyQ2tDS2RrZGVreURzWU8wUjZVWkUteGQzRGl4RXJ6UXhjeng5OE5oNVVGeXBLYkYtWlp5Ui0tNUJFYjB5MVpoN2RFOG5iQ1pkbXNMZw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-31T15:03:57Z"
   },
   {
    "k": "news",
@@ -202,7 +229,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-31T14:00:21Z"
   },
   {
@@ -224,7 +251,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-31T13:23:25Z"
   },
   {
@@ -246,7 +273,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-31T13:00:20Z"
   },
   {
@@ -268,30 +295,8 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-31T12:43:35Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Sogol, Gajah Sumatra Mati di Pusat Konservasi Way Kambas Lampung",
-   "snip": "Seekor Gajah Sumatra bernama Sogol ditemukan mati di Pusat Konservasi Gajah Way Kambas. Penyebab kematian masih dalam penyelidikan.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/31/gajah-sumatera-bernama-sogol-mati-di-pusat-konservasi-way-kambas-1798719244634_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/nasional/20261231191556-20-1445031/sogol-gajah-sumatra-mati-di-pusat-konservasi-way-kambas-lampung",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-31T12:37:53Z"
   },
   {
    "k": "news",
@@ -312,30 +317,8 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-31T12:00:19Z"
-  },
-  {
-   "k": "news",
-   "u": "Harianjogja.com",
-   "name": "Harianjogja.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Usia Pakai HP Samsung, Baterai Jadi Faktor Penting",
-   "snip": "Usia Pakai HP Samsung, Baterai Jadi Faktor Penting Harianjogja.com Berapa Lama Usia Pakai HP Samsung Galaxy? Liputan6.com Samsung Menawarkan Dukungan Galaxy hingga Tujuh Tahun cwibc.co.id 5 HP dengan Update Jangka Panjang 2026: Samsung S26 ",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYzJLM3REaVBURW80X1pXNVdPeVhDUjNNbWFDOFBCSXpnaW52RG1YUzFPeXVJcjhwcHpwQWg2YUdGY0lPYUlyc1U5UFhNMjc1ZjBZNWliWDkyT3RSNXpSNmt5UHNfUzV3LUs0Y3I0WDZNbHZ2TlNFbkJ5SENTLTFHYjBpcHlLR3duM2s3TVZ2LVU0VW82blJ3?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Harianjogja.com"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-31T11:57:42Z"
   },
   {
    "k": "news",
@@ -356,7 +339,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-31T11:35:31Z"
   },
   {
@@ -378,30 +361,8 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-31T11:02:28Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "6 Artis Dilamar di 2026, Teranyar Uli Auliani",
-   "snip": "6 Artis Dilamar di 2026, Teranyar Uli Auliani detikHOT Lihat judul & perspektif lainnya di Google Berita",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYWx0ZVZUU0FqWmhnSlZBQnVHYXJweEhSampGYThwNy13ZjBiWW9YY1h6TlZDc29QTmFnbmlEaXJzdC1FLWNuRUVuRl9NNGYzR3RHN21sbERiQnVGX2ZzUW5iR1ItUWNLeFIyVWlNMEVfVkVscnRLMHpWRkxBSXU5TUQ0c2RLNThKSHfSAY8BQVVfeXFMTnBrbE4xVzZQSVJNX3k4dE51ejc1dVRyM0xzWEFGN2tfMFJ3TEZHd2x1QXdzSUd3UXBoMDFORzBpWkNNWi1jSkRQTTVXbkc4VlY0SDFfUGFWQ0pwd3VlNllldGtJU1hpT2h3YmMzcC1GVFY5cjhlRGVYLWx1aS1iRUF4aEJpckU0ck5ibUVDOGM?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2026-12-31T11:01:13Z"
   },
   {
    "k": "news",
@@ -422,7 +383,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-31T11:00:18Z"
   },
   {
@@ -444,30 +405,8 @@
     "detikcom"
    ],
    "hot": [],
-   "sc": 50,
-   "ts": "2026-12-31T10:30:52Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "Where to Celebrate New Year's Eve 2027 in Thailand?",
-   "snip": "Thailand will host a three-day New Year 2027 celebration in Bangkok from Tuesday through Thursday.",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2126686/where-to-celebrate-new-years-eve-2027-in-thailand",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo"
-   ],
-   "hot": [],
    "sc": 40,
-   "ts": "2026-12-31T09:40:03Z"
+   "ts": "2026-12-31T10:30:52Z"
   },
   {
    "k": "news",
@@ -537,6 +476,28 @@
   },
   {
    "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Aktris Taiwan Lin Yushu Meninggal di Usia 33, Tinggalkan Pesan Wasiat",
+   "snip": "Aktris Taiwan Lin Yushu Meninggal di Usia 33, Tinggalkan Pesan Wasiat Wolipop Aktris Lin Yu Shu Ditemukan Meninggal di Rumahnya Kompas.com Aktris Taiwan Lin Yu-shu Meninggal Dunia di Usia 33 Tahun Medcom.id Dunia Hiburan Taiwan Berduka, Akt",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUXRUNWx1eFUxRWRyVFpDUG4yU0NMbWpyZFc5Tm9mNDR4LUp2aGtTeDlOSGFPQUFud1dHelo2M1otUXRGNHZnMW9qb2hKZldrVGpSTUNlTTFzX2lTZEcxWkhnVnVPcVFZZ1FpbnVRYndid3JNQTFYeUhNaE1hZjB0MDRPZFJKTHVDeWVhTjlzbjFlQkNSRGpRZmlGcWRKS2kzaFpHOENydWFFQktUREEtel9QYjcyWHVvWV9fdlNQZXrSAcYBQVVfeXFMTnVPOTdHMklYQzlON3c1bVZ2d3ppZV91VTJnMjJVM0drTU9TZGFNUjZjbkNVbUI5cnYxOWpfRFJQSEhEZUlyc3hNRVlmcW1yU0VKbmZWZnVRc3MwaEFKTzk2NXpjMG05SEt0aGNRbXZUZGswRlVCNHZWTHh3Q0RlNmVYcUVKZHNOc0lnYlBLQ1Rob3BSd21LT1RhSUYwd2VBMVdlOUZsM2s1X3hjQXpVcHJLSUxxNTBSUDVPYXFaLTVmOUVGRDV3?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-31T08:30:27Z"
+  },
+  {
+   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -581,28 +542,6 @@
   },
   {
    "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "Who's Playing Ginny Weasley for HBO 'Harry Potter' Series?",
-   "snip": "Ginny Weasley, the youngest sister of Harry Potter's best friend Ron Weasley, will have bigger role in upcoming seasons of HBO 'Harry Potter' series.",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2126677/whos-playing-ginny-weasley-for-hbo-harry-potter-series",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-31T06:55:39Z"
-  },
-  {
-   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -625,25 +564,25 @@
   },
   {
    "k": "news",
-   "u": "Duniaku.com",
-   "name": "Duniaku.com",
+   "u": "UpStation Media",
+   "name": "UpStation Media",
    "av": "",
    "followers": 0,
-   "cap": "5 Duo Pengguna Buah Iblis yang Bisa Melawan Kurohige di One Piece",
-   "snip": "5 Duo Pengguna Buah Iblis yang Bisa Melawan Kurohige di One Piece Duniaku.com",
+   "cap": "X-Men Versi MCU Dilaporkan akan Recast Gambit dan Beast",
+   "snip": "X-Men Versi MCU Dilaporkan akan Recast Gambit dan Beast UpStation Media Marvel Siapkan X-Men, Ghost Rider dan Black Panther 3 untuk Tayang 2028 spotlight.indozone.id Ryan Gosling Dirumorkan Jadi Ghost Rider di Avengers: Secret Wars, Benarka",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYWIyMnQ2SGg1TzVFbXFkVEdjSmNUVmdWZTdBZnFuYVM4bmZEVWg3NE5BZE4yUnk4MjNrS2Y3WkRUbkhQVkJVN2NYWHhKZFRESlJUUDdmN2gybGV6YjFEcHJwdm9SdmxwQllGY2tXZEFlZFlmeHF5WDJlQzR2MmZmTktfV0s2U2tDSW04VlFwa1lvVnZlU0NUQXdlYjNhLUFILUNoemxyWTJNajA3OWdaNXB5eERSSFNsNWJmR05URkRWYmpaUnM4WHRteXbSAdIBQVVfeXFMTkRadV9idHBkQmx1N3F2X1ZuOHZBaktWd0ZuZjRIdnhIU1Vfd1JnZTRFSFZxVG1QMUNkTE5Jd3ZydzhJU3BQUkNLOXFyemNEeFBoaXBlajg4UDZyM0xlNllQNkpSSTI0dEQxRk5hb2FHT0ptc2JydjA5cWpnOTFlMUFqN3cyQk54QkJFWUlfRDN6UEo4dldqY3FvLTRINDU3a0RTczNQeFd1d3RZSnJzSU04MUlqSXV4cjVjRk5FVnRxcEV3U0JmWnJKMkUtMEhPSTJ3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HdTY4aHY2bEJNbjJ3VWRIbWVHQ2lzdEVfM1BZcDlPMmI5clZNUkEzN0V3QTBMeU9oVzRSTFFaUWExNTRIS1hvbTRMVDdrbVN3bWpPbDhPRV9kVUpRWHp0ZmNieFhXMEwwT2pyb0lzT25TVjA?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Duniaku.com"
+    "UpStation Media"
    ],
    "hot": [],
    "sc": 40,
-   "ts": "2026-12-31T05:00:00Z"
+   "ts": "2026-12-31T05:08:48Z"
   },
   {
    "k": "news",
@@ -713,6 +652,28 @@
   },
   {
    "k": "news",
+   "u": "detikInet",
+   "name": "detikInet",
+   "av": "",
+   "followers": 0,
+   "cap": "Kreator Si Nopal Curhat Pilu, Animasi AI Makin Merajalela",
+   "snip": "Kreator Si Nopal Curhat Pilu, Animasi AI Makin Merajalela detikInet Animasi AI Menjamur, Si Nopal Khawatirkan Nasib Kreator Lokal Kompas.com Apa Itu Slopaganda? Kenali Ciri-Ciri dan Dampaknya Popbela.com ketika Kreator Manusia Bersaing deng",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDFBS2pVV3lycXVEODNvUXpId0JHUEh5ZkJZeTNaVlZTQklEd3lIaGQxRFFRRjhLNDRiQnhTZXRlaTc2bHBoZmw0TmZCNW5NSG9aNDg5cnkyRTBmRlNnanVieVBVNFR5SjlrSW9rMzd0ZGgwTHhHLUdVd281bDlOdjRodm1yVy1qSW14cFdZOXluRGpYcTEtVlgyYUd5S0p60gGmAUFVX3lxTE9QRFpIcDdJZVpzaDB6TUdiTDVCekYtZW9PekNzNnlEdXl3SWRGbHFwS2NReHdpRFlTZlNWTkRvTGhQdWYzWXBHTnZBX1dwUjVOQ0FicDQ4YkphZ0JlY3BZak5OOU1GOU1Jdzg5Mm4xRWI0a0I4WVBQOXFjd3FoeXlCUUN5cDJVdXF2M0Y0clVIVW5DZUJlNXZ4ZlVSNnRqUjBKWGRydGc?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikInet"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-31T03:45:34Z"
+  },
+  {
+   "k": "news",
    "u": "detikcom",
    "name": "detikcom",
    "av": "",
@@ -762,7 +723,7 @@
    "av": "",
    "followers": 0,
    "cap": "Siapa Meraup Cuan di Balik Konser BTS",
-   "snip": "Siapa Meraup Cuan di Balik Konser BTS Tempo.co Menjemput Cuan di Konser BTS, Kisah Bella Buka Lapak Makeup dan Hairdo untuk ARMY Kompas.com Raup Cuan di Konser BTS, dari Lapak Rias sampai Titip Koper detikFinance Berkah di Balik Konser BTS ",
+   "snip": "Siapa Meraup Cuan di Balik Konser BTS Tempo.co Raup Cuan di Konser BTS, dari Lapak Rias sampai Titip Koper detikFinance Menjemput Cuan di Konser BTS, Kisah Bella Buka Lapak Makeup dan Hairdo untuk ARMY Kompas.com Berkah di Balik Konser BTS ",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -884,7 +845,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-30T16:18:36Z"
   },
   {
@@ -906,7 +867,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-30T16:09:04Z"
   },
   {
@@ -928,7 +889,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-30T16:00:23Z"
   },
   {
@@ -1268,7 +1229,7 @@
    "av": "",
    "followers": 0,
    "cap": "5 Shio yang Diprediksi Paling Beruntung pada 2027, Ada Kuda dan Kelinci",
-   "snip": "5 Shio yang Diprediksi Paling Beruntung pada 2027, Ada Kuda dan Kelinci Kompas.com Tahun Kambing Api, Waspada 4 Shio Ini Berpotensi Kena Ciong CNN Indonesia 6 Shio Paling Beruntung di Tahun 2027, Siap Panen Rezeki! Popbela.com Warna Keberun",
+   "snip": "5 Shio yang Diprediksi Paling Beruntung pada 2027, Ada Kuda dan Kelinci Kompas.com Tahun Kambing Api, Waspada 4 Shio Ini Berpotensi Kena Ciong CNN Indonesia 6 Shio Paling Beruntung di Tahun 2027, Siap Panen Rezeki! Popbela.com Tahun Kambing",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1505,28 +1466,6 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Tanggal Pembebasan P Diddy Maju ke Minggu Awal 2028",
-   "snip": "Sean Diddy Combs alias P Diddy dijadwalkan bebas dari penjara lebih cepat dari yang semestinya dijadwalkan pada 22 Januari 2028.",
-   "img": "https://akcdn.detik.net.id/visual/2025/07/02/sean-diddy-combs-1751441222500_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261230111217-234-1444336/tanggal-pembebasan-p-diddy-maju-ke-minggu-awal-2028",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-30T05:00:12Z"
-  },
-  {
-   "k": "news",
    "u": "Kompas.com",
    "name": "Kompas.com",
    "av": "",
@@ -1549,47 +1488,25 @@
   },
   {
    "k": "news",
-   "u": "UNTIRTA | Universitas Sultan Ageng Tirtayasa",
-   "name": "UNTIRTA | Universitas Sultan Ageng Tirtayasa",
+   "u": "Inipasti",
+   "name": "Inipasti",
    "av": "",
    "followers": 0,
-   "cap": "Dari Ruang Keluarga hingga Lingkaran Pertemanan, Mengenal Fenomena Turnamen Game Digital saat Liburan Desember",
-   "snip": "Dari Ruang Keluarga hingga Lingkaran Pertemanan, Mengenal Fenomena Turnamen Game Digital saat Liburan Desember UNTIRTA | Universitas Sultan Ageng Tirtayasa Mengabadikan Momen Liburan Akhir Tahun 2026 melalui Koleksi Screenshot dalam Game On",
+   "cap": "7 Film Bioskop yang Sedang Tayang untuk Isi Libur Akhir Tahun",
+   "snip": "7 Film Bioskop yang Sedang Tayang untuk Isi Libur Akhir Tahun Inipasti",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYXJ1R3VOSHdBTF85Qi1RWDBXYURGaW5ybXlrNUpvdXpxWUplNGpQYXVBd1RtU3JfYmdzYVVvend6cGhnVV9CcnhSYmp3a05mVU1kNHhNWUhMYmtNbXRxMlBRVlZjMTNnZ0dleGRRQjUtZmZ3OF9haUk4R1RDd2h2ODJJSnRmOXc4eF9qempvUXhqLTdfY2NYX1RBRVVYbFJmZ3ROdEVpZUl1bFNyUFgtUjByaUY0cEdjYXBreHllNHBHRGRJUW5TU3BjZnFPbGNjVVBN?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT2ZFYXA0QVc5eldvYVp2SlVYbHBzLWFpYi1DcUdlWFJ5MkNmRnZ4cDFQTXh3MHVReW83Y2piXzBwaTNYTjVJTHFwMWxERk1laUZuYl9IS0VZbS1aRW9WeGJaS0NyQ3NjREVvTDFVM1ZDTzJqMFh5ekh1R0NjcV9aUm4teEo1UEFEcF9B?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "UNTIRTA | Universitas Sultan Ageng Tirtayasa"
+    "Inipasti"
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-29T13:35:55Z"
-  },
-  {
-   "k": "news",
-   "u": "IDN Times",
-   "name": "IDN Times",
-   "av": "",
-   "followers": 0,
-   "cap": "5 Alasan Anak Rantau Ingin Tinggal di Kampung Durian Runtuh",
-   "snip": "5 Alasan Anak Rantau Ingin Tinggal di Kampung Durian Runtuh IDN Times",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb01KaGhBa0tvMWRKLURuSHEtbXYyUm9rcUhQcWcxXzdKWHZzcEZ1dThjeFN0UldTTmJmUE9hS0lHa2pLSWp2d0ZtVlZzQUhpUTBDZnVfb1F5V2Y0TlVRQ2taaG12Q3pLVXdJZmlYaEFfa2R4N1V4UlA0ZFFwTFF4dG90VVgtblRkcWhOb1RkYVJYQUNhUzU2OWRtU0VNeDVzYnF0eWZMT1RtMGlYUkdKNmRiWEZiV3JpZ3JzMmVXNNIBxAFBVV95cUxPNUVoU0pKcW1LcEJ4NjVybno0VkRfT3ExZFY0OHU0SlJlam5OSTJmaEx4YlV1RWxTYXNqQXZSUEo3N1hacnJFMGVwQnBiNV9IM2I2enJIMERhdzJiRkM3OXFvcE44bDZ1V2xXQjZsRjQ2ZmxYMmhyM1Fyd0NSLTREUEUzckdwSHlKa0JMRXV3MlFhMVRyalJiLTBjUWVEOWE0UXJkLWZWYm5ONkNQRm4xeGFXUUxfZHpEclVqZDhScVdvQzlM?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "IDN Times"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-29T04:39:00Z"
+   "ts": "2026-12-29T07:29:51Z"
   },
   {
    "k": "news",
@@ -1615,47 +1532,25 @@
   },
   {
    "k": "news",
-   "u": "IDN Times",
-   "name": "IDN Times",
+   "u": "Beautynesia",
+   "name": "Beautynesia",
    "av": "",
    "followers": 0,
-   "cap": "5 Cushion Terbaik 2026 Berdasarkan Beauty Awards, Ada Favoritmu?",
-   "snip": "5 Cushion Terbaik 2026 Berdasarkan Beauty Awards, Ada Favoritmu? IDN Times 7 Cushion yang Tidak Mudah Luntur untuk Kulit Sawo Matang, Makeup Awet Seharian! Suara.com 5 Cushion Terbaik 2026 Pemenang Beauty Awards dari Rp90 Ribu hingga Rp1,4 ",
+   "cap": "5 Drakor Komedi Romantis Terbaik 2026 yang Mencuri Hati Penonton",
+   "snip": "5 Drakor Komedi Romantis Terbaik 2026 yang Mencuri Hati Penonton Beautynesia 5 Rekomendasi Drama Korea Terpopuler Desember 2026 CNN Indonesia Bikin Susah Move On, Ini 5 Drakor Romantis Terbaik Sepanjang 2026 Medcom.id 8 Drakor JTBC Tayang p",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPelF3azlPb29OSXhwVG1OalVqaURvZXZZSjVQODJKNEI3RTB6N3Z4OWZKUGo1eHlaVkZJT3J4MzZ3UWkzN0ZSZWUxUFpYOVN4ek9ZVUxXbXZpbklHUEVCdW9wNVRKN2dya3d1UW9XY252SHVVYTlwRWdlNVJLLVJHcEdoOFFWeDJ0LW5KeUoyeC1OYmMxRS1kMy03OGxmNHE3YUJiaE5R0gGrAUFVX3lxTE1WRy1lNFBybDZObk14LXpIdjlscFpFUXpMSkx1QlBkQWxYNGlIeWFSRTFHSnFaQlZkVTFTYkVuTm1DWHM3ZHpVOFNLRS01SXB4R0lCdXdPOTJPUkt6MGZHVVNRay1ycHRJYTBDRWdMd2JXaUR6M19hMGhaSWRVWmNkRnpOZFp2TGFGSDVpdGI5RnVXMHNVUV9HeXdfSmRCUTM2enh2NjVRRno5cw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObVZLMmNEMXNRTk93aXdWX1dBQXZXYUlxZU9HR3ZzcUJ4cUQ0VVlfWDRxZGhrQWpiYkVKdDNQZldfLXhuM25OQUNFSzBzdFZWQXJqenNTZVRVQlNaUTY5dm91cnI3TlV5OE14c19Vb3JONGZKdUh1cS12MkpxQ1M1elBmaFNQcS1MX2MxaXkxRzFjeEJ2S015Q2VQbmg1SU1xMHMzWlFxOUPSAa4BQVVfeXFMTXFpVUhzT0huUlFIM3FuUWlfcU9BODNKSmJaU1Byd293b1piOHJhT3NpSllJWEpzZ3BSeHJ2RnpyeEE0YnM0anNQcVdhUGZBQ2dEejR3cS1LSmJ2eHR1OFJZQ3NqdGlzMllrMEY3MnNXOFFUYlUzc1luU3JibGoxZEtJdTZJdUE4WkNOUG1QdGpOUHpQMGpDOE5TMFE4OFF5eHVzTVh0cC1KX0Y5aHVB?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "IDN Times"
+    "Beautynesia"
    ],
    "hot": [],
    "sc": 20,
-   "ts": "2026-12-28T09:03:00Z"
-  },
-  {
-   "k": "news",
-   "u": "Sumeks",
-   "name": "Sumeks",
-   "av": "",
-   "followers": 0,
-   "cap": "Maraton Film Horor di TV Sambut Tahun Baru 2027, Trans7 dan ANTV Hadirkan 26 Film, Pabrik Gula hingga Thaghut - sumeks.disway.id",
-   "snip": "Maraton Film Horor di TV Sambut Tahun Baru 2027, Trans7 dan ANTV Hadirkan 26 Film, Pabrik Gula hingga Thaghut - sumeks.disway.id Sumeks Jadwal Film TV Malam Tahun Baru 2027 dan Awal Januari: Ada Agak Laen, Jumbo, hingga The Beekeeper Medcom",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQWk3Q3kzWVEzQnpnMjJWNFJlM2M5dk5Odk4tcGIzdGhqWElETWNpMFJzakxwa09hZkhVNzluSmlYN29GdDRLejY3dFdteG9fMWtteHNRM2l1MXFnbnNzdGhXcVBlMzhfTDNlSnFJell6eVIwVFVTb3dfeFBxcnlMbS1nSDJoMkEwRlF4RTJLZE9BWG5ycHE5Nk0yZmZVSTl4UkJ5TVJIVDMybVFpeGdFc3BXd0RnMmhyU3RndUJkb0lMSkJwYVc4azFhVUJLemE0Vl8wU3lmZkU4aGZDeV9lLXk5bHN5SFdlREHSAdsBQVVfeXFMT0pTYnQ0LUlkcDBVVGZyamZ0MlBENHpkcHB4dFNXOGk5QmxlQ0pxSmRuRGRacTFEeW1LQU9Nb3g5bDJuNEUyZWVQZUQ5T0UzVW8yUEtfa096b1VBdTRWSXRkZjdzamNKcmktcVR1SXdPQnVHRDVodm5Pa1VycmpwWW0wVVluUHNHLU8xNEdNR1VoejNKRFZCdno0NzVzYmFJT1ZXNHVHQmFFWl9McnU1UExUQ0FDa3JhM0pCV1o5RFZ3eU1pMjBOckxtMkxndXdLQmVLWEdKV3VPZ3VV?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Sumeks"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-28T07:14:00Z"
+   "ts": "2026-12-28T09:00:00Z"
   },
   {
    "k": "news",
