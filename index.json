@@ -1,9 +1,9 @@
 {
  "topics": [
   {
-   "t": "New",
-   "q": "new",
-   "cat": "Selebriti",
+   "t": "Film Bioskop Hari Ini",
+   "q": "film bioskop hari ini",
+   "cat": "Film & Series",
    "reg": "ID",
    "ch": [
     "Google Trends",
@@ -11,115 +11,73 @@
    ],
    "src": [
     "Google Trends",
-    "NPR",
-    "Yahoo Sports",
-    "NewsBreak: Local News & Alerts"
+    "Media Priangan",
+    "Yoursay.id",
+    "Tribun-medan.com"
    ],
    "d": "2027-01-01",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6094505/bowl-games-couch-and-pjs-a-recipe-for-new-years-day",
-   "n": "Bowl Games, couch and PJs — a recipe for New Year’s Day",
+   "url": "https://www.mediapriangan.com/entertainment/59218102258/niat-cari-figuran-di-pulau-terpencil-kru-syuting-justru-rekrut-hantu-sungguhan-simak-sinopsis-film-beneran-horor",
+   "n": "Niat Cari Figuran di Pulau Terpencil, Kru Syuting Justru Rekrut Hantu Sungguhan, Simak Sinopsis Film Beneran Horor - Media Priangan",
    "vol": 100,
    "vu": "pencarian"
   },
   {
-   "t": "Sosok Jun Curry Ahn Calon Suami Dita Karang",
-   "q": "Sosok Jun Curry Ahn Calon Suami Dita Karang",
+   "t": "Jadwal Bioskop Hari Ini",
+   "q": "jadwal bioskop hari ini",
+   "cat": "Film & Series",
+   "reg": "ID",
+   "ch": [
+    "Google Trends",
+    "Portal Berita"
+   ],
+   "src": [
+    "Google Trends",
+    "CNN Indonesia",
+    "Medcom.id",
+    "IDN Times"
+   ],
+   "d": "2027-01-01",
+   "url": "https://www.cnnindonesia.com/hiburan/20261230185800-220-1444595/jadwal-tayang-dan-sinopsis-movievaganza-tahun-baru-2027",
+   "n": "Jadwal Tayang dan Sinopsis Movievaganza Tahun Baru 2027",
+   "vol": 2000,
+   "vu": "pencarian"
+  },
+  {
+   "t": "Menanti Kejutan Lainnya pada 2027 Usai Konser BTS Cuan Rp 2,8 T di Jakarta",
+   "q": "Menanti Kejutan Lainnya pada 2027 Usai Konser BTS Cuan Rp 2,8 T di Jakarta",
+   "cat": "Musik",
+   "reg": "ID",
+   "ch": [
+    "Portal Berita"
+   ],
+   "src": [
+    "detikcom",
+    "CNN Indonesia",
+    "Liputan6 Showbiz",
+    "Tempo.co"
+   ],
+   "d": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZllqSDJsdVFuQlFDYW45WWQydDlCRjBUS3FDZmRKTzVUblg3Nms3R2FGcV9rUzR6ZVRhWHZsM2xRYmVXRF9HdENrU0R1cUFQelFHMGJESFk5ZGpXMDlSTUpNMTlYdGxnM204QUd1UXFsYUVmWlAxdlMtUXRLRDRpQjhadVJ0NjRUd2Z5NHRYUjVRRkRoUmxyTUV4dWNZRmx2T3FmaHpDWEItUU01ZDJpeldfZzBrWknSAbwBQVVfeXFMUG4yRmEyT0R2RlZFV282d2VDTFN2LV9vcXI2RkNZU0diYkRKYmF4ZEZrT0RXZFphYWpfQnc0M19XWm1HeWd3WFhkLXVSSWxFWE5nM0pSQ2VLSTFvM3g2a3hKQTczMjhJNi1OcnBKOVdBZFk1YWx1YUNhRDEyejZDU0JXOHJ4M2tYcUJkNXZGNmFuNkIxZDl0Y2pGUThibHpqQllVOTJTX0ZTa3dCRmpJTVJTcDM5OXRNMGZHMlM?oc=5",
+   "n": ""
+  },
+  {
+   "t": "Potret Manis Dita Karang Dilamar Violinis Ahn Jun Sung di Amerika Serikat",
+   "q": "Potret Manis Dita Karang Dilamar Violinis Ahn Jun Sung di Amerika Serikat",
    "cat": "Selebriti",
    "reg": "ID",
    "ch": [
     "Portal Berita"
    ],
    "src": [
-    "detikHOT",
     "Liputan6 Showbiz",
     "CNN Indonesia"
    ],
    "d": "2026-12-31",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNF9xaVlQeC1pREN4anVvWGgzWkFDT1N3UnFXbi0tM0d4U2duQjhONnphMDcyZGRrQ05idGpEQnBwcnZPc2E4QkdqV1JReDRNUUtTRTFjdl9qdGhGeVdvLW1DZzdEZlBVS0NEUlVfU3BybnpBcl9HNlNsbFFrQklPOGtGUXdwUTJo0gGOAUFVX3lxTE9pTW1DSDN0b2RhblI4dy1uVWM4WWw5dDNodjFndzdPZm9PLUZSYVRrdEpiYlY3THV0N3pPUEI1S3RNRV9VZ2lvdXBCZS1nbXB2U3FBWW4zaXV0dE1nNWdpMXFPa3p3S05mZzFEY1hNUnozcTFuaEhIbDA5ZzU5X1lia1VwaXMtSHJ5WGM0UHc?oc=5",
-   "n": ""
-  },
-  {
-   "t": "Jaehyun NCT Bakal Konser di Jakarta 8 Mei 2027",
-   "q": "Jaehyun NCT Bakal Konser di Jakarta 8 Mei 2027",
-   "cat": "Musik",
-   "reg": "ID",
-   "ch": [
-    "Portal Berita"
-   ],
-   "src": [
-    "CNN Indonesia",
-    "Liputan6 Showbiz"
-   ],
-   "d": "2026-12-31",
-   "url": "https://www.cnnindonesia.com/hiburan/20261231143806-227-1444881/jaehyun-nct-bakal-konser-di-jakarta-8-mei-2027",
-   "n": ""
-  },
-  {
-   "t": "Muncul Rumor Oasis Konser di Indonesia pada 2027",
-   "q": "Muncul Rumor Oasis Konser di Indonesia pada 2027",
-   "cat": "Musik",
-   "reg": "ID",
-   "ch": [
-    "Portal Berita"
-   ],
-   "src": [
-    "CNN Indonesia",
-    "detikcom"
-   ],
-   "d": "2026-12-31",
-   "url": "https://www.cnnindonesia.com/hiburan/20261231123631-227-1444816/emang-iya-oasis-bakal-konser-di-indonesia-2027",
+   "url": "https://www.liputan6.com/showbiz/read/8362814/potret-manis-dita-karang-dilamar-violinis-ahn-jun-sung-di-amerika-serikat",
    "n": ""
   }
  ],
  "posts": [
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "Potret Manis Dita Karang Dilamar Violinis Ahn Jun Sung di Amerika Serikat",
-   "snip": "Dita Karang memperkenalkan sang kekasih pada publik pada Agustus lalu. Kini ia mantap untuk melangkah ke jenjang yang lebih serius.",
-   "img": "https://cdn0-production-images-kly.akamaized.net/3r6b4VMEw6BU2WdH2RqK7Mx1yzc=/0x507:3023x2211/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9429928/original/091979100_1798707400-i___ll_be_yours_________ditaanjun.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8362814/potret-manis-dita-karang-dilamar-violinis-ahn-jun-sung-di-amerika-serikat",
-   "likes": null,
-   "com": 0,
-   "m": 3,
-   "src": [
-    "detikHOT",
-    "Liputan6 Showbiz",
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 76,
-   "ts": "2026-12-31T10:03:45Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "Where to Celebrate New Year's Eve 2027 in Thailand?",
-   "snip": "Thailand will host a three-day New Year 2027 celebration in Bangkok from Tuesday through Thursday.",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2126686/where-to-celebrate-new-years-eve-2027-in-thailand",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo"
-   ],
-   "hot": [
-    "New"
-   ],
-   "sc": 65,
-   "ts": "2026-12-31T09:40:03Z"
-  },
   {
    "k": "news",
    "u": "CNN Indonesia",
@@ -134,14 +92,61 @@
    "url": "https://www.cnnindonesia.com/hiburan/20261231143806-227-1444881/jaehyun-nct-bakal-konser-di-jakarta-8-mei-2027",
    "likes": null,
    "com": 0,
+   "m": 4,
+   "src": [
+    "detikcom",
+    "CNN Indonesia",
+    "Liputan6 Showbiz",
+    "Tempo.co"
+   ],
+   "hot": [],
+   "sc": 94,
+   "ts": "2026-12-31T10:00:17Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Potret Manis Dita Karang Dilamar Violinis Ahn Jun Sung di Amerika Serikat",
+   "snip": "Dita Karang memperkenalkan sang kekasih pada publik pada Agustus lalu. Kini ia mantap untuk melangkah ke jenjang yang lebih serius.",
+   "img": "https://cdn0-production-images-kly.akamaized.net/3r6b4VMEw6BU2WdH2RqK7Mx1yzc=/0x507:3023x2211/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9429928/original/091979100_1798707400-i___ll_be_yours_________ditaanjun.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8362814/potret-manis-dita-karang-dilamar-violinis-ahn-jun-sung-di-amerika-serikat",
+   "likes": null,
+   "com": 0,
    "m": 2,
    "src": [
-    "CNN Indonesia",
-    "Liputan6 Showbiz"
+    "Liputan6 Showbiz",
+    "CNN Indonesia"
    ],
    "hot": [],
    "sc": 58,
-   "ts": "2026-12-31T10:00:17Z"
+   "ts": "2026-12-31T10:03:45Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Viral Pernikahan Banser dan Ansor di Nganjuk, Upacara Hastapora Bikin Salfok",
+   "snip": "Viral Pernikahan Banser dan Ansor di Nganjuk, Upacara Hastapora Bikin Salfok Wolipop",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU3FLZ1NHRVVwZ2ZtS0Q5ZVlqd2wwTVJ4b1FNQVN4OW9xY2JNcFJabVllbXNWNWczYWRlWXVIT1c2d2JkUEllbjdRRUh4SVBMcGd6VGdxSnVUdS11Nk1LanhBaGJTa1phQldTcWhKMnRLbXlVYnlYMU5pTTJxRGJYN3JvRWt3VHJUN3NOY1RIMm1oM0pRam1ReFJuMFYxWkVlY25KNnlzY2NfcjdwbkIwRWRYLXA2Z2NyNFNNaWdEVC1MQdIBxwFBVV95cUxNdFlSTFdyb1ROMnhVV1QxZDBWX3dISUtRVG1XTWlGZ1dBNnozc3dhQUNONzRtRmFPZVcwWDdnSkZ1ZkxRcjViNWVUaE96N3dwOVNmY1NfRzlQQ1YxTWpRckRBNUlTNG03bFN0OWVVSGZKLTZWTkNZRHpjNXA2dVlUaWtrQW1pcndiRGJMb1RJT1dRX0ZRaXJVRnVhemhuNTlZWG8xVmNPM2hfX0IzcFNNdkRqdWYxbEdLNVhIdmt0YzJQdThleTI0?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2027-01-01T00:00:40Z"
   },
   {
    "k": "news",
@@ -149,22 +154,65 @@
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Muncul Rumor Oasis Konser di Indonesia pada 2027",
-   "snip": "Emang benar Oasis bakal konser di Indonesia tahun depan?",
-   "img": "https://akcdn.detik.net.id/visual/2026/09/08/liam-dan-noel-gallagher-di-premiere-film-oasis-dont-look-back-in-anger-1788857533950_169.jpeg?w=360&q=90",
+   "cap": "Jadwal Tayang dan Sinopsis Movievaganza Tahun Baru 2027",
+   "snip": "Berikut jadwal tayang dan sinopsis Movievaganza TRANS7 pada 1 Januari 2027.",
+   "img": "https://akcdn.detik.net.id/visual/2025/04/29/film-animasi-jumbo-2025-1745894123514_169.webp?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261231123631-227-1444816/emang-iya-oasis-bakal-konser-di-indonesia-2027",
+   "url": "https://www.cnnindonesia.com/hiburan/20261230185800-220-1444595/jadwal-tayang-dan-sinopsis-movievaganza-tahun-baru-2027",
    "likes": null,
    "com": 0,
-   "m": 2,
+   "m": 1,
    "src": [
-    "CNN Indonesia",
-    "detikcom"
+    "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 58,
-   "ts": "2026-12-31T06:30:30Z"
+   "sc": 50,
+   "ts": "2026-12-31T23:20:06Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Dita Karang Dilamar, Reza The Groove dan Yuyun Yunita Cerai",
+   "snip": "Dita Karang Dilamar, Reza The Groove dan Yuyun Yunita Cerai detikHOT Dita Karang dan Tunangan Hobi Kulineran, Cicip Hot Chocolate hingga Salad detikFood Dita Karang Resmi Dilamar Jun Curry Ahn Kompas.com Dita Karang Dilamar Violinis Jun Cur",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2hGclJBSVZpSG5YWkZaRGhsM1dyaVhDRXpreVU5dUhCb1liTlBCS01LMGhTQzh3TGhFQ2tzaS0wU3U2SWFQazFvSUNSNVhOa0JzQm1TSnNIcGNqNFp2VFZWcGlmcnJ1WkxydHNEWi1JWV9RSnNzTDlYcVRJN2ZJeDhJclRhUUpsTXlkS0Z1OFE4N3BVSER6MUFzMDPSAaIBQVVfeXFMUFhnV09ia3dXdTdFTHB1dDZQNUtPcXA5TWlzZ0lsLW5CdkRuWnlVRTFab3pOZzh4Wm8zR3l4SXE1QXVaMkp2WFNKX055RWQ3Vl9FTGVHQWY5QW41MnBPM2FhUXY5WWhGMVgwZUhWWFE5QWM3RnJ6dzhKcHJaX0JpdjhaRms4VHpic0Y5WjkwUlNxQmhVbHRwcmx3SDJ0REpDNXFB?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-31T22:16:34Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Marvel Rilis Tribut Black Widow, Fans Minta Scarlett Johansson Kembali",
+   "snip": "Marvel Studios mengunggah video tribut untuk Black Widow setelah kemunculan nama Natasha Romanoff dalam Avengers: Doomsday.",
+   "img": "https://akcdn.detik.net.id/visual/2020/03/10/02e1e494-65d3-46e6-9451-d045e29c7678_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261231162254-220-1444935/marvel-rilis-tribut-black-widow-fans-minta-scarlett-johansson-kembali",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2026-12-31T22:00:05Z"
   },
   {
    "k": "news",
@@ -185,7 +233,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2026-12-31T16:00:23Z"
   },
   {
@@ -209,6 +257,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-31T15:03:57Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Kisah Akari Kito, dari Pegawai Kedai Ramen Menjadi Seiyuu Populer",
+   "snip": "Kisah Akari Kito, dari Pegawai Kedai Ramen Menjadi Seiyuu Populer detikcom",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM3diT3otdEdhdVI1REw1aEdEZjFFMnRnVWxWN294UnRCWl9jaWFfVXo0WXJUSERWY2lET3lIcDJxVXl2bHJSclk2UlhNcmNKQ0R5aVlrTHpGcmxIenFUa1JqWUlMZklUOEJfOG5CbTBkY3VDR0lqQVA2Nk5NWWgyRW1Md3JlSlZDTFF6S1VrLXd2UElYWlBkYWhtaElWZXBNVTF1bWloaDJabUVr0gGyAUFVX3lxTE1pOGZfYm9SZkpKeXV0djFPekN1eUk4UXZEX0xxZ3R4UEhlbHRUbjJnOGZyZWN3VGllRGo1OUNXQnljd2dvci03OU1McmdqUDFaal9fMnNKTjY0dkp3VHF4SlRIa21WOUJpTlBlV0p3c01taFoxbHp4MHJhMjB6R2hjaVQ1a1l6SjZ2SVU1STF6aEVEcmdRR2xid18wVDkya3o5ckRfcEMwNDV3NW1iNzV5Qnc?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-31T14:31:32Z"
   },
   {
    "k": "news",
@@ -410,6 +480,28 @@
   },
   {
    "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "Where to Celebrate New Year's Eve 2027 in Thailand?",
+   "snip": "Thailand will host a three-day New Year 2027 celebration in Bangkok from Tuesday through Thursday.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2126686/where-to-celebrate-new-years-eve-2027-in-thailand",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-31T09:40:03Z"
+  },
+  {
+   "k": "news",
    "u": "Wolipop",
    "name": "Wolipop",
    "av": "",
@@ -539,6 +631,28 @@
    "hot": [],
    "sc": 40,
    "ts": "2026-12-31T07:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Muncul Rumor Oasis Konser di Indonesia pada 2027",
+   "snip": "Emang benar Oasis bakal konser di Indonesia tahun depan?",
+   "img": "https://akcdn.detik.net.id/visual/2026/09/08/liam-dan-noel-gallagher-di-premiere-film-oasis-dont-look-back-in-anger-1788857533950_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261231123631-227-1444816/emang-iya-oasis-bakal-konser-di-indonesia-2027",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2026-12-31T06:30:30Z"
   },
   {
    "k": "news",
@@ -718,28 +832,6 @@
   },
   {
    "k": "news",
-   "u": "Tempo.co",
-   "name": "Tempo.co",
-   "av": "",
-   "followers": 0,
-   "cap": "Siapa Meraup Cuan di Balik Konser BTS",
-   "snip": "Siapa Meraup Cuan di Balik Konser BTS Tempo.co Raup Cuan di Konser BTS, dari Lapak Rias sampai Titip Koper detikFinance Menjemput Cuan di Konser BTS, Kisah Bella Buka Lapak Makeup dan Hairdo untuk ARMY Kompas.com Berkah di Balik Konser BTS ",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GdHZqT0NNUloxLTJrSTdGTk1OY05Kd1VCMWZod3MyU2NGN3BpS2RkbUN2WERhTUR6RGFEcUFUWG91V3gxd2NteDNYRmJsTmQ1Wnp2MEdqSXM5c3pfLUJvOFhpOHM4Z1hwZWJrcUw4NFZjNGx5WnNZ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo.co"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2026-12-31T02:00:00Z"
-  },
-  {
-   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -757,7 +849,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-31T01:00:08Z"
   },
   {
@@ -779,7 +871,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-30T23:30:06Z"
   },
   {
@@ -801,7 +893,7 @@
     "Wolipop"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-30T23:15:17Z"
   },
   {
@@ -823,7 +915,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-30T22:00:05Z"
   },
   {
@@ -891,28 +983,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-30T16:00:23Z"
-  },
-  {
-   "k": "news",
-   "u": "detikHOT",
-   "name": "detikHOT",
-   "av": "",
-   "followers": 0,
-   "cap": "Sarwendah Buka Peluang Damai dengan Ruben Onsu Perkasa Wanprestasi",
-   "snip": "Sarwendah Buka Peluang Damai dengan Ruben Onsu Perkasa Wanprestasi detikHOT 5 Artis Bangkit dari Narkoba, Sidang Sarwendah Vs Ruben Onsu Gas Lagi 2027 detikHOT Isu Giorgio Antonio Jadi Saksi di Sidang Wanprestasi Lawan Ruben Onsu, Ini Kata ",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmY5ZXEtbVdGbEQ3X2JYODFOV1llMXNCSlpFSmJJa2J2Z2hjelNKRmRpOFRKVm9OYU9heVFvbU5Wc0lqbDRrdVVqUXpaWmJ4MnBTcmVHbXZzNEZRMDE5UlNndjFEX18xTXR1Nmh1azBPNGhMSy1wck9sQmJfRDE4eUNRVm9oVE1ibTZZRmN5c1dCWDBxZ3BFdUJEUXJuVms2S0tqV2lBd9IBrAFBVV95cUxORXFMMVo0eF9XX2pfdHFqUEM4WG5obFRTZEZpcG95aU9DaGg5bnltQmwtbkVhR2x6X2tUVzFSallqNFQ5WF85dVh0TmVQelQ3Z0dKWi1UeWEyTlFPejhIRzZTdWxMNXZsYVhWcVk2WkJwXzVKc21pS1ZXTFZTYW1kMVFabDF6WmJzX2xRLTNMY0tmZjJHZHJfUDF1RG9vUkhxOEhybmNqaG1Xdjd6?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikHOT"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-30T14:01:29Z"
   },
   {
    "k": "news",
@@ -1229,7 +1299,7 @@
    "av": "",
    "followers": 0,
    "cap": "5 Shio yang Diprediksi Paling Beruntung pada 2027, Ada Kuda dan Kelinci",
-   "snip": "5 Shio yang Diprediksi Paling Beruntung pada 2027, Ada Kuda dan Kelinci Kompas.com Tahun Kambing Api, Waspada 4 Shio Ini Berpotensi Kena Ciong CNN Indonesia 6 Shio Paling Beruntung di Tahun 2027, Siap Panen Rezeki! Popbela.com Tahun Kambing",
+   "snip": "5 Shio yang Diprediksi Paling Beruntung pada 2027, Ada Kuda dan Kelinci Kompas.com Tahun Kambing Api, Waspada 4 Shio Ini Berpotensi Kena Ciong CNN Indonesia Shio 2027 Apa? Kenali Shio Kambing Api, Makna dan Karakteristiknya detikcom Setelah",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1356,28 +1426,6 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Aktor Korea Park Byung-eun Akan Menikah Maret 2027",
-   "snip": "Aktor Korea Selatan Park Byung-eun dikonfirmasi akan menikah dengan seorang perempuan yang bukan berasal dari kalangan selebritas pada Maret 2027.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/30/park-byung-eun-1798613541476_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261230135228-234-1444441/aktor-korea-park-byung-eun-akan-menikah-maret-2027",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-30T07:01:28Z"
-  },
-  {
-   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -1422,50 +1470,6 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "IShowSpeed Bingung Warga Malaysia Ngaku Tak Bisa Bahasa Melayu",
-   "snip": "Live streamer IShowSpeed sempat dibuat kebingungan saat berbincang dengan seorang warga Malaysia.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/30/ishowspeed-1798609355871_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261230123621-234-1444386/ishowspeed-bingung-warga-malaysia-ngaku-tak-bisa-bahasa-melayu",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-30T06:00:13Z"
-  },
-  {
-   "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
-   "av": "",
-   "followers": 0,
-   "cap": "6 Lagu Indonesia Paling Viral di Medsos Sepanjang 2026: Dari Galau, Koplo, hingga Centil",
-   "snip": "Tahun 2026 menjadi tahun yang dipenuhi dengan lagu-lagu bagus Tanah Air. Simak 6 lagu Indonesia paling viral di medsos sepanjang 2026 versi Liputan6.com.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/oRcUsOfGIH7TrgM8vEhbQudkGGk=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9428271/original/005040000_1798523320-Screenshot_2026-12-29_122707.jpg",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8361575/6-lagu-indonesia-paling-viral-di-medsos-sepanjang-2026-dari-galau-koplo-hingga-centil",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Liputan6 Showbiz"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-30T06:00:00Z"
-  },
-  {
-   "k": "news",
    "u": "Kompas.com",
    "name": "Kompas.com",
    "av": "",
@@ -1493,7 +1497,7 @@
    "av": "",
    "followers": 0,
    "cap": "7 Film Bioskop yang Sedang Tayang untuk Isi Libur Akhir Tahun",
-   "snip": "7 Film Bioskop yang Sedang Tayang untuk Isi Libur Akhir Tahun Inipasti",
+   "snip": "7 Film Bioskop yang Sedang Tayang untuk Isi Libur Akhir Tahun Inipasti Tutup Tahun dengan Nonton Film, Jadwal Bioskop Surabaya Hari Ini detikcom Jadwal Bioskop Purwokerto 29 Desember 2026, Film Aksi Mancanegara Hiasi Akhir Tahun - Suara Mer",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -1507,6 +1511,50 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-12-29T07:29:51Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Sinopsis Bad Guys 2 Episode 4, Jaka Harus Bekerja Sama dengan Sosok Tak Terduga",
+   "snip": "Sinopsis Bad Guys 2 episode 4, Tim Bad Guys menemukan sosok Baron, penguasa Medan. Jaka membentuk aliansi demi menyelamatkan para korban.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/OcELFcGspALzeXK1B-Ucs5qcnTQ=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9428368/original/013521200_1798528080-ep-4-mengejar-orang-mati-82754f.webp",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8361639/sinopsis-bad-guys-2-episode-4-jaka-harus-bekerja-sama-dengan-sosok-tak-terduga",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6 Showbiz"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-29T07:10:49Z"
+  },
+  {
+   "k": "news",
+   "u": "IDN Times",
+   "name": "IDN Times",
+   "av": "",
+   "followers": 0,
+   "cap": "5 Alasan Anak Rantau Ingin Tinggal di Kampung Durian Runtuh",
+   "snip": "5 Alasan Anak Rantau Ingin Tinggal di Kampung Durian Runtuh IDN Times",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb01KaGhBa0tvMWRKLURuSHEtbXYyUm9rcUhQcWcxXzdKWHZzcEZ1dThjeFN0UldTTmJmUE9hS0lHa2pLSWp2d0ZtVlZzQUhpUTBDZnVfb1F5V2Y0TlVRQ2taaG12Q3pLVXdJZmlYaEFfa2R4N1V4UlA0ZFFwTFF4dG90VVgtblRkcWhOb1RkYVJYQUNhUzU2OWRtU0VNeDVzYnF0eWZMT1RtMGlYUkdKNmRiWEZiV3JpZ3JzMmVXNNIBxAFBVV95cUxPNUVoU0pKcW1LcEJ4NjVybno0VkRfT3ExZFY0OHU0SlJlam5OSTJmaEx4YlV1RWxTYXNqQXZSUEo3N1hacnJFMGVwQnBiNV9IM2I2enJIMERhdzJiRkM3OXFvcE44bDZ1V2xXQjZsRjQ2ZmxYMmhyM1Fyd0NSLTREUEUzckdwSHlKa0JMRXV3MlFhMVRyalJiLTBjUWVEOWE0UXJkLWZWYm5ONkNQRm4xeGFXUUxfZHpEclVqZDhScVdvQzlM?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "IDN Times"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-29T04:39:00Z"
   },
   {
    "k": "news",
@@ -1536,30 +1584,8 @@
    "name": "Beautynesia",
    "av": "",
    "followers": 0,
-   "cap": "5 Drakor Komedi Romantis Terbaik 2026 yang Mencuri Hati Penonton",
-   "snip": "5 Drakor Komedi Romantis Terbaik 2026 yang Mencuri Hati Penonton Beautynesia 5 Rekomendasi Drama Korea Terpopuler Desember 2026 CNN Indonesia Bikin Susah Move On, Ini 5 Drakor Romantis Terbaik Sepanjang 2026 Medcom.id 8 Drakor JTBC Tayang p",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObVZLMmNEMXNRTk93aXdWX1dBQXZXYUlxZU9HR3ZzcUJ4cUQ0VVlfWDRxZGhrQWpiYkVKdDNQZldfLXhuM25OQUNFSzBzdFZWQXJqenNTZVRVQlNaUTY5dm91cnI3TlV5OE14c19Vb3JONGZKdUh1cS12MkpxQ1M1elBmaFNQcS1MX2MxaXkxRzFjeEJ2S015Q2VQbmg1SU1xMHMzWlFxOUPSAa4BQVVfeXFMTXFpVUhzT0huUlFIM3FuUWlfcU9BODNKSmJaU1Byd293b1piOHJhT3NpSllJWEpzZ3BSeHJ2RnpyeEE0YnM0anNQcVdhUGZBQ2dEejR3cS1LSmJ2eHR1OFJZQ3NqdGlzMllrMEY3MnNXOFFUYlUzc1luU3JibGoxZEtJdTZJdUE4WkNOUG1QdGpOUHpQMGpDOE5TMFE4OFF5eHVzTVh0cC1KX0Y5aHVB?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Beautynesia"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-28T09:00:00Z"
-  },
-  {
-   "k": "news",
-   "u": "Beautynesia",
-   "name": "Beautynesia",
-   "av": "",
-   "followers": 0,
    "cap": "4 Zodiak yang Diprediksi Kurang Beruntung Sepanjang Tahun 2027",
-   "snip": "4 Zodiak yang Diprediksi Kurang Beruntung Sepanjang Tahun 2027 Beautynesia Awal 2027 Membawa Keberuntungan, 3 Zodiak Ini Diprediksi Makin Cuan Kompas.com TOP 3: Ciri Orang yang Selalu Transfer Uang ke Orang Tua hingga Zodiak Paling Beruntun",
+   "snip": "4 Zodiak yang Diprediksi Kurang Beruntung Sepanjang Tahun 2027 Beautynesia 3 Zodiak yang Diprediksi Beruntung secara Finansial pada Awal 2027 Kompas.com Tahun Baru 2027, Ini Ramalan Zodiak Jumat 1 Januari detikcom 5 Zodiak Diprediksi Bakal ",
    "img": "",
    "vid": false,
    "vt": "NEWS",
