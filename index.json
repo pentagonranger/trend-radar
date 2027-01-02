@@ -1,8 +1,8 @@
 {
  "topics": [
   {
-   "t": "Chelsea Vs Newcastle",
-   "q": "chelsea vs newcastle",
+   "t": "Klasemen Bournemouth Vs Aston Villa",
+   "q": "klasemen bournemouth vs aston villa",
    "cat": "Film & Series",
    "reg": "ID",
    "ch": [
@@ -11,15 +11,68 @@
    ],
    "src": [
     "Google Trends",
-    "Vidio",
-    "Liputan6.com",
-    "IDN Times"
+    "Goal.com",
+    "Radar Jogja",
+    "BeritaJejaring.co.id"
    ],
-   "d": "2027-01-02",
-   "url": "https://www.vidio.com/blog/chelsea-vs-newcastle-premier-league-2026-27/",
-   "n": "Tempat Nonton Chelsea vs Newcastle - Premier League 2026/27",
+   "d": "2027-01-03",
+   "url": "https://www.goal.com/id/berita/saksikan-afc-bournemouth-vs-aston-villa-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-melalui-streaming-langsung/blt2a15d3b45de3bbdb",
+   "n": "Saksikan AFC Bournemouth vs Aston Villa hari ini: Siapa yang menyiarkan laga ini di TV dan melalui streaming langsung?",
+   "vol": 2000,
+   "vu": "pencarian"
+  },
+  {
+   "t": "Toulouse Vs Angers",
+   "q": "toulouse vs angers",
+   "cat": "Film & Series",
+   "reg": "ID",
+   "ch": [
+    "Google Trends",
+    "Portal Berita"
+   ],
+   "src": [
+    "Google Trends",
+    "LesViolets.Com",
+    "Steady",
+    "ici.fr"
+   ],
+   "d": "2027-01-03",
+   "url": "https://www.lesviolets.com/actu/il-est-temps-de-taper-du-poing-sur-la-table-cristian-casseres-attend-un-declic-au-tfc,85853.html",
+   "n": "« Il est temps de taper du poing sur la table » : Cristian Casseres attend un déclic au TFC",
    "vol": 100,
    "vu": "pencarian"
+  },
+  {
+   "t": "Irish Bella Ingin Makan Sushi Setelah Melahirkan, Haldy Sabri Sampai Pesankan Sebelum Persalinan",
+   "q": "Irish Bella Ingin Makan Sushi Setelah Melahirkan, Haldy Sabri Sampai Pesankan Se",
+   "cat": "Selebriti",
+   "reg": "ID",
+   "ch": [
+    "Portal Berita"
+   ],
+   "src": [
+    "Liputan6 Showbiz",
+    "Kompas.com"
+   ],
+   "d": "2027-01-02",
+   "url": "https://www.liputan6.com/showbiz/read/8363552/irish-bella-ingin-makan-sushi-setelah-melahirkan-haldy-sabri-sampai-pesankan-sebelum-persalinan",
+   "n": ""
+  },
+  {
+   "t": "Daftar dan Sinopsis 10 Drama China Tayang Sepanjang 2027",
+   "q": "Daftar dan Sinopsis 10 Drama China Tayang Sepanjang 2027",
+   "cat": "Film & Series",
+   "reg": "ID",
+   "ch": [
+    "Portal Berita"
+   ],
+   "src": [
+    "CNN Indonesia",
+    "Kompasiana.com"
+   ],
+   "d": "2027-01-02",
+   "url": "https://www.cnnindonesia.com/hiburan/20261212172932-220-1438118/10-rekomendasi-drama-china-baru-tayang-2027",
+   "n": ""
   },
   {
    "t": "Agensi Konfirmasi Hubungan Asmara Park Bo-young dan Gong Myung",
@@ -31,10 +84,27 @@
    ],
    "src": [
     "CNN Indonesia",
-    "Liputan6 Showbiz"
+    "Liputan6 Showbiz",
+    "SINDOnews Lifestyle"
    ],
    "d": "2027-01-02",
    "url": "https://www.cnnindonesia.com/hiburan/20270102152436-234-1445476/agensi-konfirmasi-hubungan-asmara-park-bo-young-dan-gong-myung",
+   "n": ""
+  },
+  {
+   "t": "Bukan Jakarta, Ini Kota dengan Penonton Konser BTS Terbanyak di 2026",
+   "q": "Bukan Jakarta, Ini Kota dengan Penonton Konser BTS Terbanyak di 2026",
+   "cat": "Musik",
+   "reg": "ID",
+   "ch": [
+    "Portal Berita"
+   ],
+   "src": [
+    "detikcom",
+    "CNN Indonesia"
+   ],
+   "d": "2027-01-02",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYlpzejNQSE5VeHBsOVRnQ3BhX3JwM0c1YTFlOFpyTkNtUlRNZUJaMjhmd2VfdDd2T1lWQ3A2TVJNZ1pIWHFjM3NMUWI3NVpHWGNBRTVSMDRnY2NQWjNtMFNaLUZ4OHRudExKV19QRDhvS2hCSEhDR281RkNVVGhHYkhyZTdHTGx5NnVIMmhmOVhoaFlxME9ILWFjeW9DM2d0UDU1VUk0X3IwVWNLTTVNVXJKMXMtd9IBuwFBVV95cUxPTWZxMGlWcXg4SVBPQnZsR3lLYTBmdmdxOFJsVnduR3NYclhZV0dwWkpNVjFaVjlGb2I1VUdZUm9FZVlVLV9LeU1ndnE2cFg1U1FLa0pCa0d6d2ZTckhpcmhuTUZYQUppb3phZVVkVlBwUUJCODNOOXVqdVdOdnVORC02dWIxeloyUXZ6T3BDOXBqSDFMaVhVVHR2MUREZWQ0OUdha1dCRjlPbDFhU3kzMk42bHU5LXhjTlNV?oc=5",
    "n": ""
   },
   {
@@ -69,14 +139,105 @@
    "url": "https://www.cnnindonesia.com/hiburan/20270102152436-234-1445476/agensi-konfirmasi-hubungan-asmara-park-bo-young-dan-gong-myung",
    "likes": null,
    "com": 0,
+   "m": 3,
+   "src": [
+    "CNN Indonesia",
+    "Liputan6 Showbiz",
+    "SINDOnews Lifestyle"
+   ],
+   "hot": [],
+   "sc": 76,
+   "ts": "2027-01-02T09:55:46Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Irish Bella Ingin Makan Sushi Setelah Melahirkan, Haldy Sabri Sampai Pesankan Sebelum Persalinan",
+   "snip": "Haldy Sabri mengaku langsung memenuhi permintaan Irish Bella tersebut. Selengkapnya di sini.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/QTMzooWYFxblWC5hBCF4Opusslg=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9430790/original/091073100_1798897895-L6970806855_1137532602653276_6050668209416570225_n.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8363552/irish-bella-ingin-makan-sushi-setelah-melahirkan-haldy-sabri-sampai-pesankan-sebelum-persalinan",
+   "likes": null,
+   "com": 0,
+   "m": 2,
+   "src": [
+    "Liputan6 Showbiz",
+    "Kompas.com"
+   ],
+   "hot": [],
+   "sc": 58,
+   "ts": "2027-01-02T13:51:35Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Daftar dan Sinopsis 10 Drama China Tayang Sepanjang 2027",
+   "snip": "Merangkum jadwal rilis serta bocoran sinopsis dari berbagai platform, berikut 10 rekomendasi drama China yang dijadwalkan tayang 2027.",
+   "img": "https://akcdn.detik.net.id/visual/2026/11/26/drama-china-the-palace-stewardess-2027-1795674977245_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261212172932-220-1438118/10-rekomendasi-drama-china-baru-tayang-2027",
+   "likes": null,
+   "com": 0,
    "m": 2,
    "src": [
     "CNN Indonesia",
-    "Liputan6 Showbiz"
+    "Kompasiana.com"
    ],
    "hot": [],
-   "sc": 68,
-   "ts": "2027-01-02T09:55:46Z"
+   "sc": 58,
+   "ts": "2027-01-02T10:10:14Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Agensi Rain Buka Suara Usai Konser Tahun Baru di Myanmar Tuai Kecaman",
+   "snip": "Rain Company tanggapi kecaman atas penampilan Rain di Myanmar. Agensi jelaskan acara tersebut sebagai perayaan budaya, bukan konser solo.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/30/rain-1798622176421_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20270102192231-227-1445523/agensi-rain-buka-suara-usai-konser-tahun-baru-di-myanmar-tuai-kecaman",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2027-01-02T17:30:34Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6",
+   "name": "Liputan6",
+   "av": "",
+   "followers": 0,
+   "cap": "8 Tersangka Penipuan Tiket Konser BTS Ditahan",
+   "snip": "Penyidik masih mengembangkan penanganan kasus dugaan penipuan penjualan dan jasa titip tiket konser BTS.",
+   "img": "https://cdn0-production-images-kly.akamaized.net/R-HGXu8EAzTbHZX2A8pSCpNWUkA=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9427990/original/013513000_1798456000-ced34a82-8a4b-4c4f-9d8e-141d7897ab46.jpeg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/news/read/8363586/8-tersangka-penipuan-tiket-konser-bts-ditahan",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Liputan6"
+   ],
+   "hot": [],
+   "sc": 50,
+   "ts": "2027-01-02T16:00:37Z"
   },
   {
    "k": "news",
@@ -97,30 +258,30 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2027-01-02T14:25:13Z"
   },
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
+   "u": "Wolipop",
+   "name": "Wolipop",
    "av": "",
    "followers": 0,
-   "cap": "Irish Bella Ingin Makan Sushi Setelah Melahirkan, Haldy Sabri Sampai Pesankan Sebelum Persalinan",
-   "snip": "Haldy Sabri mengaku langsung memenuhi permintaan Irish Bella tersebut. Selengkapnya di sini.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/QTMzooWYFxblWC5hBCF4Opusslg=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9430790/original/091073100_1798897895-L6970806855_1137532602653276_6050668209416570225_n.jpg",
+   "cap": "Putra Aaron Carter Baru 5 Tahun, Tuntut Rp 370 M atas Kematian Ayahnya",
+   "snip": "Putra Aaron Carter Baru 5 Tahun, Tuntut Rp 370 M atas Kematian Ayahnya Wolipop",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8363552/irish-bella-ingin-makan-sushi-setelah-melahirkan-haldy-sabri-sampai-pesankan-sebelum-persalinan",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEtuYkRyVVJwVFppcW5VbUtSS094TlNJTGRvOTVYT0t2cXlzUFk3SkxsSWRNckZJdDF2WUVNY2VrNHNOQi0xMHFEZU8zX3VhSUtxT2cxd2x5TmhxSWZFZWZZNHhmNF9LamdHblFRWmdpalRCUFRTXzlvbmlHUnJ2Wk1WM2lXRW9FUDhEY2FPVll2NEROVHFsWWZxQmJsMk9XMVM3b1hOR2N0UzZZYkxPbjU3T19fNnRFRC1XX3BodlkxZ9IBxwFBVV95cUxOWnd5S1NvWFUzN3Vyb0hHc0RJelROZXp3V0V1VmdvN253YkdCRkxNYlkwd19BY0tmbFNQdzV4Y0YzU1ptNTJCU3dlS05PZXV3R21GeTQ5bFdLRFFLUjZoMzZ4aXc2cnNra2JYVGM1TGN1a3ItNEExV2RmTUxVMnFURG9OSTU0Y3dNY1ZFUVNpSTRIY0wtR1p2SVVLeGh4QkwxM3BBMl9FRE15bDhWSmhVTlZNSXk4YjdJSjlVczdlMXZoU0VsVnRB?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "Liputan6 Showbiz"
+    "Wolipop"
    ],
    "hot": [],
-   "sc": 50,
-   "ts": "2027-01-02T13:51:35Z"
+   "sc": 40,
+   "ts": "2027-01-02T14:00:17Z"
   },
   {
    "k": "news",
@@ -141,7 +302,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2027-01-02T13:05:18Z"
   },
   {
@@ -163,8 +324,30 @@
     "detikInet"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2027-01-02T13:05:08Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Potret Jerry Yan Ultah Ke-50, Awet Muda Disebut Vampir di Dunia Nyata",
+   "snip": "Potret Jerry Yan Ultah Ke-50, Awet Muda Disebut Vampir di Dunia Nyata Wolipop Lihat judul & perspektif lainnya di Google Berita",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmxXaE40OFIxQjRjeDlUODd4dG5UZ1MzdjZMc1FPcFBvZ1Bxb1FHdjVlZHNmVnBGWm1pR2pIeVhnX2tESjR1VXF2dzBYdmpzVTctZVBETnhGWm0xcEswVTg4aTk2Nlp1MzNDdHlzejNGNjJNSFJNRHdldnFQWjlCSWYzaFNDcTUxUnowai1OTVktLUtJRDh6STVMdXAzc0x0RkE0SHh5b25Xa3pqYXhObzBOU0o2VWNINUh6YkVyZjjSAcYBQVVfeXFMTlVBUzlncHRUMEd0MXdsVV9ZYUtlNm1kM0l6MHYwOXFzVmNOMHhMVXJ1LW9uZThTSmFLQ2lNTTItZ1NvX3c2Q1pkeWhrNy04S3ZIeFRIYjhYN0w4VlItUU81dFkzM1huMjJORkRrdEVGanpPUTM4WkFBOFFMRVNzdTkwdFU1VkhsSWU4NU4yWHU3NmQ4TXpxWldJTmIxYVlpRGd4SlFzR0JhS3lVVFZmRHFMU051MmhDU0U2U2laejVBeUJNa2tR?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-02T13:00:20Z"
   },
   {
    "k": "news",
@@ -185,8 +368,30 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2027-01-02T12:23:36Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Kisah Kelam Mantan Artis Cilik yang Berhenti Akting Demi Bebas Pakai Narkoba",
+   "snip": "Kisah Kelam Mantan Artis Cilik yang Berhenti Akting Demi Bebas Pakai Narkoba Wolipop",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObnhwam9wdDVxdEJ6MVdjMUZXaHNYakg3SEx4TmhSRmFYSFExQlUwZDRKODlvNDdGX3NKa3Bwb00wSW12OTlkNlRuUThFRDhaTnFxNjJsTms0NTJ5dHdFQ1FDOG8zVHIzZVc2bm5QUDUwdlJRVmNWYTN0SU9DcGdzandQdHM4UHdxX2llUDZJbWZrNmltaUk5OVF6VklFWnZiZzY4VHFKdF84bnFmUDRtenFPYmF2Si1pZ0J2cDA5V2Y0aG1iXzVpTThOVdIB0AFBVV95cUxQZzNCRHFkLTdFWFVUVkVMSFRPZlJVVVltZDlLdFEycUthRWd4NU45WjZXZFo0SGtZQ19FdXV5d08zT1NGTG9iSk42aFVHOXhZbDh6TlpCT29yM1l4Z2FGOFNZU1V6dllMWk1VSTlQbEd5ck41UXVPV1FOOFphdVMxRzN2ZC1JTnE0ZkpUZVhraXJFanYyeWRPcFBoNVc3aG9oR1c1WmIwbU1CLVA1bXdzWVQ2dnVBY3p1VzNsQ29na0N1THJ5MkJMRmZ3LUdrNWVi?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-02T12:00:26Z"
   },
   {
    "k": "news",
@@ -207,7 +412,7 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2027-01-02T11:34:04Z"
   },
   {
@@ -229,7 +434,7 @@
     "Tempo"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2027-01-02T11:13:00Z"
   },
   {
@@ -251,7 +456,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2027-01-02T11:10:37Z"
   },
   {
@@ -273,30 +478,30 @@
     "Liputan6 Showbiz"
    ],
    "hot": [],
-   "sc": 50,
+   "sc": 40,
    "ts": "2027-01-02T10:33:32Z"
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
+   "u": "detikHOT",
+   "name": "detikHOT",
    "av": "",
    "followers": 0,
-   "cap": "Daftar dan Sinopsis 10 Drama China Tayang Sepanjang 2027",
-   "snip": "Merangkum jadwal rilis serta bocoran sinopsis dari berbagai platform, berikut 10 rekomendasi drama China yang dijadwalkan tayang 2027.",
-   "img": "https://akcdn.detik.net.id/visual/2026/11/26/drama-china-the-palace-stewardess-2027-1795674977245_169.png?w=360&q=90",
+   "cap": "Denny Sumargo Buktikan Turunkan BB Pakai Komitmen Olahraga 4 Jam Sehari",
+   "snip": "Denny Sumargo Buktikan Turunkan BB Pakai Komitmen Olahraga 4 Jam Sehari detikHOT",
+   "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261212172932-220-1438118/10-rekomendasi-drama-china-baru-tayang-2027",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYXh5UFVUTFdoa193WWpHcFZBSzdoZ20yM01JZEdYZ253YlV3Zks0M3M3dmpnN2I4N25zT2M2RXhWX09QX2ZRNERsNUhRbzVmdHFwY3RlUEFteS1jN0VXaVpfMzZKd1dJTkYtZkw3MjNwS1Vqdk1FQnJ5Q25pNXY0MWtyOGlUZFFpZUxrWkZpQ3JrWkxEZGF0Sy0zSXJzT05TcWJkREM5eFpMMFc0dGfSAbMBQVVfeXFMUFdnVzlneWpzdmp1YjFkbk1tUkdHd0pNemRLaGpEZmRxcE1GdGMtRndvVG5SQWpNbnU1cXlDNXlyOWxHYVFEYndWek1mOEtLQjVrUDdzN2YyZ2hzMlQwZktBVE1JRVNkRkR0Q3RXdjMtWTliVVp0Zjdsc25pQUxWbG5mdFdWdDUzaFNudzRQMWhIZW9fanlRRFZjZEkxQU1FdnZ5aVZIaDB4dXUxdUNaZTJPVTg?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "CNN Indonesia"
+    "detikHOT"
    ],
    "hot": [],
-   "sc": 50,
-   "ts": "2027-01-02T10:10:14Z"
+   "sc": 40,
+   "ts": "2027-01-02T10:10:30Z"
   },
   {
    "k": "news",
@@ -388,6 +593,50 @@
   },
   {
    "k": "news",
+   "u": "CNBC Indonesia",
+   "name": "CNBC Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "LK21 & IndoXXI Berisiko Tinggi, Ini 20 Link Nonton Film Gratis & Aman",
+   "snip": "LK21 & IndoXXI Berisiko Tinggi, Ini 20 Link Nonton Film Gratis & Aman CNBC Indonesia Nonton Film Gratis Tak Harus di LK21, Ini 20 Aplikasi Legal CNBC Indonesia Telanjur Buka LK21 dan IndoXXI? Ini Cara Amankan Data Pribadi agar Tak Dicuri Ka",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWRSb3JvQkhLQXkyOG5NamNRZHpWQzQwaTJOcjlGOWthcEh6Y181WGJIMU1pTU05dlJPNFRWQ0RQejZaaG04c0owQnpYazVxVzBMY1RfYmpNYlgySWx0S0lLY2RpWm5WYXN5LWNfSFFneWZjdlB0QngzWng4RFhOcTNzalE5QVoyZWI3R1pScWJXWU41RnF5bkYzSU52akZlMXM1b3o4MW5rSnVISFRRcWFpdWxpQWVqNkdFRTd4WC1XUQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNBC Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-02T06:11:19Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "11 Tahun Menjanda, Rieke Diah Pitaloka Harapkan Jodoh Seiman dan Hafal Pancasila",
+   "snip": "11 Tahun Menjanda, Rieke Diah Pitaloka Harapkan Jodoh Seiman dan Hafal Pancasila detikHOT Awal Mula Rieke Diah Pitaloka Sebut Dirinya Janda Kronis, Celetukannya Bikin Ngakak VIVA.co.id Sebut Dirinya Janda Kronis, Rieke Diah Pitaloka Ungkap ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZF9Rbk1BZXh6enJmZjJFRG5hQmdBTFN0a3dEdF9uZnhUMllwak5sSzM4ZGdCM1RfajEweUhtaHAyekRFRXduLXg3R0ZqeDkxdjZ6SG1uUjlVTWJCSXVVZ2FEVDMtaXE1NDlLZ0QwRXhoOGoycXVWZmRhUWJNdmVFb3l2bUtBM1dOQ0F0dnVWOWdLRWhTQVZWd0FDN2dfUU1JOENiSlpGLUhhYnNhdVJpTFdocV9pRFdx0gG-AUFVX3lxTE90b0ZvR1Q2RjB0bWlnSDVXbFhPTHpXX3VUQzlBUVlZNjJ4NmhZUjdpZjAtV3VkVllQOFRHckdKZF9JbW4tU3g2WEZmdU94ZXdkRmtBa2NQTzNGRkNoZ1I1TmExZXE2Rlc5QW9SMTVFV0swWkYtQlZsUkR1NnRCcU52RzkwSy02djZCV09QTHNhUnFseWpoNVc1alU0UjRMdW5hLTQ1VVEtYmVRTzNFdW1kaFQ1NS04amo0Z2hvc0E?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-02T05:06:00Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -432,6 +681,50 @@
   },
   {
    "k": "news",
+   "u": "detikInet",
+   "name": "detikInet",
+   "av": "",
+   "followers": 0,
+   "cap": "Marvel Kembangkan Teknologi 'Canon Map', Bantu Cerita Ruwet Tetap Nyambung",
+   "snip": "Marvel Kembangkan Teknologi 'Canon Map', Bantu Cerita Ruwet Tetap Nyambung detikInet Lihat judul & perspektif lainnya di Google Berita",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOblMwaVI2aVZCUWRFNWt5WHhDWXBRaE1hbmhnM1FySmJzMHlVOEFJZ1QzdUM2dHlrRjRuMHllYTRtTlQ1bzZrdHBPX21wNzE5SVVIMXg5RDVCV0t2Nm01dGY0ZkZGT1JDdHVQeEU5U0lWc2ZyaHdvWE41NF9UOV9Udk1uNlI0NTV3cDh6X1ZqUjJsdEpVUDhJaHA5NjVVeHlrbzVpbUgxbnQ4TWVONUpTanJxb07SAboBQVVfeXFMTUhOb0hoRzRHMFo3ZFdBQ1pQbFE0aEVVMk02c0VQZjBPZlpySnFqNWVFQTJ2WEZSNHUzNUNQNVl2azJKbEVXVV8xZXpyOTB6WU02SjZSRG1TYWhSQ3VYMERtaDNPV1h1dDhSRU45V2NZLTFvcVYxaE9EaUVWbkU4MUdyZnBFUThVd3otY09yZnlQcXItQ3RtT3RYMG1HeXRIV3NlYjc4WmRiYkVyRlZ3TktTSWdzb2s2Rkt3?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikInet"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-02T03:15:24Z"
+  },
+  {
+   "k": "news",
+   "u": "detikOto",
+   "name": "detikOto",
+   "av": "",
+   "followers": 0,
+   "cap": "Alasan Robert Downey Bilang Mobil Toyota Lebih Bagus dari Bugatti Rp 55 M",
+   "snip": "Alasan Robert Downey Bilang Mobil Toyota Lebih Bagus dari Bugatti Rp 55 M detikOto Pernah Jadi Kolektor, Robert Downey Jr. Kini Sebut Toyota Murah Lebih Baik dari Bugatti Rp 55 M! MataMata.com Robert Downey Jr. Sebut Toyota Lebih Andal dari",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDJHVDVrYkI3YzQ0TDAzeV9XQUhaZ0tYYnltMXhOUWRrWDFFRXlEMjc5SjZBSWdDdFBpaXZZLUNiQWtEbHVUN1dBdUNZWEM1UTdKSVVYdmtDX0JmY09JbnpkNDhsTlFQZzY0OXhtWFRGOXkxN3gySHRCRk5HUTNiNXJvS3FwVmZUSU05WXM0bmJycjFhNE1IZ0tUVXowb2p4eTM4cmxGM0dmOWtKN1YwN9IBtgFBVV95cUxQOU9GemplWEVqUGNIZkJmSExBa1dRMklTb2NmWVdOT1ZXV3hjU3VFd1pCLWlBVWtOcDV5ck1ObjBTR3J0ZWJ1MzhTV0Q5TEVVR01tdktUYm9JVTdNWGtDeEdBYVNxTGJhU1dsaVlJc2NUblctdVhyTjIyMlRtTlFpMm5vTTl4azFDQWpNbWRKX0tuaUp1YzM3TGJINmlzQ05vbHdibXJCd05PMUJCN2lWQVdpTTZrdw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikOto"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-02T01:52:34Z"
+  },
+  {
+   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -454,25 +747,69 @@
   },
   {
    "k": "news",
-   "u": "AFU.id",
-   "name": "AFU.id",
+   "u": "Wolipop",
+   "name": "Wolipop",
    "av": "",
    "followers": 0,
-   "cap": "Dari Pensiunan Jenderal Polisi hingga Artis: Deretan Tokoh Ternama di Lingkaran LDII, Ada yang Bertahan Aktif dan Ada yang Memilih Bertobat Cabut Baiat",
-   "snip": "Dari Pensiunan Jenderal Polisi hingga Artis: Deretan Tokoh Ternama di Lingkaran LDII, Ada yang Bertahan Aktif dan Ada yang Memilih Bertobat Cabut Baiat AFU.id Kawal Fatwa MUI soal LDII, Dewan Dakwah Islamiyah Desak Pemerintah Segera Terbitk",
+   "cap": "Pesona Istri Aaron Kwok dalam Pemotretan Terbaru, Disebut Bak Audrey Hepburn",
+   "snip": "Pesona Istri Aaron Kwok dalam Pemotretan Terbaru, Disebut Bak Audrey Hepburn Wolipop Lihat judul & perspektif lainnya di Google Berita",
    "img": "",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPcVBzTnF1azRDYWM0Zkh5QmRhUGp2eHczNGZyMFNwalNlYlFHR1NvR2lpX0x6VXlkaWJ2ME4zZzY3SHBkNjF2eWdsX3FybG5RS0xWN3VPMzdzeVdTenpwNFpEUHV4cF9vYVdfdGtsUWtfYUdHa25XTUx0MzdiSmhVU0VTUVc5N0dIbGhiWXlMMlR3MHhOeWZNdXpRdk5pQ0wwTTVPaUhYdVcwNjN5YXFTSnZfWENKRDE0NTNpUjZ5OFJsVWVvYmlKbHZBcF9XVHh5N19oVENMOGFKcmI4OE9XUC1zOHB1aHRyXzIyZ2k5TC11ZER5ZlZPbFJjYUw3T0x5dFZR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbU12MlI0NG8xOGRmaERxNTRDWF81Q1dxWU94NXVtVF8xM09mQmtWT3JZdmFFMV9tN3RXSnd6LXFiYkNvWHRveGhkZXRZV3dvd2RVRGt6dS1tM09fRkZ6OFBJRUh0S1pUSEFvejlkMGNDOFp1WVNFeEZNUFlDVG56UmMyaVBQcjFsQ2xFbVdFMHZIbkRMbmxuSDBKUWRBMF9zUVlfSnF1THN5SkdXbUNIZHUwOXFIMUQ3RXFvMC1SMWlFVVJjeHI5OWFR0gHPAUFVX3lxTE5xVjItZnVwRE53TGp3UWYyNmZRaUFGMkZ1b1VMT2FXOW1BX1NraWlhYjNMRkg0TkxIaVplWGdvcjRyeGNHZ3lUbEF3X0diREk1Z0U2X3dmcy1QbHF2LTdjeHdKUXdnT1A0ZWtPV0dKYzJGU0owb2VNSDdQUV9mMWtYRUVTQlRKdnUxd2ZVa29HQXpMQTF3TE91STd2R0xYcXRTbWZvQjVxZlc5bXpsQUEzb3pNdmk2YkRFRVFRRTNZcktlcGlBbHFiUHZ5blY2MA?oc=5",
    "likes": null,
    "com": 0,
    "m": 1,
    "src": [
-    "AFU.id"
+    "Wolipop"
    ],
    "hot": [],
    "sc": 40,
-   "ts": "2027-01-01T23:00:00Z"
+   "ts": "2027-01-02T01:00:00Z"
+  },
+  {
+   "k": "news",
+   "u": "VIVA.co.id",
+   "name": "VIVA.co.id",
+   "av": "",
+   "followers": 0,
+   "cap": "2027 Jadi Ladang Cuan! 6 Shio Ini Diprediksi Banjir Keberuntungan, Berpeluang Kaya hingga Karier Melejit",
+   "snip": "2027 Jadi Ladang Cuan! 6 Shio Ini Diprediksi Banjir Keberuntungan, Berpeluang Kaya hingga Karier Melejit VIVA.co.id 5 Shio Diprediksi Lebih Bahagia pada Januari 2027, Kamu Termasuk? Kompas.com Tahun Kambing Api Datang Setelah 60 Tahun! Kris",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS083YVpGQVAyQ2pyOGFNYXlyWjNMREg3R3d2VlVQY1RVVEtmREhSNmM0Q3Fjc09CaDQ4T0tqQlJITlZVZkJJbGc5LWo2SEdtakxfc2NIRVVxcXZzLUtmY2RtQXpIVDZhaWRTQ3hLVE5kMEVBcGZKZGVyOEN0ODhCajg0SGJqRkRpWXVzdFh0LWprMTNKazRVOWF0d3VzQ1F2Q1had1VWeDRxU0dzRFEyZEdzeEtUdVJTNmc5SHdIOXR5d0o4TTdMM0c3bzZmMWNQZEtOQ210VF81dDl40gHiAUFVX3lxTFBzX1EzWXJzVmtuZ0hXVlNBU3FXZEV3WU1USjllbDd0VUFvTUlzOWh3NDFrZ0RtM09yV1FrLTZrR0FteS05TkpxRzlKdk1ZVlRRbTdfMmhzcVRJU3VmaDJvVU9hWGxxY0ViNkdnLXBta0hObWFDVHpiQnQ4MGZ5M2ZwOGtaMnlBejJvUmp6Y2tSMWk4b2phOUZRZC1FcXl1b2lmNVlWX09yTUVVM0VlbFBleElGQWF4cWJiRDlGSVdaRkszWDlOTy1BRXJELTlIRWlsUm5sOGJ4SXB6RTBNRkFvZ2c?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "VIVA.co.id"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-02T00:30:00Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Konser Paling Ditunggu di 2027",
+   "snip": "Konser Paling Ditunggu di 2027 detikcom Deretan Konser Internasional 2027, Ada TOTO hingga Westlife Kompas.com Industri Konser Musik Indonesia, Bisnis Besar di Balik Gemerlap Panggung KONTAN Simak lagi informasi perihal liburan tahun baru, ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qQnFrdnh6QnlRc0F6U0VrcVZ4VVdEUDJJQkRkMDhPWEtibEpMYnJ4UF9ZNG9nMm1WbUVFSEFUQnUyU2xXamxLNTVoOVE0RUZDa0ZOTnVYRlhvclhtMUF5a25lck1XS0E3dlNhTE5CWEN5cDV3MnBDQmpyWlHSAYIBQVVfeXFMTVExZTdMQ1M0UGw0MlRYVEZyWWozQ2tRVXFRYmFnQ1RwRFFKc0RabmFWTVYwMnVhZHlqdzd1RjdwNjNHdy1FUVgySE1uV1JENDA3RG41cVAxZWVRTDQ5QkJGaEdueHhRS1ktaFY5YmNrYXlQN0ZyQnZPNWZXcER6NDhuQQ?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-01T23:09:02Z"
   },
   {
    "k": "news",
@@ -480,65 +817,22 @@
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Denis Villeneuve Akui Garap James Bond demi Kesenangan Pribadi",
-   "snip": "Sutradara Denis Villeneuve mengaku mengambil proyek James Bond demi kesenangan pribadi. Ia sangat menyukai karakter agen rahasia Inggris itu.",
-   "img": "https://akcdn.detik.net.id/visual/2026/11/18/denis-villeneuve-1794990715798_169.jpeg?w=360&q=90",
+   "cap": "77 Konser BTS di Dunia pada 2026 Didatangi 4,83 Juta Penonton",
+   "snip": "BTS berhasil menggaet hampir 5 juta penggemar dalam rangkaian tur dunia ARIRANG sepanjang 2026.",
+   "img": "https://akcdn.detik.net.id/visual/2026/03/25/bts-1774406640798_169.jpeg?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20270101153733-220-1445228/denis-villeneuve-akui-garap-james-bond-demi-kesenangan-pribadi",
+   "url": "https://www.cnnindonesia.com/hiburan/20261231192542-227-1445033/77-konser-bts-di-dunia-pada-2026-didatangi-483-juta-penonton",
    "likes": null,
    "com": 0,
-   "m": 1,
+   "m": 2,
    "src": [
+    "detikcom",
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
-   "ts": "2027-01-01T19:45:58Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Woody Allen Buka Suara soal Tuduhan Menikahi Anak Angkat Sendiri",
-   "snip": "Sutradara Woody Allen akhirnya buka suara soal tuduhan menikahi anak angkatnya sendiri, Soon-Yi Previn.",
-   "img": "https://akcdn.detik.net.id/visual/2026/02/06/woody-allen-dan-soon-yi-previn-1770354826337_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20270101144634-234-1445210/woody-allen-buka-suara-soal-tuduhan-menikahi-anak-angkat-sendiri",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2027-01-01T16:10:37Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Tzuyu Konfirmasi Keluar dari JYP, tapi Tetap Bersama TWICE",
-   "snip": "Tzuyu resmi meninggalkan JYP Entertainment namun tetap aktif sebagai anggota TWICE. Ia berencana mengeksplorasi proyek solo dan kolaborasi baru.",
-   "img": "https://akcdn.detik.net.id/visual/2026/09/29/tzuyu-twice-x-williams-f1-x-dan-da-dan-1790650445062_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20270101162716-227-1445244/tzuyu-konfirmasi-keluar-dari-jyp-tapi-tetap-bersama-twice",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2027-01-01T15:25:32Z"
+   "sc": 38,
+   "ts": "2026-12-31T13:00:20Z"
   },
   {
    "k": "news",
@@ -565,6 +859,160 @@
   },
   {
    "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Denis Villeneuve Akui Garap James Bond demi Kesenangan Pribadi",
+   "snip": "Sutradara Denis Villeneuve mengaku mengambil proyek James Bond demi kesenangan pribadi. Ia sangat menyukai karakter agen rahasia Inggris itu.",
+   "img": "https://akcdn.detik.net.id/visual/2026/11/18/denis-villeneuve-1794990715798_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20270101153733-220-1445228/denis-villeneuve-akui-garap-james-bond-demi-kesenangan-pribadi",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2027-01-01T19:45:58Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Woody Allen Buka Suara soal Tuduhan Menikahi Anak Angkat Sendiri",
+   "snip": "Sutradara Woody Allen akhirnya buka suara soal tuduhan menikahi anak angkatnya sendiri, Soon-Yi Previn.",
+   "img": "https://akcdn.detik.net.id/visual/2026/02/06/woody-allen-dan-soon-yi-previn-1770354826337_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20270101144634-234-1445210/woody-allen-buka-suara-soal-tuduhan-menikahi-anak-angkat-sendiri",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2027-01-01T16:10:37Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Tzuyu Konfirmasi Keluar dari JYP, tapi Tetap Bersama TWICE",
+   "snip": "Tzuyu resmi meninggalkan JYP Entertainment namun tetap aktif sebagai anggota TWICE. Ia berencana mengeksplorasi proyek solo dan kolaborasi baru.",
+   "img": "https://akcdn.detik.net.id/visual/2026/09/29/tzuyu-twice-x-williams-f1-x-dan-da-dan-1790650445062_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20270101162716-227-1445244/tzuyu-konfirmasi-keluar-dari-jyp-tapi-tetap-bersama-twice",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2027-01-01T15:25:32Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Perginya Model Koboi di Iklan Rokok Legendaris untuk Selamanya",
+   "snip": "Perginya Model Koboi di Iklan Rokok Legendaris untuk Selamanya detikcom Bintang Iklan 'Marlboro Man', Peter Walker Meninggal dalam Usia 99 CNN Indonesia Kabar Duka, Peter Walker Wajah Asli Marlboro Man Meninggal Dunia iNews.ID Peter Walker,",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ3ctdnBDelNaOTVxZV8tY1V3eUFCUE16SmllN0RGTXNXVVQ5ODNWQWEydjdVVklDV28tNG5od2FxSXp5Z3B3cWdzVlVIVlNxUVNkZkR3aVJ0NWRnb1FTUlVkWTUyaGszSjRydkdlYW02bGNmcEw2UldyLXdwVWt2dVI2ZW9IbEx5OHdNTWFUOWZlWGxCWG10UzhtRHlYYUtTR1FHdG52emZmeHfSAbABQVVfeXFMTzFFdi1zamlrQWx6ZjczNGxjbW5oMmJ2T3BUMURZU0E0bUFkZFp0TzJ0T2pKc1NjaEZ5Ri0ySnR2TThJRmoyNU9QNTEwS0Zrc3E0Y3dYUncyS0FpVF9BSF9USjczMEM1T0lPRzR0M3FQX0VrRG1CTjZXWjFLSGFMYVBINTB3OVBXckp4VHRpeUw0UmFjOXdUV2JEeXUteUtiT3Voc2tRVWVwSmRZTG1DSWI?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2027-01-01T15:01:59Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Kim Ji Won Pakai Gaun Off-shoulder di SBS Drama Awards, Bahunya Jadi Sorotan",
+   "snip": "Kim Ji Won Pakai Gaun Off-shoulder di SBS Drama Awards, Bahunya Jadi Sorotan Wolipop Potret Aktor dan Aktris Korea di Red Carpet SBS Drama Awards 2026, Kim Ji Won Anggun Bergaun Putih KapanLagi.com Daftar Pemenang SBS Drama Awards 2026, So ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTDk3ZUxPd2d1UTFBZFNQUFY0eVM0dWxBVnljVlhNc01KTXVoMXp4T2M3V3V3aUxFS05PYXF3UDRpY0NPeFRZYWlZRDIyeWtDUGFxZVUyTkVId0VielAtNGt0SkRMVFN5TmozOC03TTFMTzFyZzBZaEp4dFhPZF9FN2UySzVYZzZpcXRDTlBPamQ5VTFkM0p6R0MzTFpUNXpSaWhqOG0wZXB2YmUweDJXS3p1N2pJakVvVm41UDVMVXHSAcYBQVVfeXFMTXkwTEkwS3BkcXA3UW1JVzA2RnVUODBhUUJ4b0ZWbkVObzZKOFJJY09XeXpldjRMVDhWY0Y0Q250Z3E2RV8tN2xvTU95VmZFUlpvZ1ZSWHlRWXZqb2Vpb2hDLXF0Y1ZIWloyNzZNRy1QWGJqNUM1UTJTUWNmZHkxRHZsRjNJZzlyVThQZlk0SzV6SU5hTmJXOHZucXBXSUtZakZYRmhLamZ5akd2b2hRN2Y2T1poUW1OaEk4blFLQ25WYmxDWnF3?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2027-01-01T15:00:50Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Penghargaan Pertama Baim Wong Sebagai Sutradara",
+   "snip": "Penghargaan Pertama Baim Wong Sebagai Sutradara detikHOT Baim Wong Raih Penghargaan Pertama sebagai Sutradara Kompas.com Momen Kuliner Sutradara Baim Wong dengan Iko Uwais hingga Happy Salma detikFood Baim Wong Borong 2 Piala Lewat Film Ket",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUwxVzJ4SmlnUU9ZdU05dmdtT3lYVHJsTDY3LVNULWdoczlwRnVQMW9HVFNYQmZwVzlBTi1BaUdHc1V6aFEwa3BJZm4yRDZRVHVxQ0dxQmY0UG9XOV90SDFJVjhQelpublNPdzRfRlhRZ1RRV05NTjMzblRVYXlaOXBScHFXQjJ4QnY1U2RR0gGTAUFVX3lxTFA2bjFqdDFQUWpYU28yTmpvaVR4M2dGODYxTkE4UUFfdm1SeEZPdnlGMXZybkdvMUtqMmxuNzcxZ1VoZTkzNkQ4N1ZfYnhIa0I3OUg1U2ljUlBIRjV4SHNSSmNkbEwwbnRFMy1WeW1idnlKcjVqeFBrR0x1dlNsX1AtZ0pOLW9WTmtad0FNalRHRzN6NA?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2027-01-01T14:16:36Z"
+  },
+  {
+   "k": "news",
+   "u": "CNBC Indonesia",
+   "name": "CNBC Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Reza Arap Jadi Streamer Nomor 2 Dunia, IShowSpeed dan MrBeast Lewat",
+   "snip": "Reza Arap Jadi Streamer Nomor 2 Dunia, IShowSpeed dan MrBeast Lewat CNBC Indonesia Reza Arap Jadi Streamer Nomor 2 Dunia, Inara-Insanul Makin Mesra detikHOT Ranking Streamer YouTube 2026 Versi Stream Chart, Reza Arap Nomor 2 IDN Times Ko De",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1pCWndETDFRVmRqT0dmNF9FT3dVcDltMVpMVVBCZHhRX21YakRNcngxLWlkZHZOc2k4UmhTaEgwejlPWXVIMUM0emx4YzhpMkVXV2hlMGllaVRvLVQtdGVCNFhQWWRMZTZKcEN0S3RLN2M2MzZpcDRXYlB2dG5pUkNTZUs4aDhXWDh2X0NURzgxU3Q3bDdRNE1kNmxLV3VJaldiSEpqSm1IdHVNYzJLankzbDVwbkprVnJKcXZhbEtnTXhrLXlrdHRZSdIB0AFBVV95cUxPSTNnbFc5STV3MHRHenVLdHZSVTVQU2gyandfNlUwQjhBWDcycHdFZ3NCbWpTNWpYd05UYXVkcE9KeGY1Y1BhT1I4Tkd1R18wODhqVTExNy03WW1aN3NVWWRwRUJGbGZac3pJbXg3M1BibkoxcjZYeU1HYU5DSFFGSWl3ZWNsdzFOMVhqNjl0TmkwanBxWFJTdmVKVEVlOUd0ejNJbmc5ajNrRWFsQzF2WkphUmNYWTR1MXB4ZzRHZTFQVXBwYVhyQWFOaXM0N0dF?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNBC Indonesia"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2027-01-01T13:45:06Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -584,6 +1032,28 @@
    "hot": [],
    "sc": 30,
    "ts": "2027-01-01T13:15:29Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Dude Harlino Ketat Jaga Kesehatan Alyssa Soebandono Usai Operasi Skoliosis",
+   "snip": "Dude Harlino Ketat Jaga Kesehatan Alyssa Soebandono Usai Operasi Skoliosis detikHOT Dude Harlino Berencana Atur Liburan Keluarga Setelah 1 Januari Di Tengah Jadwal Padat gadget.qoo10.co.id Jadwal Syuting Padat, Dude Harlino Pilih Rencanakan",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZGl1S1hFUkNZMmMycTJzT2FkU1dDTDlLRzR1dV9Ic3Z4ZHRpZFQ1bFl0dEgtRW1hSFF3UkxRZ2hjRnI1cmNubW5mZGZzekwzcVVRS21zbTNPejhfb0xhMDh6X1lmWTM4bEdYUEFwREFfYXdlb3VDN3NaWFJqcW13bzhvLXBQXzR2Um5PaG5rbWlteUFHYWhlU0QtSVgweThFT2NXX1U2cGhSWUIzckhLZldB0gG3AUFVX3lxTE54S3FjRkE0ckxTdzlnTmFtZW1EanA2QzEtRllyRGFrVXRhc28xaXlNY1NsTERxYWdleHNESjhuNTlHWDV4V0ZKWm1LazUxV3czcHBLbjV5dmtqck0wRktpYV9SZlVKa1ppTEF1M18yMXVmWjhmWHkwbjJPYnVoSU5ibE9DV1JzcEw5ZlNCbl9xRXNjc2pRQlNlZGIzOWsyNldmdHViMGV2XzBUQ3NXWGFPM2x4SnFIaw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2027-01-01T13:02:22Z"
   },
   {
    "k": "news",
@@ -697,6 +1167,28 @@
   },
   {
    "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Nathalie Holscher Kasih Bukti Menohok Usai Badan Dibilang Longsor",
+   "snip": "Nathalie Holscher Kasih Bukti Menohok Usai Badan Dibilang Longsor detikHOT Terpopuler: Nathalie Holscher Ngamuk Disebut Udah Longsor, Ahmad Fadhil Mahasiswa UNS Ditampar Dua Kali VIVA.co.id Nathalie Holscher Tanggapi Hujatan Usai Video Goya",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT1F1T1lYa091T0h2bkNXazhjVERqR29VTzczbmpPYnZDamx2ZE82M3ZuaEl2X3pmN0xSZy1ZZURKNWtNWVdyaDcwdEtMV1ZaSDdVaEZQQVByWU5yTEpwU1ZncjU3VGUzMUFRb3FfSTg4Wm5acUYxTVE1d05LYWtWUTdxY2t4R1lhNHp5SFF3R19PdlZWZ254QUw4M0FXNG9vb0NBcklR0gGrAUFVX3lxTFBiRFhTRXU4ZVM0V0ViN0g1T01ieUY3dVhsNmFKam0yS1VsOWpRZFdkWXpTc1ZCRTYtU2NXYzRfUDJHem9DN0JiV0V0eUF4WjVTZFdqMWZRZjNfQ3BIelVUdm9tQ1JKekJLR21yWDZtVFo5NDRHWUdTa0VMSjZmdzVaUV9KTDdaanFiZEt3RndqSWs2eDA2aHdmbl9RVlV2UlRMLWNyTmFnUk5TYw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2027-01-01T01:03:29Z"
+  },
+  {
+   "k": "news",
    "u": "CNN Indonesia",
    "name": "CNN Indonesia",
    "av": "",
@@ -758,7 +1250,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 30,
+   "sc": 20,
    "ts": "2026-12-31T16:00:23Z"
   },
   {
@@ -807,28 +1299,6 @@
   },
   {
    "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "77 Konser BTS di Dunia pada 2026 Didatangi 4,83 Juta Penonton",
-   "snip": "BTS berhasil menggaet hampir 5 juta penggemar dalam rangkaian tur dunia ARIRANG sepanjang 2026.",
-   "img": "https://akcdn.detik.net.id/visual/2026/03/25/bts-1774406640798_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261231192542-227-1445033/77-konser-bts-di-dunia-pada-2026-didatangi-483-juta-penonton",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-31T13:00:20Z"
-  },
-  {
-   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -873,6 +1343,28 @@
   },
   {
    "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "6 Artis Dilamar di 2026, Teranyar Uli Auliani",
+   "snip": "6 Artis Dilamar di 2026, Teranyar Uli Auliani detikHOT Lihat judul & perspektif lainnya di Google Berita",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYWx0ZVZUU0FqWmhnSlZBQnVHYXJweEhSampGYThwNy13ZjBiWW9YY1h6TlZDc29QTmFnbmlEaXJzdC1FLWNuRUVuRl9NNGYzR3RHN21sbERiQnVGX2ZzUW5iR1ItUWNLeFIyVWlNMEVfVkVscnRLMHpWRkxBSXU5TUQ0c2RLNThKSHfSAY8BQVVfeXFMTnBrbE4xVzZQSVJNX3k4dE51ejc1dVRyM0xzWEFGN2tfMFJ3TEZHd2x1QXdzSUd3UXBoMDFORzBpWkNNWi1jSkRQTTVXbkc4VlY0SDFfUGFWQ0pwd3VlNllldGtJU1hpT2h3YmMzcC1GVFY5cjhlRGVYLWx1aS1iRUF4aEJpckU0ck5ibUVDOGM?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-31T11:01:13Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -892,28 +1384,6 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-12-31T10:03:45Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Dune 3 Tetap Tayang di China usai Kontroversi Jubah Dalai Lama",
-   "snip": "Dune: Part Three dipastikan tetap tayang di China pada 31 Desember 2026 sesuai jadwal penayangannya.",
-   "img": "https://akcdn.detik.net.id/visual/2026/04/08/film-dune-part-three-2026-1775634389949_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261231131651-220-1444835/dune-3-tetap-tayang-di-china-usai-kontroversi-jubah-dalai-lama",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 20,
-   "ts": "2026-12-31T09:00:16Z"
   },
   {
    "k": "news",
@@ -961,6 +1431,28 @@
   },
   {
    "k": "news",
+   "u": "Kompas.com",
+   "name": "Kompas.com",
+   "av": "",
+   "followers": 0,
+   "cap": "Hebohnya Daycare Bapak-bapak Penunggu Pasangan Konser: Tak Mau Kalah Teriakkan Fanchant BTS",
+   "snip": "Hebohnya Daycare Bapak-bapak Penunggu Pasangan Konser: Tak Mau Kalah Teriakkan Fanchant BTS Kompas.com Dari \"Daycare\" Bapak-bapak ARMY Berlanjut ke Grup WA PERSAMI... Kompas.com Psikiater Sebut Suami Izinkan Istri Nonton BTS Tanda Hubungan ",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON3liLTM4SkdZc3ZrY3dlTFYxLU5HV3dERTQtUGJYWGxVcWZndzVpWlM5eUFvekpYVnFkSlpKaEt6aC04Z19meDhDdFMySkxlWm9uclFiSC1lejl4Q0hYYWw4Zzc1Y1hGTU1YVU5aNW9mVThHdmdVVW9Ta3gwLURpbndsbEh4SlcyZ05lRFBmXzRhMndVS2x1aFlSclkzRkFleGlHWUVZWXZRMzJkb095UkZ6dGhYdmpEa0hGTzRKZ2o?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Kompas.com"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-29T15:22:00Z"
+  },
+  {
+   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -1002,6 +1494,50 @@
    "hot": [],
    "sc": 20,
    "ts": "2026-12-29T07:10:49Z"
+  },
+  {
+   "k": "news",
+   "u": "Beautynesia",
+   "name": "Beautynesia",
+   "av": "",
+   "followers": 0,
+   "cap": "4 Zodiak yang Diprediksi Kurang Beruntung Sepanjang Tahun 2027",
+   "snip": "4 Zodiak yang Diprediksi Kurang Beruntung Sepanjang Tahun 2027 Beautynesia 3 Zodiak Diprediksi Beruntung hingga 10 Januari 2027, Ada Kesempatan Kedua Kompas.com 8 Zodiak yang Perlu Lebih Berhati-hati Mengelola Keuangan pada 2027 Liputan6.co",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDAybTdKUXN5VHdDUmZxVUJIMGVwUVBOQkExT2tOZzhZM0VHeDZFSWc1ZVVUYnlmVzREVldnVGZBWFJQU3FRNG9hajlJVkpIYWEzOC1jaHFVOEF1ZHpaZE5IdW8xbUVzeTVVaW9BelJKVkFsQVlTUnk1WFpTVWRPV2h3dm93cjktYk5kMVU4dDZqZWJTYXVNa3RwSi1FWWk3NWxrRzlB0gGrAUFVX3lxTE5LZ2kzM1hQVnZlUHh1UWlQMnJmZnJGUUdiQjRVWHdkVko5Umh1cFdtWmx5N19LNHNPVzRWTEU3Ti10M0FfSWN3QlotVHpuZDRVVlNtXzlJajFUNEtDWDZ2dmQxTWx0ZElvSFdDX1JWLVpiT2RJOThOZXNqd05iQVVQTW1FcUE5LUpZRzZPNzFEeG54OUhzQXBmNlM1LThCWjNxS2FHdTF3dTZicw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Beautynesia"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-27T04:00:50Z"
+  },
+  {
+   "k": "news",
+   "u": "detikTravel",
+   "name": "detikTravel",
+   "av": "",
+   "followers": 0,
+   "cap": "ARMY BOMB Raksasa di Jantung Jakarta Jadi Magnet Foto Warga Ibu Kota",
+   "snip": "ARMY BOMB Raksasa di Jantung Jakarta Jadi Magnet Foto Warga Ibu Kota detikTravel Fan Project BTS ARIRANG Jakarta 2026: Giant ARMY Bomb hingga VDAY Popbela.com Replika ARMY BOMB Sepanjang 7,3 Meter Pecahkan Rekor MURI TVRI News 5 Fakta Persa",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMlE5M2lpYkFEMTBMLWRzaXdTMmh6V2VjY3EwRlVZMnl6U0JtZUhhVlp1aGVlRzBDb3U0bWFtczladDRPeDZmSDNCVEdSOGVVTU13NmgyMzFCRGNrMUVaYkdmTVo4aTJLRDlhVTZFdkFSNm9nc19Wb3MtU1dkV0JKU3VZTVF2STRTcTJvb2NwQzU3RWt3Q1NHLTZUVE8yOUFLb0NRMmxxX2VKZmFZNUJsUDNXRlfSAboBQVVfeXFMUHpzTVdycHdXZ05XZXNEQmFiZDNrTE1XanNvdUVZdjE5ZHd2NnREVW1GZ01NeTRIOFJRZE42dnJrTXo0TTMxSEVOLXlGYmcwTFBINURhMGpHcGw5MkxvRVFnNTFzc01GMjZTOXpmdFFLZHhtM09qVFFUOGJtOXU4WWxROUF0YTZxd3ZScXVCazlFWXFlUWhLRnlzczk4dERRdV9NR1hQSThtMjlxbFFReEZ0TUNmSERXTlpR?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikTravel"
+   ],
+   "hot": [],
+   "sc": 20,
+   "ts": "2026-12-26T23:31:48Z"
   }
  ]
 }
