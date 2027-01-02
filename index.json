@@ -1,26 +1,6 @@
 {
  "topics": [
   {
-   "t": "Scorsese Baby Daddy",
-   "q": "scorsese baby daddy",
-   "cat": "Musik",
-   "reg": "ID",
-   "ch": [
-    "Google Trends",
-    "Portal Berita"
-   ],
-   "src": [
-    "Google Trends",
-    "Hypebeast",
-    "Creative Disc"
-   ],
-   "d": "2027-01-02",
-   "url": "https://hypebeast.com/id/2027/1/sza-scorsese-baby-daddy-music-video-bradley-calder-lana",
-   "n": "SZA Memimpin Kelas Aerobik Alien dalam “Scorsese Baby Daddy”",
-   "vol": 200,
-   "vu": "pencarian"
-  },
-  {
    "t": "Woody Allen Buka Suara soal Tuduhan Menikahi Anak Angkat Sendiri",
    "q": "Woody Allen Buka Suara soal Tuduhan Menikahi Anak Angkat Sendiri",
    "cat": "Selebriti",
@@ -46,27 +26,10 @@
    ],
    "src": [
     "Liputan6 Showbiz",
-    "detikHOT",
-    "CNN Indonesia"
+    "detikHOT"
    ],
    "d": "2027-01-01",
    "url": "https://www.liputan6.com/showbiz/read/8363241/lady-rara-tolak-tawaran-kerja-malam-tahun-baru-2027-pilih-quality-time-bareng-aladull",
-   "n": ""
-  },
-  {
-   "t": "9 Pasangan Drama China Paling Bikin Baper dan Susah Move On di 2026",
-   "q": "9 Pasangan Drama China Paling Bikin Baper dan Susah Move On di 2026",
-   "cat": "Selebriti",
-   "reg": "ID",
-   "ch": [
-    "Portal Berita"
-   ],
-   "src": [
-    "Wolipop",
-    "CNN Indonesia"
-   ],
-   "d": "2027-01-01",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmpvQmE0Zi1aemhua2NFdkNnMWFyZkIwSWdXYWZUVmE1WWF2bnRBRGh2S1FDYkc1bWZBWm5yY25ZeFpCY0o2UGlQQlJaZk1DaGN1WWlNakVobWlLaEJtZ2tscXdBdkY3NG5zSkYzMTZ6YXl6aWdPNzlmRGFLdERpVl93VUpZcUNXSkJ2RGxaa3NFYUdHWml3dXdTeFVaTllwTklSOEpOckMxRVprWGYtVFIwNVRHRG9tNG5OX05yMNIBxAFBVV95cUxObWlSVEZhZ3gtTlpib3hDSkdYNmtWbHcyUllhV19LQ1JLaDllcENDT1hMU2ZRVjZnOGFGY1dFa29pb2QtWWRtVFVHeWQ3SzlzckpSV0Jocjgzank5WHhaaUVfRHMtT2U1T0t6aGNoWGpHVHVyZVlBYWs1ZEVQdTItZEhqMHF0ZTl6NmhGODVsTHM3RXVKekdiZXhGUFVIbVdhVHVHOHRRUFVPSlJYbXJFZEdKU1paWnc5b2s4dzA1QV9FTXpT?oc=5",
    "n": ""
   },
   {
@@ -95,6 +58,7 @@
    ],
    "src": [
     "CNN Indonesia",
+    "detikcom",
     "Kompasiana.com"
    ],
    "d": "2027-01-01",
@@ -137,27 +101,27 @@
  "posts": [
   {
    "k": "news",
-   "u": "Liputan6 Showbiz",
-   "name": "Liputan6 Showbiz",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Lady Rara Tolak Tawaran Kerja Malam Tahun Baru 2027, Pilih Quality Time Bareng Aladull",
-   "snip": "Lady Rara memilih tidak mengambil pekerjaan pada malam pergantian tahun demi menikmati momen tahun baru pertama bersama suaminya, Aladull.",
-   "img": "https://cdn1-production-images-kly.akamaized.net/OBfqL2AWHGmJ1jTAknra7iuamo8=/0x1436:3072x3167/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9430451/original/068403400_1798808273-SaveClip.App_755870445_18575760229065902_7649906257357042753_n.jpg",
+   "cap": "Rekomendasi dan Sinopsis 18 Film Hollywood Tayang 2027",
+   "snip": "Berikut 18 rekomendasi film Hollywood baru yang dijadwalkan tayang sepanjang 2027.",
+   "img": "https://akcdn.detik.net.id/visual/2023/06/14/avengers-secret-wars_169.jpeg?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.liputan6.com/showbiz/read/8363241/lady-rara-tolak-tawaran-kerja-malam-tahun-baru-2027-pilih-quality-time-bareng-aladull",
+   "url": "https://www.cnnindonesia.com/hiburan/20261223140407-220-1442266/rekomendasi-18-film-hollywood-baru-tayang-2027",
    "likes": null,
    "com": 0,
    "m": 3,
    "src": [
-    "Liputan6 Showbiz",
-    "detikHOT",
-    "CNN Indonesia"
+    "CNN Indonesia",
+    "detikcom",
+    "Kompasiana.com"
    ],
    "hot": [],
-   "sc": 86,
-   "ts": "2027-01-01T13:15:29Z"
+   "sc": 76,
+   "ts": "2027-01-01T06:10:29Z"
   },
   {
    "k": "news",
@@ -179,8 +143,31 @@
     "Wolipop"
    ],
    "hot": [],
-   "sc": 68,
+   "sc": 58,
    "ts": "2027-01-01T16:10:37Z"
+  },
+  {
+   "k": "news",
+   "u": "Liputan6 Showbiz",
+   "name": "Liputan6 Showbiz",
+   "av": "",
+   "followers": 0,
+   "cap": "Lady Rara Tolak Tawaran Kerja Malam Tahun Baru 2027, Pilih Quality Time Bareng Aladull",
+   "snip": "Lady Rara memilih tidak mengambil pekerjaan pada malam pergantian tahun demi menikmati momen tahun baru pertama bersama suaminya, Aladull.",
+   "img": "https://cdn1-production-images-kly.akamaized.net/OBfqL2AWHGmJ1jTAknra7iuamo8=/0x1436:3072x3167/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9430451/original/068403400_1798808273-SaveClip.App_755870445_18575760229065902_7649906257357042753_n.jpg",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.liputan6.com/showbiz/read/8363241/lady-rara-tolak-tawaran-kerja-malam-tahun-baru-2027-pilih-quality-time-bareng-aladull",
+   "likes": null,
+   "com": 0,
+   "m": 2,
+   "src": [
+    "Liputan6 Showbiz",
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 58,
+   "ts": "2027-01-01T13:15:29Z"
   },
   {
    "k": "news",
@@ -211,57 +198,12 @@
    "name": "CNN Indonesia",
    "av": "",
    "followers": 0,
-   "cap": "Rekomendasi dan Sinopsis 18 Film Hollywood Tayang 2027",
-   "snip": "Berikut 18 rekomendasi film Hollywood baru yang dijadwalkan tayang sepanjang 2027.",
-   "img": "https://akcdn.detik.net.id/visual/2023/06/14/avengers-secret-wars_169.jpeg?w=360&q=90",
+   "cap": "Denis Villeneuve Akui Garap James Bond demi Kesenangan Pribadi",
+   "snip": "Sutradara Denis Villeneuve mengaku mengambil proyek James Bond demi kesenangan pribadi. Ia sangat menyukai karakter agen rahasia Inggris itu.",
+   "img": "https://akcdn.detik.net.id/visual/2026/11/18/denis-villeneuve-1794990715798_169.jpeg?w=360&q=90",
    "vid": false,
    "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261223140407-220-1442266/rekomendasi-18-film-hollywood-baru-tayang-2027",
-   "likes": null,
-   "com": 0,
-   "m": 2,
-   "src": [
-    "CNN Indonesia",
-    "Kompasiana.com"
-   ],
-   "hot": [],
-   "sc": 58,
-   "ts": "2027-01-01T06:10:29Z"
-  },
-  {
-   "k": "news",
-   "u": "Kabar24",
-   "name": "Kabar24",
-   "av": "",
-   "followers": 0,
-   "cap": "Telanjur Buka LK21 dan IndoXXI? Ini Cara Amankan Data Pribadi agar Tak Dicuri",
-   "snip": "Telanjur Buka LK21 dan IndoXXI? Ini Cara Amankan Data Pribadi agar Tak Dicuri Kabar24 7 Situs Nonton Film Legal Selain Netflix, Ada Viu hingga WeTV CNN Indonesia Libur Tahun Baru, Awas Jebakan Nonton Film Gratis di IndoXXI dan LK21 detikIne",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeDBOdFRycEJ2SG1PRVY5V0dzZHNjOVlDM0RiUlE4ZE90QS1WT1FzVEhGYjRyV3RZcWE2UnA2ZVVibG8yR1V0OVhLVVl1Y1VhU3dUTWVEc2pvcmlpcmhDakxkUGkwNlZwdU81SnVwOFB2S08zaHBuU1pNOExyMWxWcTlzUXN4bHlQYmg1VEJUcGNzblFIVGc0eG5RZlNQdXRWUkJNMjkyRGdoR3F5bUZKTWE2SWlELTJiRGt5LWMtVWZQVWRieDZCXw?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kabar24"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2027-01-01T16:00:50Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Tzuyu Konfirmasi Keluar dari JYP, tapi Tetap Bersama TWICE",
-   "snip": "Tzuyu resmi meninggalkan JYP Entertainment namun tetap aktif sebagai anggota TWICE. Ia berencana mengeksplorasi proyek solo dan kolaborasi baru.",
-   "img": "https://akcdn.detik.net.id/visual/2026/09/29/tzuyu-twice-x-williams-f1-x-dan-da-dan-1790650445062_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20270101162716-227-1445244/tzuyu-konfirmasi-keluar-dari-jyp-tapi-tetap-bersama-twice",
+   "url": "https://www.cnnindonesia.com/hiburan/20270101153733-220-1445228/denis-villeneuve-akui-garap-james-bond-demi-kesenangan-pribadi",
    "likes": null,
    "com": 0,
    "m": 1,
@@ -270,96 +212,7 @@
    ],
    "hot": [],
    "sc": 50,
-   "ts": "2027-01-01T15:25:32Z"
-  },
-  {
-   "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Perginya Model Koboi di Iklan Rokok Legendaris untuk Selamanya",
-   "snip": "Perginya Model Koboi di Iklan Rokok Legendaris untuk Selamanya detikcom Model Ikonik Iklan Rokok Terkenal Ini Meninggal Dunia di Usia 99 Tahun detikcom Bintang Iklan 'Marlboro Man', Peter Walker Meninggal dalam Usia 99 CNN Indonesia Aktor L",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ3ctdnBDelNaOTVxZV8tY1V3eUFCUE16SmllN0RGTXNXVVQ5ODNWQWEydjdVVklDV28tNG5od2FxSXp5Z3B3cWdzVlVIVlNxUVNkZkR3aVJ0NWRnb1FTUlVkWTUyaGszSjRydkdlYW02bGNmcEw2UldyLXdwVWt2dVI2ZW9IbEx5OHdNTWFUOWZlWGxCWG10UzhtRHlYYUtTR1FHdG52emZmeHfSAbABQVVfeXFMTzFFdi1zamlrQWx6ZjczNGxjbW5oMmJ2T3BUMURZU0E0bUFkZFp0TzJ0T2pKc1NjaEZ5Ri0ySnR2TThJRmoyNU9QNTEwS0Zrc3E0Y3dYUncyS0FpVF9BSF9USjczMEM1T0lPRzR0M3FQX0VrRG1CTjZXWjFLSGFMYVBINTB3OVBXckp4VHRpeUw0UmFjOXdUV2JEeXUteUtiT3Voc2tRVWVwSmRZTG1DSWI?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2027-01-01T15:01:59Z"
-  },
-  {
-   "k": "news",
-   "u": "Tempo",
-   "name": "Tempo",
-   "av": "",
-   "followers": 0,
-   "cap": "List of Jakarta Concerts in Early 2027, from Westlife to BIGBANG",
-   "snip": "Indonesia is increasingly recognized as a regular host country for international acts.",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://en.tempo.co/read/2126732/list-of-jakarta-concerts-in-early-2027-from-westlife-to-bigbang",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Tempo"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2027-01-01T14:26:23Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "Review Film: KING",
-   "snip": "Review film: KING masih jadi panggung pamer aura Shah Rukh Khan, tetapi sebagian ceritanya suka repetitif.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/02/film-king-1796208939773_169.png?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261231155004-220-1444916/review-film-king",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 50,
-   "ts": "2027-01-01T12:55:08Z"
-  },
-  {
-   "k": "news",
-   "u": "CNN Indonesia",
-   "name": "CNN Indonesia",
-   "av": "",
-   "followers": 0,
-   "cap": "5 Rekomendasi Drama China Terpopuler Desember 2026",
-   "snip": "Berikut sinopsis 5 rekomendasi drama China terpopuler Desember 2026.",
-   "img": "https://akcdn.detik.net.id/visual/2026/12/22/drama-china-river-of-no-return-2026-1797920344804_169.jpeg?w=360&q=90",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://www.cnnindonesia.com/hiburan/20261222131102-220-1441781/5-rekomendasi-drama-china-terpopuler-desember-2026",
-   "likes": null,
-   "com": 0,
-   "m": 2,
-   "src": [
-    "Wolipop",
-    "CNN Indonesia"
-   ],
-   "hot": [],
-   "sc": 48,
-   "ts": "2026-12-31T12:00:19Z"
+   "ts": "2027-01-01T19:45:58Z"
   },
   {
    "k": "news",
@@ -409,12 +262,188 @@
   },
   {
    "k": "news",
+   "u": "Kabar24",
+   "name": "Kabar24",
+   "av": "",
+   "followers": 0,
+   "cap": "Telanjur Buka LK21 dan IndoXXI? Ini Cara Amankan Data Pribadi agar Tak Dicuri",
+   "snip": "Telanjur Buka LK21 dan IndoXXI? Ini Cara Amankan Data Pribadi agar Tak Dicuri Kabar24 7 Situs Nonton Film Legal Selain Netflix, Ada Viu hingga WeTV CNN Indonesia Libur Tahun Baru, Awas Jebakan Nonton Film Gratis di IndoXXI dan LK21 detikIne",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeDBOdFRycEJ2SG1PRVY5V0dzZHNjOVlDM0RiUlE4ZE90QS1WT1FzVEhGYjRyV3RZcWE2UnA2ZVVibG8yR1V0OVhLVVl1Y1VhU3dUTWVEc2pvcmlpcmhDakxkUGkwNlZwdU81SnVwOFB2S08zaHBuU1pNOExyMWxWcTlzUXN4bHlQYmg1VEJUcGNzblFIVGc0eG5RZlNQdXRWUkJNMjkyRGdoR3F5bUZKTWE2SWlELTJiRGt5LWMtVWZQVWRieDZCXw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Kabar24"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-01T16:00:50Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Tzuyu Konfirmasi Keluar dari JYP, tapi Tetap Bersama TWICE",
+   "snip": "Tzuyu resmi meninggalkan JYP Entertainment namun tetap aktif sebagai anggota TWICE. Ia berencana mengeksplorasi proyek solo dan kolaborasi baru.",
+   "img": "https://akcdn.detik.net.id/visual/2026/09/29/tzuyu-twice-x-williams-f1-x-dan-da-dan-1790650445062_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20270101162716-227-1445244/tzuyu-konfirmasi-keluar-dari-jyp-tapi-tetap-bersama-twice",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-01T15:25:32Z"
+  },
+  {
+   "k": "news",
+   "u": "detikcom",
+   "name": "detikcom",
+   "av": "",
+   "followers": 0,
+   "cap": "Perginya Model Koboi di Iklan Rokok Legendaris untuk Selamanya",
+   "snip": "Perginya Model Koboi di Iklan Rokok Legendaris untuk Selamanya detikcom Model Ikonik Iklan Rokok Terkenal Ini Meninggal Dunia di Usia 99 Tahun detikcom Bintang Iklan 'Marlboro Man', Peter Walker Meninggal dalam Usia 99 CNN Indonesia Aktor L",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ3ctdnBDelNaOTVxZV8tY1V3eUFCUE16SmllN0RGTXNXVVQ5ODNWQWEydjdVVklDV28tNG5od2FxSXp5Z3B3cWdzVlVIVlNxUVNkZkR3aVJ0NWRnb1FTUlVkWTUyaGszSjRydkdlYW02bGNmcEw2UldyLXdwVWt2dVI2ZW9IbEx5OHdNTWFUOWZlWGxCWG10UzhtRHlYYUtTR1FHdG52emZmeHfSAbABQVVfeXFMTzFFdi1zamlrQWx6ZjczNGxjbW5oMmJ2T3BUMURZU0E0bUFkZFp0TzJ0T2pKc1NjaEZ5Ri0ySnR2TThJRmoyNU9QNTEwS0Zrc3E0Y3dYUncyS0FpVF9BSF9USjczMEM1T0lPRzR0M3FQX0VrRG1CTjZXWjFLSGFMYVBINTB3OVBXckp4VHRpeUw0UmFjOXdUV2JEeXUteUtiT3Voc2tRVWVwSmRZTG1DSWI?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikcom"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-01T15:01:59Z"
+  },
+  {
+   "k": "news",
+   "u": "Wolipop",
+   "name": "Wolipop",
+   "av": "",
+   "followers": 0,
+   "cap": "Kim Ji Won Pakai Gaun Off-shoulder di SBS Drama Awards, Bahunya Jadi Sorotan",
+   "snip": "Kim Ji Won Pakai Gaun Off-shoulder di SBS Drama Awards, Bahunya Jadi Sorotan Wolipop",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTDk3ZUxPd2d1UTFBZFNQUFY0eVM0dWxBVnljVlhNc01KTXVoMXp4T2M3V3V3aUxFS05PYXF3UDRpY0NPeFRZYWlZRDIyeWtDUGFxZVUyTkVId0VielAtNGt0SkRMVFN5TmozOC03TTFMTzFyZzBZaEp4dFhPZF9FN2UySzVYZzZpcXRDTlBPamQ5VTFkM0p6R0MzTFpUNXpSaWhqOG0wZXB2YmUweDJXS3p1N2pJakVvVm41UDVMVXHSAcYBQVVfeXFMTXkwTEkwS3BkcXA3UW1JVzA2RnVUODBhUUJ4b0ZWbkVObzZKOFJJY09XeXpldjRMVDhWY0Y0Q250Z3E2RV8tN2xvTU95VmZFUlpvZ1ZSWHlRWXZqb2Vpb2hDLXF0Y1ZIWloyNzZNRy1QWGJqNUM1UTJTUWNmZHkxRHZsRjNJZzlyVThQZlk0SzV6SU5hTmJXOHZucXBXSUtZakZYRmhLamZ5akd2b2hRN2Y2T1poUW1OaEk4blFLQ25WYmxDWnF3?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Wolipop"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-01T15:00:50Z"
+  },
+  {
+   "k": "news",
+   "u": "Tempo",
+   "name": "Tempo",
+   "av": "",
+   "followers": 0,
+   "cap": "List of Jakarta Concerts in Early 2027, from Westlife to BIGBANG",
+   "snip": "Indonesia is increasingly recognized as a regular host country for international acts.",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://en.tempo.co/read/2126732/list-of-jakarta-concerts-in-early-2027-from-westlife-to-bigbang",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "Tempo"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-01T14:26:23Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Penghargaan Pertama Baim Wong Sebagai Sutradara",
+   "snip": "Penghargaan Pertama Baim Wong Sebagai Sutradara detikHOT Baim Wong Borong 2 Piala Lewat Film Ketiganya, Kiano dan Kenzo Ikut Girang Grid.ID Awali 2027 dengan Prestasi, Baim Wong Raih Penghargaan Sutradara Terbaik dan Film Terbaik di Cinemag",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUwxVzJ4SmlnUU9ZdU05dmdtT3lYVHJsTDY3LVNULWdoczlwRnVQMW9HVFNYQmZwVzlBTi1BaUdHc1V6aFEwa3BJZm4yRDZRVHVxQ0dxQmY0UG9XOV90SDFJVjhQelpublNPdzRfRlhRZ1RRV05NTjMzblRVYXlaOXBScHFXQjJ4QnY1U2RR0gGTAUFVX3lxTFA2bjFqdDFQUWpYU28yTmpvaVR4M2dGODYxTkE4UUFfdm1SeEZPdnlGMXZybkdvMUtqMmxuNzcxZ1VoZTkzNkQ4N1ZfYnhIa0I3OUg1U2ljUlBIRjV4SHNSSmNkbEwwbnRFMy1WeW1idnlKcjVqeFBrR0x1dlNsX1AtZ0pOLW9WTmtad0FNalRHRzN6NA?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-01T14:16:36Z"
+  },
+  {
+   "k": "news",
+   "u": "detikHOT",
+   "name": "detikHOT",
+   "av": "",
+   "followers": 0,
+   "cap": "Dude Harlino Ketat Jaga Kesehatan Alyssa Soebandono Usai Operasi Skoliosis",
+   "snip": "Dude Harlino Ketat Jaga Kesehatan Alyssa Soebandono Usai Operasi Skoliosis detikHOT Dude Harlino Prioritaskan Kesehatan Alyssa Soebandono pada 2027 gadget.qoo10.co.id",
+   "img": "",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZGl1S1hFUkNZMmMycTJzT2FkU1dDTDlLRzR1dV9Ic3Z4ZHRpZFQ1bFl0dEgtRW1hSFF3UkxRZ2hjRnI1cmNubW5mZGZzekwzcVVRS21zbTNPejhfb0xhMDh6X1lmWTM4bEdYUEFwREFfYXdlb3VDN3NaWFJqcW13bzhvLXBQXzR2Um5PaG5rbWlteUFHYWhlU0QtSVgweThFT2NXX1U2cGhSWUIzckhLZldB0gG3AUFVX3lxTE54S3FjRkE0ckxTdzlnTmFtZW1EanA2QzEtRllyRGFrVXRhc28xaXlNY1NsTERxYWdleHNESjhuNTlHWDV4V0ZKWm1LazUxV3czcHBLbjV5dmtqck0wRktpYV9SZlVKa1ppTEF1M18yMXVmWjhmWHkwbjJPYnVoSU5ibE9DV1JzcEw5ZlNCbl9xRXNjc2pRQlNlZGIzOWsyNldmdHViMGV2XzBUQ3NXWGFPM2x4SnFIaw?oc=5",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "detikHOT"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-01T13:02:22Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "Review Film: KING",
+   "snip": "Review film: KING masih jadi panggung pamer aura Shah Rukh Khan, tetapi sebagian ceritanya suka repetitif.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/02/film-king-1796208939773_169.png?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261231155004-220-1444916/review-film-king",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 40,
+   "ts": "2027-01-01T12:55:08Z"
+  },
+  {
+   "k": "news",
    "u": "detikHOT",
    "name": "detikHOT",
    "av": "",
    "followers": 0,
    "cap": "Inara Rusli dan Insanul Tinggal Serumah, Gak Ada yang Harus Disembunyikan",
-   "snip": "Inara Rusli dan Insanul Tinggal Serumah, Gak Ada yang Harus Disembunyikan detikHOT Respons Kecewa Anak Kandung Insanul Fahmi Lihat Kedekatan Sang Ayah dengan Anak-anak Inara Rusli VIVA.co.id Incar Awal Tahun 2027, Insanul Fahmi dan Inara Ru",
+   "snip": "Inara Rusli dan Insanul Tinggal Serumah, Gak Ada yang Harus Disembunyikan detikHOT Pihak Insanul Fahmi Sindir Wardatina Mawa Sebagai Penghalang Rumah Tangga: Sudah Tidak Ada Lagi VIVA.co.id Incar Awal Tahun 2027, Insanul Fahmi dan Inara Rus",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -585,28 +614,6 @@
   },
   {
    "k": "news",
-   "u": "Kompas.com",
-   "name": "Kompas.com",
-   "av": "",
-   "followers": 0,
-   "cap": "Konser BTS Tayang di 2.800 Bioskop, Pramon Sebut Jakarta Banjir Pujian Internasional",
-   "snip": "Konser BTS Tayang di 2.800 Bioskop, Pramon Sebut Jakarta Banjir Pujian Internasional Kompas.com Euforia bersama BTS Arirang di Jakarta ANTARA Foto BTS, Soft Power, dan Ekonomi Kreatif (Bagian I) Kompas.com Pramono Cerita Konser BTS Ditonton",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUGNEQ2RpTGxaZjhocXI1TUhkbE1RRVU2eUVmeWFtM2NrX1JHem1zeklKVjJiemV6YklNQjkxV2J2ZXVFbnBlNnlxN0pvNUg3TGtSbFJORWRBdGt1UEllOXVfdnVpc0U4cUNTeU1VWXNQc2llTlpMUWZKWDRPSHN6THFkNHNxX1JpRXR1N21lZW1LLXpIM09YbG1kb0RTb19uUVNhWFZ1dTNqZXhOM0NJdndUN3lLQ2otZGlPXy1HOV9JUQ?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "Kompas.com"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2027-01-01T07:38:00Z"
-  },
-  {
-   "k": "news",
    "u": "detikHOT",
    "name": "detikHOT",
    "av": "",
@@ -626,28 +633,6 @@
    "hot": [],
    "sc": 40,
    "ts": "2027-01-01T07:14:07Z"
-  },
-  {
-   "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "'Go Publicnya' Bernadya Bikin Banyak Laki-laki Tahun Baruan dengan Galau",
-   "snip": "'Go Publicnya' Bernadya Bikin Banyak Laki-laki Tahun Baruan dengan Galau detikcom Seorang Pria Unggah Potret Kedekatan dengan Bernadya, Warganet Heboh Kompas.com Bernadya Diduga Punya Pacar Baru, Penggemar Patah Hati Berjamaah SINDOnews Lif",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSjJ0dlZzdjdNMDBSSGdzUmxlU0g0Skk2YnNnN0VXTlQxRmpnSDBjM0FzdWJBdFhOejc3MDdnbUlYTmhyMFozZVNpZjBpaXRROXhqaDNVaXhVVHBRYUNSWmwtR1VyOU5sdzlzaVhLdjZRUEI4MGM5RTR6NDRmaHZOTkxNa2lncmtPeDZSSVdwXzFuMklqX0pHSHFGeVc4cXpXQ2N6OHJxT3llOW1Bcy1OTXlJY9IBuAFBVV95cUxNQnQ2QUJGOG1vVWlVUlExSmNqS1lLV1hWc2d0Y1E1TmRkNF9UbjFkOGQwbXhiY2ZvWXE5RnAxUDlqSGVMenVObU5GNUFJN1EwdHZzdi1HU3E1SElicnRDV3R6ek5DSW9tdzZxOXVtZTAtMEZnbGloYzNud2VPUEs0eHlwU2hVblBWMEEydWdIaXNOc0RpZTJ0Yy1GbmdJYlZzVjBqWmlBb0RDNGRrQldSUjFiWEc5ZFBu?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 40,
-   "ts": "2027-01-01T06:04:34Z"
   },
   {
    "k": "news",
@@ -678,7 +663,7 @@
    "av": "",
    "followers": 0,
    "cap": "Tahun Kambing Api Datang Setelah 60 Tahun! Krisis Besar 1967 Hantui RI",
-   "snip": "Tahun Kambing Api Datang Setelah 60 Tahun! Krisis Besar 1967 Hantui RI CNBC Indonesia Tahun 2027 Shio Apa? Ini Hewan dan Elemen dalam Kalender China Kompas.com 6 Shio Paling Beruntung di Tahun 2027, Siap Panen Rezeki! Popbela.com Ramalan Sh",
+   "snip": "Tahun Kambing Api Datang Setelah 60 Tahun! Krisis Besar 1967 Hantui RI CNBC Indonesia Tahun 2027 Shio Apa? Ini Hewan dan Elemen dalam Kalender China Kompas.com Ramalan Shio Hari Ini, Kerbau dan Ayam Hoki detikcom 6 Shio Paling Beruntung di ",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -766,7 +751,7 @@
    "av": "",
    "followers": 0,
    "cap": "Reza Arap Kalahkan IShowSpeed dan MrBeast, Jadi Streamer Nomor 2 Dunia",
-   "snip": "Reza Arap Kalahkan IShowSpeed dan MrBeast, Jadi Streamer Nomor 2 Dunia detikInet Reza Arap Peringkat 2 Streamer YouTube Dunia, Kalahkan iShowSpeed Harianjogja.com Ko Delwyn Jadi Co-Streamer Esports Nomor 2 di Dunia Sepanjang 2026 UpStation ",
+   "snip": "Reza Arap Kalahkan IShowSpeed dan MrBeast, Jadi Streamer Nomor 2 Dunia detikInet Karier Reza Arap, Kini Streamer Nomor 2 Dunia Kalahkan IshowSpeed-MrBeast detikHOT Reza Arap Peringkat 2 Streamer YouTube Dunia, Kalahkan iShowSpeed Harianjogj",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -810,7 +795,7 @@
    "av": "",
    "followers": 0,
    "cap": "Viral Pernikahan Banser dan Ansor di Nganjuk, Upacara Hastapora Bikin Salfok",
-   "snip": "Viral Pernikahan Banser dan Ansor di Nganjuk, Upacara Hastapora Bikin Salfok Wolipop Prosesi Hastapora Banser Warnai Pernikahan di Nganjuk cwibc.co.id Pernikahan Kader Banser di Nganjuk Gelar Upacara Hastapora https://www.suaralandak.co.id/",
+   "snip": "Viral Pernikahan Banser dan Ansor di Nganjuk, Upacara Hastapora Bikin Salfok Wolipop Lihat judul & perspektif lainnya di Google Berita",
    "img": "",
    "vid": false,
    "vt": "NEWS",
@@ -822,7 +807,7 @@
     "Wolipop"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2027-01-01T00:00:40Z"
   },
   {
@@ -844,7 +829,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-31T23:20:06Z"
   },
   {
@@ -866,7 +851,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 40,
+   "sc": 30,
    "ts": "2026-12-31T22:00:05Z"
   },
   {
@@ -890,28 +875,6 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-31T16:00:23Z"
-  },
-  {
-   "k": "news",
-   "u": "detikcom",
-   "name": "detikcom",
-   "av": "",
-   "followers": 0,
-   "cap": "Kisah Akari Kito, dari Pegawai Kedai Ramen Menjadi Seiyuu Populer",
-   "snip": "Kisah Akari Kito, dari Pegawai Kedai Ramen Menjadi Seiyuu Populer detikcom",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM3diT3otdEdhdVI1REw1aEdEZjFFMnRnVWxWN294UnRCWl9jaWFfVXo0WXJUSERWY2lET3lIcDJxVXl2bHJSclk2UlhNcmNKQ0R5aVlrTHpGcmxIenFUa1JqWUlMZklUOEJfOG5CbTBkY3VDR0lqQVA2Nk5NWWgyRW1Md3JlSlZDTFF6S1VrLXd2UElYWlBkYWhtaElWZXBNVTF1bWloaDJabUVr0gGyAUFVX3lxTE1pOGZfYm9SZkpKeXV0djFPekN1eUk4UXZEX0xxZ3R4UEhlbHRUbjJnOGZyZWN3VGllRGo1OUNXQnljd2dvci03OU1McmdqUDFaal9fMnNKTjY0dkp3VHF4SlRIa21WOUJpTlBlV0p3c01taFoxbHp4MHJhMjB6R2hjaVQ1a1l6SjZ2SVU1STF6aEVEcmdRR2xid18wVDkya3o5ckRfcEMwNDV3NW1iNzV5Qnc?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "detikcom"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-31T14:31:32Z"
   },
   {
    "k": "news",
@@ -1022,6 +985,28 @@
    "hot": [],
    "sc": 30,
    "ts": "2026-12-31T12:43:35Z"
+  },
+  {
+   "k": "news",
+   "u": "CNN Indonesia",
+   "name": "CNN Indonesia",
+   "av": "",
+   "followers": 0,
+   "cap": "5 Rekomendasi Drama China Terpopuler Desember 2026",
+   "snip": "Berikut sinopsis 5 rekomendasi drama China terpopuler Desember 2026.",
+   "img": "https://akcdn.detik.net.id/visual/2026/12/22/drama-china-river-of-no-return-2026-1797920344804_169.jpeg?w=360&q=90",
+   "vid": false,
+   "vt": "NEWS",
+   "url": "https://www.cnnindonesia.com/hiburan/20261222131102-220-1441781/5-rekomendasi-drama-china-terpopuler-desember-2026",
+   "likes": null,
+   "com": 0,
+   "m": 1,
+   "src": [
+    "CNN Indonesia"
+   ],
+   "hot": [],
+   "sc": 30,
+   "ts": "2026-12-31T12:00:19Z"
   },
   {
    "k": "news",
@@ -1157,28 +1142,6 @@
   },
   {
    "k": "news",
-   "u": "UpStation Media",
-   "name": "UpStation Media",
-   "av": "",
-   "followers": 0,
-   "cap": "X-Men Versi MCU Dilaporkan akan Recast Gambit dan Beast",
-   "snip": "X-Men Versi MCU Dilaporkan akan Recast Gambit dan Beast UpStation Media",
-   "img": "",
-   "vid": false,
-   "vt": "NEWS",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HdTY4aHY2bEJNbjJ3VWRIbWVHQ2lzdEVfM1BZcDlPMmI5clZNUkEzN0V3QTBMeU9oVzRSTFFaUWExNTRIS1hvbTRMVDdrbVN3bWpPbDhPRV9kVUpRWHp0ZmNieFhXMEwwT2pyb0lzT25TVjA?oc=5",
-   "likes": null,
-   "com": 0,
-   "m": 1,
-   "src": [
-    "UpStation Media"
-   ],
-   "hot": [],
-   "sc": 30,
-   "ts": "2026-12-31T05:08:48Z"
-  },
-  {
-   "k": "news",
    "u": "Liputan6 Showbiz",
    "name": "Liputan6 Showbiz",
    "av": "",
@@ -1284,7 +1247,7 @@
     "CNN Indonesia"
    ],
    "hot": [],
-   "sc": 30,
+   "sc": 20,
    "ts": "2026-12-30T23:30:06Z"
   },
   {
@@ -1624,7 +1587,7 @@
    "av": "",
    "followers": 0,
    "cap": "4 Zodiak yang Diprediksi Kurang Beruntung Sepanjang Tahun 2027",
-   "snip": "4 Zodiak yang Diprediksi Kurang Beruntung Sepanjang Tahun 2027 Beautynesia Tahun Baru 2027, Ini Ramalan Zodiak Jumat 1 Januari detikcom 3 Zodiak yang Diprediksi Beruntung secara Finansial pada Awal 2027 Kompas.com 5 Zodiak Pria Diprediksi N",
+   "snip": "4 Zodiak yang Diprediksi Kurang Beruntung Sepanjang Tahun 2027 Beautynesia Tahun Baru 2027, Ini Ramalan Zodiak Jumat 1 Januari detikcom 5 Zodiak Pria Diprediksi Panen Rezeki di Awal 2027, Kamu Termasuk? IDN Times Nasib Karier 12 Zodiak pada",
    "img": "",
    "vid": false,
    "vt": "NEWS",
